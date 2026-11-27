@@ -11,11 +11,11 @@
     "versions": [
       {
         "version": "2026.10.01",
-        "build": "202611270612",
+        "build": "202611270705",
         "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-compute-2026.10.01.tar.gz",
         "min_mcharbor": "2026.11.03",
-        "signature": "+Syt/YiKVPzEF2MDaiXt4c2e/4VZLtAVE1KGlZOVxRu/vSwMQELfk71fnsrB6qDbUZ5E0Lcz1EIPohbkHv25Cw==",
-        "checksum": "da85450925d5b47460d3a4ce0f81d73514fde540ebeb81892d49a0e556e72d43"
+        "signature": "nJR2bp0lHlzfiJDVIDoNCVH/wBkkxY4XHPIP/EK9QP0ieHHZbH1syVTugahveNVBNbt7Z/lau54NeKBvHzJcBg==",
+        "checksum": "fa3a0b6e921d61e7c011e2c05d6f6c8f9db8570363b8f3c16f716803e22b2752"
       }
     ]
   },
@@ -31,11 +31,11 @@
     "versions": [
       {
         "version": "2026.10.01",
-        "build": "202611270612",
+        "build": "202611270705",
         "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-kubernetes-2026.10.01.tar.gz",
         "min_mcharbor": "2026.11.03",
-        "signature": "YzyHsFtNXaMMABQ6M9UR+3PNQ3VW1QcPCtor97iadH2KGayvj9nKoSpH8hqAmubKhVkAdVOFB4NxPQLBemEgBw==",
-        "checksum": "6d00a36e61e40f9b99808bb6160840daa6f9469e45e48cf07472690d7ed9bca5"
+        "signature": "LZwI7BQuJyzsX9LwHZdFEyVtr5qIHW71fycIwtJduPpufvwfV05pZlA5Rdp0GHUfLqbzDjFjzI5gf+aipZBiDQ==",
+        "checksum": "6cd244e8a715c4e5dadf54e3a2f73dcc3b843bd41063d90857afe7cd9f3ed705"
       }
     ]
   },
@@ -51,11 +51,11 @@
     "versions": [
       {
         "version": "2026.10.01",
-        "build": "202611270614",
+        "build": "202611270707",
         "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-kvm-2026.10.01.tar.gz",
         "min_mcharbor": "2026.11.03",
-        "signature": "qYWIRynX46M9u3soCx7aNxdT1zLSNWB+vIUDmTnUm2pr9OCLKMQwUN/0ri0hIKqwTfdzt/3bopsi13w5YXCmAg==",
-        "checksum": "9a1305f8de4b9b14eece157c7e560f8a3878cee74f05be8df1f193126ed15163"
+        "signature": "9kUqucHXNmTwsBRfAE4eYFPbszP7Sr7CoDQGIdDL5WVerJdDDAGBdfr01bS694LoFln731DWpII2/bQee5j6AA==",
+        "checksum": "a7aa0535ea16651eabe6cba13a5c1ce98c4dcf4dfcda7ae49944d57d8a5efc39"
       }
     ]
   },
@@ -71,11 +71,11 @@
     "versions": [
       {
         "version": "2026.10.01",
-        "build": "202611270614",
+        "build": "202611270708",
         "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-lxc-2026.10.01.tar.gz",
         "min_mcharbor": "2026.11.03",
-        "signature": "2UW+m9PzJsoZb4MgmiiK8yvdQzxVKAgZYqcFQ67nfq+Z4uTmEbMf+mk6gf+bzyx2qSnctgxlbR9zx/kWWw5WAQ==",
-        "checksum": "3167b35e2440b2026ced4b8645d20aa6079ac31926e0aa6ad1586baed44ca080"
+        "signature": "JX78cDBM/FJw/SA6s/gCoMesYROwl0ZRokap0FXm3dywQ59VQhpo8xT4NhmA3/zR3Ji5rLDdIfd5r/xn1hucCw==",
+        "checksum": "dcabcf144a155b3c31b255c9e98eb629faf176625d54ed36819ec60e25b81c8e"
       }
     ]
   },
@@ -91,11 +91,11 @@
     "versions": [
       {
         "version": "2026.10.01",
-        "build": "202611270615",
+        "build": "202611270709",
         "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-reporting-2026.10.01.tar.gz",
         "min_mcharbor": "2026.11.03",
-        "signature": "KrYNc7BfqjzTj1wNLrmq5A4nypGfCoSchQhB0Ao18kcyoY88QQFb4Bjo9pSH2w25MBWo2BX/iapUiQpR+qJjBw==",
-        "checksum": "bd57d1262a7cda12fed7febbbe4ef8920f481f2ec4c365d30b42bc4d7b5bdb0c"
+        "signature": "rJthvxDSfJlIb2sxRxjE0W8sRKMfbiw5ThikhRvNNsXimkPOVyAxsD6aFCOqSNX5fhoObmDRYQ+4dHPGozyKAA==",
+        "checksum": "b7d1a6d26dd2c4ed0857053c06583bb21de70066968232726fe1367384bfdb8d"
       }
     ]
   },
@@ -111,11 +111,11 @@
     "versions": [
       {
         "version": "2026.10.01",
-        "build": "202611270616",
+        "build": "202611270709",
         "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-swarm-2026.10.01.tar.gz",
         "min_mcharbor": "2026.11.03",
-        "signature": "4RE0EOs4RFLbM77U1RQP/PbCUzALxuxUzSdd2KOB3CCvl6lPTGSiS2Q2jtDvYKN3OXKp0hU34iAuwirWMvn4BQ==",
-        "checksum": "fde9b4d508409d05e48394a79ceb8eb49c1ef6041cb9147bd20d4bf180dca997"
+        "signature": "7HnDbRb3ggGwDEsKd+fzSb73dpp7AwIZXH4MUr4jobuPOyBo/phzaq1pRLFI5Rj8IzgCitAWO16OGxWEnrkhAw==",
+        "checksum": "69a2c864fcd51854426da9c741bd2cfe6408aaef54d840f38d59ce5b9b131c35"
       }
     ]
   },
@@ -851,11 +851,11 @@
     "versions": [
       {
         "version": "2026.10.01",
-        "build": "202611270630",
+        "build": "202611270710",
         "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/identity-entra-id-2026.10.01.tar.gz",
         "min_mcharbor": "2026.11.03",
-        "signature": "mrPxWKIjX9IImjANwQn1SmSMuwQqdbm04JZuS0jHqRPOpsK9jLKYsdLKKeW4bkLUMOsOVDieTm5AbBo0jT79CA==",
-        "checksum": "da9320ce670ec8816e47efe02ac6df081d3caf627d4dc0d39a2fc68b8a52c4ac"
+        "signature": "fNIE6gV9BLv+0hBIm01KzA5g/tUE2Cpf2sEejRmLB+YdThKxBkmATJDENTlzpU8AUW/U+Kmq498kGJbkl7hdAA==",
+        "checksum": "9db63af9a9755bdbab308fc14565ba276f022ded3fb477f8c071e156fea46e10"
       }
     ]
   },
@@ -871,11 +871,11 @@
     "versions": [
       {
         "version": "2026.10.01",
-        "build": "202611270631",
+        "build": "202611270711",
         "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/identity-generic-oidc-2026.10.01.tar.gz",
         "min_mcharbor": "2026.11.03",
-        "signature": "dlz3NCOocHFlVDNSnBcszo4GeMYnybj4x6Y56QFQHiZ1WJquHF0+SFhoSbHHYp94NmtQjpbbGobEGVJVySW2DA==",
-        "checksum": "780bad3e962d80116c4228c65cc5d750cdf8e0b03cdf7fca721b16a6bd63ef0e"
+        "signature": "yM+2nwyEJVPIXsJobXx5X2hAKWOIqERVks/CBh75aai0edwAWmMfcZTRESlXr2d9zLSP7aXDbuAGldzKNopYCA==",
+        "checksum": "63aaea573fd53025b1a618e752ec7aacf8fa08f46ca787a81ee2485e1ed571be"
       }
     ]
   },
@@ -891,11 +891,11 @@
     "versions": [
       {
         "version": "2026.10.01",
-        "build": "202611270631",
+        "build": "202611270711",
         "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/identity-google-2026.10.01.tar.gz",
         "min_mcharbor": "2026.11.03",
-        "signature": "Bppmx3V5pNbX5MCSlPWJheQHTJBMfHkShZGW3vP/P0h1i6iBVGYq9ELxNhP3iLwllFIqo+1SppWha1k7O0H2BQ==",
-        "checksum": "eb20ca99917e6914753ecfb5a90700e52fc1dd15fc7ad4db8af6acb31e7199dd"
+        "signature": "F9AKjzKVeQcAr2lRrt9ScGCMVgozc45LN4WcmJIQeahSj1fWqTREPJVHbC13OSwcBYT/98t4SaPEjh2YpHrVAg==",
+        "checksum": "ef612bd48765c5283c64792aa2b215728ee16a1841b0551b0ebdabd735474d6a"
       }
     ]
   },
@@ -911,11 +911,11 @@
     "versions": [
       {
         "version": "2026.10.01",
-        "build": "202611270631",
+        "build": "202611270712",
         "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/identity-ldap-2026.10.01.tar.gz",
         "min_mcharbor": "2026.11.03",
-        "signature": "cuVM8mwr7avNPQVweOTUp+ZoXhdkLH73Jbje1dy5L3dGZzcBdj/qQg2ka+gKagE1r1bqXUBGMAK+afvzM2yhCA==",
-        "checksum": "033f88a20505213979ac3d700ebffad945b1da74da5116e46da2e75ef1d17480"
+        "signature": "qm+a0fDnPogzzphclEkkgyFsKqFwFEpO8AB063RBbH8o4RcSptIY+w6qOceQmYI92aXLU+aZ9ei8baUJk14MBQ==",
+        "checksum": "c93771429849e01f64e14b851d613d11bf3b06ade05e955d04d91c9caa5bc5a8"
       }
     ]
   },
@@ -931,11 +931,11 @@
     "versions": [
       {
         "version": "2026.10.01",
-        "build": "202611270631",
+        "build": "202611270712",
         "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/identity-saml-2026.10.01.tar.gz",
         "min_mcharbor": "2026.11.03",
-        "signature": "scyLqXTLY0JcKZOmLOVC+7LU/ZXVyWyZySOWld4gAY/05/l5TYd2syDDQXEDWKO6bD8hi1PvYwar7hjxsKTiCA==",
-        "checksum": "5aa343f9f5e9bc8749affa25a6c27085911c78845b9e81db3269d1186c470d17"
+        "signature": "RMXR6YTxNwdb5GnNWHwFETjyRF2wmGQhoQQHid9JTxxc6Dke3+xwahhJUkD/4WqfKS5zMtz79froPpecYVCICw==",
+        "checksum": "8bfb93256baa82cb310a010441bb6a01359e9c17e9bd6308d20cfaf97ffc1c77"
       }
     ]
   },
@@ -1131,11 +1131,11 @@
     "versions": [
       {
         "version": "2026.10.01",
-        "build": "202611270635",
+        "build": "202611270713",
         "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-ftp-2026.10.01.tar.gz",
         "min_mcharbor": "2026.11.03",
-        "signature": "M/T+quJhVLxSZjwsDQAFrJJkQdhKAEtWYL4tsBRnt4oTiN6oWdDcxW8k6rJ7hYQ5Ym0+Y2EK1huWSSTpmB5OCQ==",
-        "checksum": "1f8076d63210d699812a2f909929c68d21eb669ddd18e6cca3092a1111b84339"
+        "signature": "HqIZnFmAtRzLBImG6Sn3PxYv+He/6Un84FFpwk2ZcsPnxrlYibiK5ENQZg3uAIfikGMS+1fTprcRaq6JEW2VDA==",
+        "checksum": "c55c0c85ff229ec6ef4ffbb1b5062734d8cf4c8257a428784d587b8b5bde0275"
       }
     ]
   },
@@ -1291,11 +1291,11 @@
     "versions": [
       {
         "version": "2026.10.01",
-        "build": "202611270638",
+        "build": "202611270713",
         "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-samba-2026.10.01.tar.gz",
         "min_mcharbor": "2026.11.03",
-        "signature": "RdQ2nzHmAPRKTQVrEC81WP5EaCS5C8AJ0sspFPoNNTukmMXb2dLXoOKGcGtkRUIKY2r0IvSCH4csHIa+7hp/Ag==",
-        "checksum": "e7a8c49773d551f2d93c15f522838c57263d296f7cab1541e497d81579afb746"
+        "signature": "46LbQnqxpt8FZYqPvxXMbkCWJe8IfzgIYgY+D5Dz4zAqGpVGaSNf3IWmwIwjw5nKALtlN+SifjV39jwkCuOJAA==",
+        "checksum": "2dd44ad4e3bfffdc37db212850f7671de80b58e461d091aa3fa6f0517b76b2bc"
       }
     ]
   },
@@ -1311,11 +1311,11 @@
     "versions": [
       {
         "version": "2026.10.01",
-        "build": "202611270639",
+        "build": "202611270713",
         "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-sftp-2026.10.01.tar.gz",
         "min_mcharbor": "2026.11.03",
-        "signature": "ojixQ4ET1II/xftm2NAw/2kJsrwRLBQR1NWXR77jvr+tzoPBzoKmghi0qK5j+hdpqVdnWDVLACltw7KyYm8KCA==",
-        "checksum": "a05be65e4f2795190d9cc4748dd0941e4782d6b1a8648f0a5a315d2c15d1f99f"
+        "signature": "2TRv5OQU3Q5JraG7XsWoyrs4mJGYDffbG0WZPr7+c9mf3cTydOppqhW7VLnyuyPYXF3w2NSI1dWGl9RwH6t2Cg==",
+        "checksum": "ee9a529aae0b06f2ae7e550cb1593e8ed2441ea49fb13d9339e438739a805de5"
       }
     ]
   },
