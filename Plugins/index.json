@@ -11,11 +11,11 @@
     "versions": [
       {
         "version": "2026.11.01",
-        "build": "202611271708",
+        "build": "202611271717",
         "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-compute-2026.11.01.tar.gz",
         "min_mcharbor": "2026.11.03",
-        "signature": "Og4D1xLyWij6h0JoLRSsd6KMtIJPaRlkkKujp5TqnzNiYjuIRTmLKBZ2znukz2y5olabzQOcWs07RxQnvjIWBg==",
-        "checksum": "b320c2280b0e2531477f12d6bfcecf80cd4f2c8b76dbdc62aa4568a960531db4"
+        "signature": "xRCn4CefJrm5WPtjkoYJVA+s/KPFpQ3eQNSGuVfk8OU2LcVe8TORPiRDiDpcYHddckiSIbe6Pebr71d5kEh7Ag==",
+        "checksum": "870a70d025435bd4697dc3dadde30dad7f9152e9ecdaabf6cf14d2da6761e18c"
       }
     ]
   },
@@ -71,11 +71,11 @@
     "versions": [
       {
         "version": "2026.11.01",
-        "build": "202611270942",
+        "build": "202611271717",
         "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-lxc-2026.11.01.tar.gz",
         "min_mcharbor": "2026.11.03",
-        "signature": "pCXPjTIgHJkD+V9SLgmtf9QJf+QxFZ5h36FdIeYb551EgQSb+rZ5/63l7nZ6vzcvtB8EDmObX7FTmdgl4Y3uBA==",
-        "checksum": "fdb2aad4071749802c353fa97bb8661c1f2a22f5847b199d5dc1ecbb627fd840"
+        "signature": "JB/M6LBErwfPbGwVYio1ZzWNim+49t/cpshHCO4Vn8wimS4QsrXcTu+HmuYOJs4S6v1jQGJFfSFPzPVBFTgYBQ==",
+        "checksum": "d266242ffa7c9012f36fc95de000447fe23461c8297b946e3bcde0eff1111de1"
       }
     ]
   },
