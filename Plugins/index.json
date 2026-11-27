@@ -11,11 +11,11 @@
     "versions": [
       {
         "version": "2026.11.01",
-        "build": "202611271628",
+        "build": "202611271708",
         "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-compute-2026.11.01.tar.gz",
         "min_mcharbor": "2026.11.03",
-        "signature": "2RrTv9fcoOcqHSBnwf6pq5WPGkFqOxOZ7brvbkNA1lKVg8OkC+bG/OXCJH3WoMMtRtGNlmn9I4Y5tBfWUin4Cw==",
-        "checksum": "0bf2ee1f2449b0f5a00933f732fc1884b27474b93f82730291a1a6c1616509e1"
+        "signature": "Og4D1xLyWij6h0JoLRSsd6KMtIJPaRlkkKujp5TqnzNiYjuIRTmLKBZ2znukz2y5olabzQOcWs07RxQnvjIWBg==",
+        "checksum": "b320c2280b0e2531477f12d6bfcecf80cd4f2c8b76dbdc62aa4568a960531db4"
       }
     ]
   },
