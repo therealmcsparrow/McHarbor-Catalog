@@ -9,11 +9,11 @@
   "icon": "plugin.svg",
   "versions": [
     {
-      "version": "2026.10.01",
-      "build": "202611270634",
-      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/scanner-trivy-2026.10.01.tar.gz",
+      "version": "2026.11.01",
+      "build": "202611271000",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/scanner-trivy-2026.11.01.tar.gz",
       "min_mcharbor": "2026.11.03",
-      "signature": "ovDjT4jSC/NoWefgALRzUKAuMx6L6Yh4uY3R4na1klO7UV+mVKwCEixkFUvufjp6nEim9tkwU6OrRTZELPNxAA=="
+      "signature": "Io4MzHIFSutGn5BzmEkYa8pAQhMI87IyWWM1o+jPOfnuimtevQgXEFCLLC75O0Adsk3+pBWZd553N9BJMEBdAw=="
     }
   ]
 }

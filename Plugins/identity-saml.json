@@ -9,11 +9,11 @@
   "icon": "plugin.svg",
   "versions": [
     {
-      "version": "2026.10.01",
-      "build": "202611270712",
-      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/identity-saml-2026.10.01.tar.gz",
+      "version": "2026.11.01",
+      "build": "202611270958",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/identity-saml-2026.11.01.tar.gz",
       "min_mcharbor": "2026.11.03",
-      "signature": "RMXR6YTxNwdb5GnNWHwFETjyRF2wmGQhoQQHid9JTxxc6Dke3+xwahhJUkD/4WqfKS5zMtz79froPpecYVCICw=="
+      "signature": "GBfBvq6QBlj7Yhgxa5UTh6GuVaYo5jntYJ3tsiBAupQAJcEAAP2tj049ITBrnlJx8Iu9IU3e030SVu1uH2FnBQ=="
     }
   ]
 }

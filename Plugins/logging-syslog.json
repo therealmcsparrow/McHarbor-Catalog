@@ -9,11 +9,11 @@
   "icon": "plugin.svg",
   "versions": [
     {
-      "version": "2026.10.01",
-      "build": "202611270632",
-      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/logging-syslog-2026.10.01.tar.gz",
+      "version": "2026.11.01",
+      "build": "202611270959",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/logging-syslog-2026.11.01.tar.gz",
       "min_mcharbor": "2026.11.03",
-      "signature": "44bqeNoXxXW3G84ZwRjwOUUxKDx0UOqA1ephL0TZ3+F80uZ69Ob2VV2B+gWsXvoGLx7FTH1i1yEXUob3Fg+1Dw=="
+      "signature": "Nu3bAA23Ol7HSS5Fi/pvK6tty05uckTJWVC5J/AekyMNcRKOePrmlrxQ+a4bTeGQ5LxFxfjA+kiK5Ar1ZuDsAQ=="
     }
   ]
 }

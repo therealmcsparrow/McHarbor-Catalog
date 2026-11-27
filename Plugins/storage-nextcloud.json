@@ -9,11 +9,11 @@
   "icon": "plugin.svg",
   "versions": [
     {
-      "version": "2026.10.01",
-      "build": "202611270636",
-      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-nextcloud-2026.10.01.tar.gz",
+      "version": "2026.11.01",
+      "build": "202611271003",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-nextcloud-2026.11.01.tar.gz",
       "min_mcharbor": "2026.11.03",
-      "signature": "jcgupRoqxdng8K5dCirON0ObmV/+o4mSiiInkulylaY1/JCJZ8qZLOsG2rBzNrHdy/QQk52yvgTfvMqNQSJ/Bw=="
+      "signature": "OTd3l1DaNSRKOU/1mhwMMdSynFX97Yj73piTdjN19ioyRtCJSVZ6GsjNRuqIxK32gT4hRSniC5noKplG/OnyAw=="
     }
   ]
 }

@@ -9,11 +9,11 @@
   "icon": "plugin.svg",
   "versions": [
     {
-      "version": "2026.10.01",
-      "build": "202611270621",
-      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-ollama-2026.10.01.tar.gz",
+      "version": "2026.11.01",
+      "build": "202611270948",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-ollama-2026.11.01.tar.gz",
       "min_mcharbor": "2026.11.03",
-      "signature": "WRWcL+K/5CGjA+ok235h2/lPnjz5Qd/HHv9gslsftHIMMdXwLEDXxDhVxRsADcKzdFhm88D1EdNK+ynMXf56Cg=="
+      "signature": "/LtJ1E94R3N9r187dWoy+7u7aCWsACeWiBpr2Scu9ckOFenZL/CXW6M2FeEUGsuP2rxxVwKcR95U6/ROOzzDCw=="
     }
   ]
 }

@@ -9,11 +9,11 @@
   "icon": "plugin.svg",
   "versions": [
     {
-      "version": "2026.10.01",
-      "build": "202611270713",
-      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-sftp-2026.10.01.tar.gz",
+      "version": "2026.11.01",
+      "build": "202611271005",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-sftp-2026.11.01.tar.gz",
       "min_mcharbor": "2026.11.03",
-      "signature": "2TRv5OQU3Q5JraG7XsWoyrs4mJGYDffbG0WZPr7+c9mf3cTydOppqhW7VLnyuyPYXF3w2NSI1dWGl9RwH6t2Cg=="
+      "signature": "KrFx2RJ4ztDCg5Gkl2JeA7FHlQCQ/d6vvfHg/dm8fFJbxm1RjjlRAizMvBMdaI+QEvmo8LWs9yEVy6DLHu1aBA=="
     }
   ]
 }

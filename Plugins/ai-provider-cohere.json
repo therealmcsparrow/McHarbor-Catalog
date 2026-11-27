@@ -9,11 +9,11 @@
   "icon": "plugin.svg",
   "versions": [
     {
-      "version": "2026.10.01",
-      "build": "202611270617",
-      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-cohere-2026.10.01.tar.gz",
+      "version": "2026.11.01",
+      "build": "202611270945",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-cohere-2026.11.01.tar.gz",
       "min_mcharbor": "2026.11.03",
-      "signature": "r2gH/Q9DRs2O83vn+Uac9jDDHBpTg20WSAf2Mg3uJfE/JifCnyz4/GoigdbvNRltvGJWYeka0kkdU2nSsnpYAw=="
+      "signature": "JOCjXqmTh0Flgq7TV5SPZysLiUdEEEtdteaKp/SJ4aJXk9WBqwRPL+dV3bWTQGhsL1P7e00qjb/ibPwh2/ByBw=="
     }
   ]
 }

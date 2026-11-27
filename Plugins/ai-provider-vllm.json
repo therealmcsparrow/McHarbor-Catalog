@@ -9,11 +9,11 @@
   "icon": "plugin.svg",
   "versions": [
     {
-      "version": "2026.10.01",
-      "build": "202611270622",
-      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-vllm-2026.10.01.tar.gz",
+      "version": "2026.11.01",
+      "build": "202611270949",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-vllm-2026.11.01.tar.gz",
       "min_mcharbor": "2026.11.03",
-      "signature": "yASZ/8y9F1+/UBDgMPGgDP9nbD/mr7HfvSjkP8FaFA/YHh5nDfO3bgzr829kreErc/s5tpcu2Qudq5gZDhPcAA=="
+      "signature": "9ITO0T9iRZaK2195Wdcl7KLU4kJol6E5g3CnTckXiMKPUvWAGW5kzIwpjX/9fFEhdDAk3YDQOuwX+45bGcZhDw=="
     }
   ]
 }

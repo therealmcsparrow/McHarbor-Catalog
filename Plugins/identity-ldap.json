@@ -9,11 +9,11 @@
   "icon": "plugin.svg",
   "versions": [
     {
-      "version": "2026.10.01",
-      "build": "202611270712",
-      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/identity-ldap-2026.10.01.tar.gz",
+      "version": "2026.11.01",
+      "build": "202611270958",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/identity-ldap-2026.11.01.tar.gz",
       "min_mcharbor": "2026.11.03",
-      "signature": "qm+a0fDnPogzzphclEkkgyFsKqFwFEpO8AB063RBbH8o4RcSptIY+w6qOceQmYI92aXLU+aZ9ei8baUJk14MBQ=="
+      "signature": "wpUYxlvrh8YTK+lidZ6lTLq/huYl4072uLF1xtDgLwUPKS7LlUWtqlMb2s3rDR12usrYtB0p7Z80YXPbpInBCg=="
     }
   ]
 }

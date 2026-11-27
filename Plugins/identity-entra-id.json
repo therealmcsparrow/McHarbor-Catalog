@@ -9,11 +9,11 @@
   "icon": "plugin.svg",
   "versions": [
     {
-      "version": "2026.10.01",
-      "build": "202611270710",
-      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/identity-entra-id-2026.10.01.tar.gz",
+      "version": "2026.11.01",
+      "build": "202611270957",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/identity-entra-id-2026.11.01.tar.gz",
       "min_mcharbor": "2026.11.03",
-      "signature": "fNIE6gV9BLv+0hBIm01KzA5g/tUE2Cpf2sEejRmLB+YdThKxBkmATJDENTlzpU8AUW/U+Kmq498kGJbkl7hdAA=="
+      "signature": "jUgKxGCH+eUuNuQDgeXcS3XPMh1zVu6DxVlS5BKNHbz6/+ztQg3AWwkcu085WC7WggOECO7Ffj+Cg86a+vwYBQ=="
     }
   ]
 }

@@ -9,11 +9,11 @@
   "icon": "plugin.svg",
   "versions": [
     {
-      "version": "2026.10.01",
-      "build": "202611270623",
-      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-discord-2026.10.01.tar.gz",
+      "version": "2026.11.01",
+      "build": "202611270950",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-discord-2026.11.01.tar.gz",
       "min_mcharbor": "2026.11.03",
-      "signature": "dfCpf8V3lY1pbmeBYQEUrmB+Xzub3OrXOL4U+++yX9BuuMCrcQH35MkpIWXfoK+nsn2P7l+gvrxHzeCx4ZkmAg=="
+      "signature": "eAFfe2swEK+nAWEPPi0F5S3rmUJZOE0V2qdNi6TAvXTW04IDf2ulBFfDYdL+ODlVqYh05vCE7zGG/O9gL2NJAA=="
     }
   ]
 }

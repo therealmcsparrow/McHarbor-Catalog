@@ -9,11 +9,11 @@
   "icon": "plugin.svg",
   "versions": [
     {
-      "version": "2026.10.01",
-      "build": "202611270713",
-      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-samba-2026.10.01.tar.gz",
+      "version": "2026.11.01",
+      "build": "202611271005",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-samba-2026.11.01.tar.gz",
       "min_mcharbor": "2026.11.03",
-      "signature": "46LbQnqxpt8FZYqPvxXMbkCWJe8IfzgIYgY+D5Dz4zAqGpVGaSNf3IWmwIwjw5nKALtlN+SifjV39jwkCuOJAA=="
+      "signature": "FdhymRmno+jFLMDtmV9vAk7ooR5c4wYgegDmWq+yEHvEONpRGhFmZwnLyLpGK8KWOdwZgPAg+UNVYVaZ7UxRAg=="
     }
   ]
 }

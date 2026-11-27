@@ -9,11 +9,11 @@
   "icon": "plugin.svg",
   "versions": [
     {
-      "version": "2026.10.01",
-      "build": "202611270633",
-      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/scanner-grype-2026.10.01.tar.gz",
+      "version": "2026.11.01",
+      "build": "202611271000",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/scanner-grype-2026.11.01.tar.gz",
       "min_mcharbor": "2026.11.03",
-      "signature": "J8KCTroRZV471eWcCc9DaBFKHtCi+ew9YVx1Tulkc30V5ikIACa1yjd4hg7kUTSkDRC5Hge/7Y+48NcUvIY3DA=="
+      "signature": "kitl91qia+CjXizJR+CV+z74Gujz4Ft3iVONnoYk4PlS2P39AruDngleN4UdTJcABML1cZdvCzF445aLTPv6Aw=="
     }
   ]
 }

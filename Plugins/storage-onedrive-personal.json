@@ -9,11 +9,11 @@
   "icon": "plugin.svg",
   "versions": [
     {
-      "version": "2026.10.01",
-      "build": "202611270638",
-      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-onedrive-personal-2026.10.01.tar.gz",
+      "version": "2026.11.01",
+      "build": "202611271004",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-onedrive-personal-2026.11.01.tar.gz",
       "min_mcharbor": "2026.11.03",
-      "signature": "LLa8Sc+x8jX08bh/gYOKAgbFdZMQw0oWaBPVRCtczN5XzFS4JLorBiRrX5an5y5usJam0wc7HT5vW/eVHVBeAg=="
+      "signature": "yUq166Sm2n3fiMIY2KWzEKwNAP2DijhTKDafxqxAhU6ZpbV+i7ydgEuPORjqFp4mevQrOXL0yBRZBjlllttsBw=="
     }
   ]
 }

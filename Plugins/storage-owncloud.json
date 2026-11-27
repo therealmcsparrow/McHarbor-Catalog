@@ -9,11 +9,11 @@
   "icon": "plugin.svg",
   "versions": [
     {
-      "version": "2026.10.01",
-      "build": "202611270638",
-      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-owncloud-2026.10.01.tar.gz",
+      "version": "2026.11.01",
+      "build": "202611271005",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-owncloud-2026.11.01.tar.gz",
       "min_mcharbor": "2026.11.03",
-      "signature": "/+/iPYYyfLoJ8uvqalv5mwl9GLUH3zLt2L0WZ1B8sUnagoFsGQE7p0RQuN0XqT4uEIE2YVuDBUQNfiwPBZ/oDA=="
+      "signature": "LV6wULJxZ1u66ks+HgcCZM6jb5Rw047BiLR2RkRh6MiudNNu1CJhdazMAVNRvyqxDN1WjYOEFUj5fIZY/AzMCA=="
     }
   ]
 }
