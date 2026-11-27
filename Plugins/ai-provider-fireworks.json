@@ -10,10 +10,10 @@
   "versions": [
     {
       "version": "2026.10.01",
-      "build": "202611120039",
+      "build": "202611270618",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-fireworks-2026.10.01.tar.gz",
       "min_mcharbor": "2026.11.03",
-      "signature": "78SbytjfuTSlPGMoDIpFPe4y2VeMqoxxxcy3WZgEDkyl66gkfD78hhiSX6SYxgmZ0MO6vOWCcZtFTXf8PbUQCg=="
+      "signature": "rx5W5yIyXfK5GZqtYCZathmxMoB5WBNtM0HMzacW8B47ILofDzrLzYNo0l6p5rLsIa2w8GKsJ181HQoleF5TCQ=="
     }
   ]
 }

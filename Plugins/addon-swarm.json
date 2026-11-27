@@ -10,10 +10,10 @@
   "versions": [
     {
       "version": "2026.10.01",
-      "build": "202611120036",
+      "build": "202611270616",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-swarm-2026.10.01.tar.gz",
       "min_mcharbor": "2026.11.03",
-      "signature": "CbVZIu3Bz8QkRUSu5GFElgl6ahtN8tIRKUc295hV0NvtHuWbidaOWYOlQ/3HD4NdwOShGdBzRn3T+ww7AwCFDg=="
+      "signature": "4RE0EOs4RFLbM77U1RQP/PbCUzALxuxUzSdd2KOB3CCvl6lPTGSiS2Q2jtDvYKN3OXKp0hU34iAuwirWMvn4BQ=="
     }
   ]
 }

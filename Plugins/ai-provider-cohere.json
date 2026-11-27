@@ -10,10 +10,10 @@
   "versions": [
     {
       "version": "2026.10.01",
-      "build": "202611120038",
+      "build": "202611270617",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-cohere-2026.10.01.tar.gz",
       "min_mcharbor": "2026.11.03",
-      "signature": "Ef4hJuihDS0KyYfkIPCkcfpArwMyKBv884wYH2aqdpqmOY2NA/4DmPot+hXWDiMzKK+W6CawtYgWGm3VDgQuAw=="
+      "signature": "r2gH/Q9DRs2O83vn+Uac9jDDHBpTg20WSAf2Mg3uJfE/JifCnyz4/GoigdbvNRltvGJWYeka0kkdU2nSsnpYAw=="
     }
   ]
 }
