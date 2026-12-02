@@ -10,10 +10,11 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202611271005",
+      "build": "202612022127",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-sftp-2026.11.01.tar.gz",
-      "min_mcharbor": "2026.11.03",
-      "signature": "KrFx2RJ4ztDCg5Gkl2JeA7FHlQCQ/d6vvfHg/dm8fFJbxm1RjjlRAizMvBMdaI+QEvmo8LWs9yEVy6DLHu1aBA=="
+      "min_mcharbor": "2026.12.01",
+      "signature": "iWzO5NKTEXXb8VVKYbJFh0WaJvdDl6x1IvbcjqqcFyhjp5advr01XY5RiX9gVvXj8oLlpLgy98Lmp3VJaE7NAQ==",
+      "checksum": "a334270024972c448ce7f37a3f27c13871f5dac2c7a592ef198c3897bda8fdd6"
     }
   ]
 }

@@ -10,10 +10,11 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202611270953",
+      "build": "202612022122",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-teams-2026.11.01.tar.gz",
-      "min_mcharbor": "2026.11.03",
-      "signature": "W/eYqFbUTXanR53rBiOcweRQiA29AT26pqNUCXGVh/Xps/E4RRvxjlMX/hT7UYKh4jerNwt3PZB67BEp3laSBg=="
+      "min_mcharbor": "2026.12.01",
+      "signature": "mlhbFyIf3ubjFnoFMb6XWTG6wrxHleTMSs6w/sEbdQDZ/hZgKWa67hE9aK/W9crbFJGUyBlGnSvlCNIdRaZkAA==",
+      "checksum": "ff82c4251d372fc8ccfc1546560877f3685d885e4d5c5b1e8ffe46f61b1eb130"
     }
   ]
 }

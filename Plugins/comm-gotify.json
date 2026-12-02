@@ -10,10 +10,11 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202611270951",
+      "build": "202612022122",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-gotify-2026.11.01.tar.gz",
-      "min_mcharbor": "2026.11.03",
-      "signature": "37ywODhTjtm8Rm/vNksroF3gijFX9Xq3ph3G2sE7Qwn/dPjfnCBYIB8LyN8ptu83OHaT6/3wJxBqc1p1/sWvDw=="
+      "min_mcharbor": "2026.12.01",
+      "signature": "v9bATqrOmxC+/hpzHuy4bQJzawmmdA5tXvS1f6WmEgLsH0WhzYa9DJoqxoAGH5HCxMUT2sn2nsuU66rEHupCDw==",
+      "checksum": "1f69b13c865397ee9ce8b636d65653bfece536ce0b69cd5c264cb7f9db9a1859"
     }
   ]
 }

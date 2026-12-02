@@ -10,10 +10,11 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202611271001",
+      "build": "202612022125",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/snapshot-truenas-2026.11.01.tar.gz",
-      "min_mcharbor": "2026.11.03",
-      "signature": "E8Bl0pJMtxxd8WFIcPV2Ll+yu0oIN1ldsXjvmsI/VE9CA8vFYwrDm9hhSsvg6gP/P6mu3cBu2TNKADxAwnOMDg=="
+      "min_mcharbor": "2026.12.01",
+      "signature": "YtpdS35jaNALE/vB0GjmQHtrKI5RHM0k8lw35aLfAtDip/MIcbwzVllqwcpn7QXW5xW0O6xKvoBscUtnR4T6Dg==",
+      "checksum": "7e0f70930801fab9ba610e4d65db409bb6845d2040e9e12442348e2bc152aa41"
     }
   ]
 }

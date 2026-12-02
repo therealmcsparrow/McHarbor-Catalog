@@ -10,10 +10,11 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202611270952",
+      "build": "202612022122",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-slack-2026.11.01.tar.gz",
-      "min_mcharbor": "2026.11.03",
-      "signature": "z9MZbqbTMXaWTuIJ6CMX1M3/SII/Ut1S2ZSHZ5mNenF9ql+kbnXIgj1r1UDlp7g5vXfytN3mZMtx1mOUXLbBDQ=="
+      "min_mcharbor": "2026.12.01",
+      "signature": "xAiU6dWO1coJvXNIuGhRtZe+or1kuvfcI6/Fp18Aa1wVwlDCMtOh94nHbhXRJsnMXGWm866hvBD2OyT4IBfiCA==",
+      "checksum": "241432fa7df69966104a50b28141c780095124dae2666929736e96850053f04f"
     }
   ]
 }

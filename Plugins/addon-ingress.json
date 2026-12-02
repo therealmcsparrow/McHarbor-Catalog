@@ -1,0 +1,18 @@
+{
+  "name": "Ingress and TLS",
+  "author": "McSparrow",
+  "license": "McHarbor",
+  "description": ">-",
+  "slug": "addon-ingress",
+  "icon": "plugin.svg",
+  "versions": [
+    {
+      "version": "2026.12.01",
+      "build": "202612022117",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-ingress-2026.12.01.tar.gz",
+      "min_mcharbor": "2026.12.01",
+      "signature": "KROWiSUgsnNBnaSGa1gwWz7pU6Js2PwEzoZKINDhokHCYwSrIEANsokNVJR4EdE3v9dxFXkPnG/LnFbcsq96Bw==",
+      "checksum": "1182d3db668fb804c288bcdba8f9e68b63fb23ec3ee8be074e99530867cce3c6"
+    }
+  ]
+}

@@ -10,10 +10,11 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202611271001",
+      "build": "202612022126",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-dropbox-2026.11.01.tar.gz",
-      "min_mcharbor": "2026.11.03",
-      "signature": "uAa4ADLbzDxxEBVSrdE2ceF2dpFrEWwDlBEE0iOeFVfupO1f1/GIWX4jQ2L1xd32MvT1rHE6sjVXhklaz/WMDg=="
+      "min_mcharbor": "2026.12.01",
+      "signature": "u5D8lzFIcOfbTZV031kTAvS2+udv6/mMlaDXOVgcNVtfiyAsDWN9ogHq3/oHptvN+K44SlvF8FL7GIS3QWUqDg==",
+      "checksum": "adcbce765e20a8fba9a6bb8f1fb455e63b7de686ebcd8e7ecee64551f5d5f076"
     }
   ]
 }

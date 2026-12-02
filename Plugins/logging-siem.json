@@ -10,10 +10,11 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202611270959",
+      "build": "202612022125",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/logging-siem-2026.11.01.tar.gz",
-      "min_mcharbor": "2026.11.03",
-      "signature": "Oe+dPSeu4TAI3TInGo0mIfRo7Hww8txUljn3ycZ7CpKCFtLP14o1+YO7sPjxQ7WA76Zv9AJpQIMzPu1EyICIBw=="
+      "min_mcharbor": "2026.12.01",
+      "signature": "PYKI4tklU3tF1b9uuO10TT//DPp4E2/oJLgSQhIndxJj0oJR3VgRog8YY/EQv5THE6xmHx2IB6v6OdoWwHowAA==",
+      "checksum": "80e04ccd5330a96149f3dc37c89b0e8aff68736788eea3d3b44b3fecf81ebfa8"
     }
   ]
 }

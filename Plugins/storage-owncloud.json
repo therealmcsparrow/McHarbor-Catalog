@@ -10,10 +10,11 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202611271005",
+      "build": "202612022127",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-owncloud-2026.11.01.tar.gz",
-      "min_mcharbor": "2026.11.03",
-      "signature": "LV6wULJxZ1u66ks+HgcCZM6jb5Rw047BiLR2RkRh6MiudNNu1CJhdazMAVNRvyqxDN1WjYOEFUj5fIZY/AzMCA=="
+      "min_mcharbor": "2026.12.01",
+      "signature": "urgKQd6aK21hvIMIt567rHhYQPPSfhVLu1nwCgMj0s1oMKsfhGkWeHNAwzvxiFRllZtJiUbj0l7nXUZ9sdRXCA==",
+      "checksum": "14dfd9e796e31427d19ecb8f08639c845a0313815c617d56e34559e610f5136d"
     }
   ]
 }

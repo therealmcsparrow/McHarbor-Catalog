@@ -10,10 +10,11 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202611270953",
+      "build": "202612022122",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-smtp-2026.11.01.tar.gz",
-      "min_mcharbor": "2026.11.03",
-      "signature": "mgVjQp2ipczuV4mShehEy99R9m7EKSP7uMFDdSeMfHEIcpWk0H8sPaKCti+8NNv3miDcT/AXKQUjesnSFFY4Bg=="
+      "min_mcharbor": "2026.12.01",
+      "signature": "o3R77LDh9ez7/51H+1puOa3G8bvDgVw8jgENtAOsFG1VqOkWLtE6hERk8baYWIaMIdWtHCJfnWGrKHtMhEY4AA==",
+      "checksum": "9d501b7231b1dafd6ed231b838514601317dd10af220356aa4450772a4d26d25"
     }
   ]
 }

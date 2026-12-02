@@ -10,10 +10,11 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202611270948",
+      "build": "202612022120",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-mistral-2026.11.01.tar.gz",
-      "min_mcharbor": "2026.11.03",
-      "signature": "CWZsgDqy9loyPdwsGpe1lFTQHUVLsGMZ6DZ682QkiJ3y6MZHSrPrGmrqCS4rnrUz5GpfxViNFssQFYaG/sV0BA=="
+      "min_mcharbor": "2026.12.01",
+      "signature": "xQW+Z77zPz7gb29EcUypS7C4mt7EcsNdaBGJIdTCb26armq4dvBUWYaDv6SZTZiR4y9dEEj9VnWqfuxyCMSADg==",
+      "checksum": "4effb2cfee093d512a5388c5a7e5c58e419bda4aeed8faae12548667499389a3"
     }
   ]
 }

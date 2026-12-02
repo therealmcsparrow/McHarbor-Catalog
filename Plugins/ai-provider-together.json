@@ -10,10 +10,11 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202611270949",
+      "build": "202612022121",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-together-2026.11.01.tar.gz",
-      "min_mcharbor": "2026.11.03",
-      "signature": "P+0URy2OdGieIycQGSsxEEjk/TSsYdHLIT49XXAgw29b95krqDXKB89KxBWKa0gMf0CEhuFO+L3Al/QO5qtnDA=="
+      "min_mcharbor": "2026.12.01",
+      "signature": "9AOMKqC4POKly+fnmoApLw/DH6s8ZKjmfp+Vq3Id3rkYTpov+ztm8k5J2lcqHTSfyqnVF7HwoEM8F1QQGNUfAA==",
+      "checksum": "144373b3414fec85a8309a39702166aecd516c9800470214e25823b6363fb067"
     }
   ]
 }
