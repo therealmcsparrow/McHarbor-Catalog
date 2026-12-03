@@ -10,11 +10,11 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612030432",
+      "build": "202612030557",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-nextcloud-2026.11.01.tar.gz",
       "min_mcharbor": "2026.12.01",
-      "signature": "IE23eLJeEwq4sK1x8hOIOmUbFU0n9jChoHBs3SRPrpgnxcq1/MYg98t4Q07ihFraO2nlBSmdLcTCYYxSzU+sBg==",
-      "checksum": "f6c5485f97ca63c7099fd67f1fa01925117275952db5e77ab81a4702d59c2a9d"
+      "signature": "IsCjTxdwLX2HrBFq0cpjlA0CDwBzxMr3TkblXh+xmjq01rN6wAPOPXQa6V6xilMbOmS0KI1obax/avitI2e2Ag==",
+      "checksum": "9a7365840f55e802904e86fa679b28bbbbf1d51d2b242762f5dc286967e63fea"
     }
   ]
 }

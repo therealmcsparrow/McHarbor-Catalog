@@ -10,11 +10,11 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612030427",
+      "build": "202612030549",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/identity-ldap-2026.11.01.tar.gz",
       "min_mcharbor": "2026.12.01",
-      "signature": "72ndayesvEEoRdQKtm11yO+7Vpm61S1Z5Wm306oBLsm2C5qOaMG2c8cygKT+eIOklH+GUX3p1zbDA8UP4i7aAQ==",
-      "checksum": "18be8f66c06c7747ae8a88de39a098ac153b63111cbc7b442bb4f4caa9847603"
+      "signature": "V1RuNG2M+LyBBfEX2rcY2v/8xifADdmsr/SmG8DdQV8Q7Kju1ZkjlH2+NSkK9twQ4VYrbQh1UdI3TqI1dgI8Aw==",
+      "checksum": "e0161930d38931cea242aabecc126ecca06de313d8a1f4e750a3276ed32b6dad"
     }
   ]
 }

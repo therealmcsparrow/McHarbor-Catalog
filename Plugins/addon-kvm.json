@@ -10,11 +10,11 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612030417",
+      "build": "202612030522",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-kvm-2026.11.01.tar.gz",
       "min_mcharbor": "2026.12.01",
-      "signature": "zouP06S9fipR81uTn5gUHqAqfHfQSDbrTZnfcsaz30IKWQTqvBp1vAMM7JNMgWDfXGncOMA9LBqnHdH9sSq6Bw==",
-      "checksum": "dd201403efe12da95e7f5e6073b03471b816b7e2c0f8f8eed5d26b9bb88273d0"
+      "signature": "5nWQ7lFwfVuWVm7O1c2XYiajrL5anPi2qRAochI7hroAZN1rxONXTlyqtLPf8ynMHciW+LLCRXgVq9GMNJSUAQ==",
+      "checksum": "af64b12a1c71954a076fb256b351d97e0189ad7ca34b784f139c5c2f4f52e0ca"
     }
   ]
 }

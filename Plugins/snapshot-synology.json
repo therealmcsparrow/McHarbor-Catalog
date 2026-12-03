@@ -10,11 +10,11 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612030429",
+      "build": "202612030554",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/snapshot-synology-2026.11.01.tar.gz",
       "min_mcharbor": "2026.12.01",
-      "signature": "og0mh6DvTR8iLo+NXMMx6jiIwYGmtrcsTRRad/oQjEM/DhGzowEgVCgfouqWYBzrumxT9YsDTuVx9nQVIEOMCA==",
-      "checksum": "74387c07a5cc7e3d7936c84de5cb6ce8a9c5aca1c5aedb7a7165ff5290a50294"
+      "signature": "zj8dKAnuvl4INbAWS00F37VUxWA3mOyJp1z1jId/sCIJIVz0PdflPdM3mncsJkmHDKIXde3wXhIBej4Q50HMCw==",
+      "checksum": "0f927cab33d0db65ff3200edcb9d3c51f003c65efb36f4eb6028d7c23d40bc89"
     }
   ]
 }

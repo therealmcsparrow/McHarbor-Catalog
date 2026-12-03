@@ -10,11 +10,11 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612030432",
+      "build": "202612030558",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-nfs-2026.11.01.tar.gz",
       "min_mcharbor": "2026.12.01",
-      "signature": "0YGGNpV1n5o7jDV3WWxTkXFtt6n6tWJ5sORIF24y5NiSMyDDheCZMOWvwMUFEy2nMQ4ODyhEnPn8YjSaKk+bDg==",
-      "checksum": "b1626f072f7783ef24e8723a4ce060c3a9aa5c7f067be8f86e294c50ce3c88fd"
+      "signature": "VMRTZ2VGVJ3b3zMi7xC73WaQfa63e65uFv6I+iP46YHn15TRwGpvgXSqlGjr0ZOH3x5o/AHv0w34h9MeWHaIDg==",
+      "checksum": "56656fece082f0127ff57f394efdfd06459f123d26d6a828e67801aafc1e64ce"
     }
   ]
 }

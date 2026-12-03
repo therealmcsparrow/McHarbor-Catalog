@@ -10,11 +10,11 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612030426",
+      "build": "202612030543",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-pagerduty-2026.11.01.tar.gz",
       "min_mcharbor": "2026.12.01",
-      "signature": "bq2OmloFIsb2vxfDf8DTyexL2Jdg+Ro78dWdtH8ejYGHvNdiiSr5lWIRRs1Xhvx8IOEG7Wd2GxZ7lVqa+yBhDg==",
-      "checksum": "1341061269f2e1c4949e42f54475ce77634e398ebf4bf680f2d62dce138e2425"
+      "signature": "1AurTNOTwP0bbKq7wQI2TiwFd4KV917yVONgAL0YvWVANjo+innRgKGH/vdX0X5W+C61LLprjXcM5KzGF8yqDw==",
+      "checksum": "cc15ca14fd64b5a9f32680628c614ac16530352040969b64624d15ac924a8d10"
     }
   ]
 }

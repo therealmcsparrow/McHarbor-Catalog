@@ -10,11 +10,11 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612030423",
+      "build": "202612030536",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-gmail-2026.11.01.tar.gz",
       "min_mcharbor": "2026.12.01",
-      "signature": "5X1YZgizkFejZ+zA8cHMz9HI6m5d4hQ/xKdfcWcKsdm6XIlBsZFZLyN7jvYdcsbu4TMrbwpFDWOAPYBj0lTbBQ==",
-      "checksum": "b442b5f5743945c777f5dc70c90d75627e9a4b665aba679758bf842eeffa1c9e"
+      "signature": "r+pZS79XHCfl+TXd6CtPI8GOU+14Yl9ZXJeZkoNAiOLndMl2cRzGRbSrqC95hpZGBqWBhhikDv9GQ8jaEFSzAQ==",
+      "checksum": "d2f29fda4a18c4a4b7338843f532c4f7572e28b2d68e1d3d8025298f6b9313d5"
     }
   ]
 }

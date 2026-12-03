@@ -10,11 +10,11 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612030424",
+      "build": "202612030537",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-ntfy-2026.11.01.tar.gz",
       "min_mcharbor": "2026.12.01",
-      "signature": "RAQSuzbztOJSGnAI6KrKoUhxe0TWYZxyIx4jP+rV8ddjxLUyN5/Ub0L3fxl4y91229xF7t1/1Y/kN5TKpMCKBQ==",
-      "checksum": "187640ada56704072cdad368bedfdffee7cea547e739fdc2a79345d2706b7d8a"
+      "signature": "peMmHwmBqpaTFxgZNKjssgP/wVZbIMmOIKNBHdoUuOJRUtxxX0dZaPowEVTNpyIarNohQ+eyOA8DKXtf1391AQ==",
+      "checksum": "8458b802bbb74312d15c3b6e026b0d1f0b5ef72e0def39d4049b6169b9c0dcad"
     }
   ]
 }

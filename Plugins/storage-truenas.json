@@ -10,11 +10,11 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612030435",
+      "build": "202612030600",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-truenas-2026.11.01.tar.gz",
       "min_mcharbor": "2026.12.01",
-      "signature": "Ivlge1PZOk9oVCZII7oDe+tDSoc1Ji4lcI9ifiOiBtknrRvAfRSmoLcVoegzmRVFelyblKzUoEGH58M6jlplBg==",
-      "checksum": "886deef425a489b3ed38487ed73d84698c4801305c59935de55baa66b9e8d510"
+      "signature": "bL+F6oFVy3OCCjUXOdpimRUbdAnYiq8pYfT7iKcjfMDFBNF1IghakZZTNWZoeg/K8ttJoj9I6sqInD7UByebBw==",
+      "checksum": "18a6b75b66444ed8a2256639332dc06a797b762c97ab40d7c868fe376576a2cf"
     }
   ]
 }

@@ -10,11 +10,11 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612030434",
+      "build": "202612030600",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-sharepoint-online-2026.11.01.tar.gz",
       "min_mcharbor": "2026.12.01",
-      "signature": "z53Q2f1M4jayhj08oZo/Q9EV9BOHihgyi0wkshv8W1putteIpiwj6xhsUXIwFKs/A/9NRoAIamxH/fOLvVfeBg==",
-      "checksum": "a6d1ca4219c3cac37c7613db3c4a576dcd1327e474547e8d88cbba5b7509b332"
+      "signature": "9ps0jF2ZtxBPlHjjB9Tn9/o9a2qNCUSaZV16pegRJASKvs0PO87+j75SGqzFLC3vhlbFyONzfPvG4uchBdmlAw==",
+      "checksum": "7294003eed27cae8e3a1a4dcda0ceb0041af3e9d54f238de96595685316d4dd6"
     }
   ]
 }

@@ -10,11 +10,11 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612030418",
+      "build": "202612030523",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-reporting-2026.11.01.tar.gz",
       "min_mcharbor": "2026.12.01",
-      "signature": "r0P7SpTRS6v9QAUELp1wgBYljVeNfXFJMUg/DGIjDFfrD+jQMLDSbFtL+Bq9N1+Kdd1cq+efh6SFZkdH72rYBw==",
-      "checksum": "7aede92c26b7f49a6cf094fd1b645a455f09f3d39b23368ec067e0d30b786066"
+      "signature": "K5qlhrxBLDPw0WG8bvY3D3gpIRtcEst6v0is4T5vk7zi1pdvxoOuWXo3Dy3/LQOHzgrwp7gFYiQVffOsPCuSAg==",
+      "checksum": "de074da6db2cb70f1fdc36116c080b3cdc0acc83248f6ef5c79788b767533ba2"
     }
   ]
 }

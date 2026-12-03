@@ -10,11 +10,11 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612030416",
+      "build": "202612030518",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-kubernetes-2026.11.01.tar.gz",
       "min_mcharbor": "2026.12.01",
-      "signature": "ZFnmPYNKAWEW+FQLgOETfDvDfYsHwTwCNJnJ+8XiM2DScMBWE+vXaMdNl/6gh+ZrnNTs9cobgq8ZDzlhFPztAA==",
-      "checksum": "2d1cfeb7fdaa3a729844640b029d54f179d06242cb54b101187423b1b1c782c8"
+      "signature": "aRBI2P8uKQfvquMTeEJLCr8DBs3ARzOV6j8PPoh+AGEoJ7ga4DjB/LZR4kbkDe8rELumWlGYoInksfxQ+e7fDw==",
+      "checksum": "f00a0904420b3358410b41550dee567f31d4dc9340596fd534ecfa021048ae28"
     }
   ]
 }

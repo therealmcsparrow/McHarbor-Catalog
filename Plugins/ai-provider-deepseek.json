@@ -10,11 +10,11 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612030419",
+      "build": "202612030526",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-deepseek-2026.11.01.tar.gz",
       "min_mcharbor": "2026.12.01",
-      "signature": "STgYf/Ez5FKWjYu35JGa1HejB+TFvpIzbUZvPy6TtcIFLhD5Eyd4n/uYVVr+9MJZKepfdbV0Pla48COxCe6KBQ==",
-      "checksum": "3211250a9b828298aa59bd6ec04911ce4cb1668b353a93393f26bdac625d3c25"
+      "signature": "DkquNwcOT3rb48kLJ9y3z0+JU356eU8XrS9WLWTM4chRcdyYOH4ATswNQFxF5buSgzk3O52rJZEucHk6BF6BAA==",
+      "checksum": "adf1f41a7ef5cc067c5b1ec5c62b3017e826c32f4b8a07609da40599e54175a2"
     }
   ]
 }
