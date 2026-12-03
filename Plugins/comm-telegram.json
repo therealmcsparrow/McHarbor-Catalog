@@ -10,11 +10,11 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612030539",
+      "build": "202612030953",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-telegram-2026.11.01.tar.gz",
       "min_mcharbor": "2026.12.01",
-      "signature": "vYlsiIsRligvwEkPMFKk4Yi03Jr1dbdAih1aqpc61F/IBh5OrKmKRZmTSJ9A9brQ5Ing8HEzoO9OhkyimDr9Bw==",
-      "checksum": "d4589c3c1179c7d79c5cfe8698304a6c9c37e913fa95d2fadb6d8eec931f331f"
+      "signature": "TDnshGnpds+JKJmxPWjDTsovGQk296mAeaZgyAhcToH+h3M1af0GlFH9+Teyct0KMGjPeonbwEcvfyvDsg6LAQ==",
+      "checksum": "4f2c46840d2d70ed3d782819b6cece690526f2c0cb195c221671dd84f37f3f7f"
     }
   ]
 }

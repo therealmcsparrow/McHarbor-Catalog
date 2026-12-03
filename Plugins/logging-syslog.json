@@ -10,11 +10,11 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612030551",
+      "build": "202612030955",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/logging-syslog-2026.11.01.tar.gz",
       "min_mcharbor": "2026.12.01",
-      "signature": "urVCSzZDGAJ96btp489H7+2AB2f7UwYg4D4iK78fTAEcmVYyg0Gt9jiS0t60Siv+bZ/WR/JZThqu5U5JKrk8DQ==",
-      "checksum": "812b4a1307fcacddda5d31ff4518967a9deff847872e6167a9d3776f90aabe03"
+      "signature": "2hGz5tJKAqw2ncFtWRXxb8IXkAHtwy7mSz66YBG2/tcsVXF/oConlP5R4EnN67r4kA4BozAEwtocZ3RasHHIDQ==",
+      "checksum": "92238f7d2b0796b6047fc8ca2712e2ce6a98e06d6bde692480aed3ef1ac0ea38"
     }
   ]
 }

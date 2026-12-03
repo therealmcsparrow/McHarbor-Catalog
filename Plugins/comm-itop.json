@@ -10,11 +10,11 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612030541",
+      "build": "202612030954",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-itop-2026.11.01.tar.gz",
       "min_mcharbor": "2026.12.01",
-      "signature": "AeH8/fuNBCUbxcFEqaGXsnmXg7f6LAstBhzo7a1NcDJHLQ4R4KCaxiQlHBCItut8S9m0EOXqjlzLiJ9XL1XgAg==",
-      "checksum": "679d714d6280aba7dc6d15c17a24d0f712fd98fc45ccbc6db9615200953af23d"
+      "signature": "gfz2sNcomlKlIIlt/cXDbVcj48tcad+3xMhX0iEPFImh+epWXa4q7ojIft6kNoco8SCAb7oEAzQytIQBJeh6DQ==",
+      "checksum": "74db9f36c22ed3a76dc523faeef6a1887a071dee8d1875354837e66c9d854334"
     }
   ]
 }

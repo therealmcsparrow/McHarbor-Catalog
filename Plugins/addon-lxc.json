@@ -10,11 +10,11 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612030522",
+      "build": "202612030944",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-lxc-2026.11.01.tar.gz",
       "min_mcharbor": "2026.12.01",
-      "signature": "cLH2OHuajpSB8xskdlxdvhdpLJ86rEDQW+UfcY2X6lDO1uf8PRobGdi1Ih579vSQWF6JKkefCIlQdmDVWtG8Dg==",
-      "checksum": "4d3e97bb3528e55b898a77a36514187a5340a01112b380ce8ae80ae18cd46954"
+      "signature": "NCbd0NUZ0TLdfz0ohmsh82XBLjJHgNnqDE7oDamS7KN4L19V/WIBbRbMlJ27osxqn6ILDkqMBIL47WmhyKsgBg==",
+      "checksum": "c7b11cb77b163d45cb73d08e6409c3bf40e781466fa208ba42f2f7b7ba3923a2"
     }
   ]
 }

@@ -10,11 +10,11 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612030538",
+      "build": "202612030953",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-signal-2026.11.01.tar.gz",
       "min_mcharbor": "2026.12.01",
-      "signature": "MwBLlymPYdRaZ2BxX3yiT+avLEEdXHlgf6W1V0QOBZlUhJ8pHXTIwIN6VzVbOrWlCUhehX0A4IL4Yzvud0wzBw==",
-      "checksum": "e2afc727944a8f4fa526c3296ec7edebcad2278b6f5a2e48a64706c5c96ddc46"
+      "signature": "KY+QoBsecUbbSvs01fDxifrOaySJ7eVh4Piaev5hnLDXyKnP3kGG0zJg9yWhEmktlNgDCgtR0ejoaaXjvpJLDQ==",
+      "checksum": "a1c3fce62eb6a354bacc6f8620cbd33fcc5f9557f45bb05f9311184b0be8728f"
     }
   ]
 }

@@ -10,11 +10,11 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612030558",
+      "build": "202612031005",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-onedrive-business-2026.11.01.tar.gz",
       "min_mcharbor": "2026.12.01",
-      "signature": "Y8XO7x8PY26X1BxSKD8ufUcqkmiczIH3AlH7SEWmgXSbKNl8F9ryTABbbIbixDMI+OW30sqpRq2xTYkcxXjXBw==",
-      "checksum": "103f6f722037e6cbd5e5341ddf1e8f4932bb236ba15d74ccec71513c6522180f"
+      "signature": "SCHH59t5KcwhhS/a27eWsA+gKgJi+99BdalXxi8pBwItjYmfjX16a/c+AkYvCqY6PJ4pqmh4NrIbzhcVwZd/Cg==",
+      "checksum": "cc9a206bf41f4e06f33b19fe35f94cad75c173517c3a26c9eca70226b5727226"
     }
   ]
 }

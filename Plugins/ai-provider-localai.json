@@ -10,11 +10,11 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612030529",
+      "build": "202612030949",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-localai-2026.11.01.tar.gz",
       "min_mcharbor": "2026.12.01",
-      "signature": "pNv3ZxvT6REcclqoDhU4or8wJDb6o9gGWCNdzx+nBN8HELE2IasK+DYMD1M2jM2mhYGU1iLFRi2VdmGccISaCA==",
-      "checksum": "66c0a3ab2cb7288102b1629e8eedb9d34e3bc6b99e1a60ca8669966fdb7ac031"
+      "signature": "EKXIDabIATpO7KH4WteqnUqJs61cNa06s4FS7mhgTSmZ25JByo8ol6m+ijC/Jv4PiIr1/JgnXDkDAgKzIh32BA==",
+      "checksum": "afdd6d4bef61a94966c09dfc530cdf76e98e701c637a920e4685b237e92f71d0"
     }
   ]
 }

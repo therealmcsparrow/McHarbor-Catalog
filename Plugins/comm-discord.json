@@ -10,11 +10,11 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612030534",
+      "build": "202612030952",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-discord-2026.11.01.tar.gz",
       "min_mcharbor": "2026.12.01",
-      "signature": "Wr8CqxNVBU+k/B/GLxg5xu7EAOk7B3k3yRn7dJ4XnNnjdGBWv3zUfybL/3noJG2wcYSr+GHU1MzlAFpksqkaCg==",
-      "checksum": "fa64905ffd26b198bfca2dba5aff6690b71c212635f54104a0ae152aff060b47"
+      "signature": "SLPzxZzgCUcsMblkmQA9FQQS7FFaTKlVofSw9+U79ZZH5pUJwSPKuJ4hjy3etc8BOefF/ltrzJdp+IaBiTwrCg==",
+      "checksum": "55cd52c38cec68f2f50a627864ed4923299c7a3ac39c9e0c5eb4a391ace6daed"
     }
   ]
 }
