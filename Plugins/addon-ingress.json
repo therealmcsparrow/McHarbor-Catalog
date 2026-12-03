@@ -8,11 +8,11 @@
   "versions": [
     {
       "version": "2026.12.01",
-      "build": "202612022117",
+      "build": "202612030416",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-ingress-2026.12.01.tar.gz",
       "min_mcharbor": "2026.12.01",
-      "signature": "KROWiSUgsnNBnaSGa1gwWz7pU6Js2PwEzoZKINDhokHCYwSrIEANsokNVJR4EdE3v9dxFXkPnG/LnFbcsq96Bw==",
-      "checksum": "1182d3db668fb804c288bcdba8f9e68b63fb23ec3ee8be074e99530867cce3c6"
+      "signature": "X1zaBsHTBXF1+8M8bn39MUx6QZBCojWUt2SqHA1RnN2Jx0pHLDXyw06T/tQrscyWLHH3Svw3drr92NgBA/fcBw==",
+      "checksum": "eec55b5bc84aa048cf24d141c72b39df2e457c778abef31f5528d28b402b8aff"
     }
   ]
 }

@@ -10,11 +10,11 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612022126",
+      "build": "202612030431",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-ftp-2026.11.01.tar.gz",
       "min_mcharbor": "2026.12.01",
-      "signature": "P+3fRFD3FWYsayRioPsh2UEURCV+2oAWTGm50+WRDsceDOXWQHuq3lThMmsl35z/G0rMERHFIABXD2DqS+jZDw==",
-      "checksum": "0db21b0c3d81e556b0691386d5da05b5479caf03cde82f61d861ec6c24ce729f"
+      "signature": "E3zmF1f/NiZAxR0TC5ytCPfFMoPhOmPQJoP8wlZxIOMi9E4suD6F6YV4VNmf2slb9mNlW1hADSG1csL+bxD4CQ==",
+      "checksum": "f8411076d8d3750e56e0fea1400bf4b2a440dcb8af841ddefc6f346684ed5e74"
     }
   ]
 }

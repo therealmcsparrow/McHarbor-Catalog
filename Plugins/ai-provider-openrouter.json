@@ -10,11 +10,11 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612022120",
+      "build": "202612030422",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-openrouter-2026.11.01.tar.gz",
       "min_mcharbor": "2026.12.01",
-      "signature": "NDzJ7NURghWk4wF8aQe9c3UAVf+4LQu+bH7gVf6G742PoEQ1v6A3z7RmSc5VtLcoUXCNKvHzEtHMODcw3Uh8BA==",
-      "checksum": "5bae750a60f73fdeb21928fdb4da223cd0a3afa569860b275af8da3c9d738c8b"
+      "signature": "Jwqa/c7oOaeF+k6U4dkwXTQfaVTkVGuigFH/VBixLSVxrGE7cUZ0eideIyeDP3rvQG3yufxm9xFLeuowuR5yAg==",
+      "checksum": "96d343bc3930b0e9715a4e5258ee8bce663069a7fdffdcaa2637cc334e854f27"
     }
   ]
 }

@@ -10,11 +10,11 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612022126",
+      "build": "202612030431",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-google-drive-2026.11.01.tar.gz",
       "min_mcharbor": "2026.12.01",
-      "signature": "hQgDAAN4FtIJKLgHuONNJB9QBoDs4CcSLdQQ1GDeJyf1kx+g/cReWhtXg3Jag+PJ9/nAZd3hDdYQ93lwtoaMDg==",
-      "checksum": "b64347fc672db09f79d0e35d73b4e42675f86549e2d4ec8b29af2da8028ffcc1"
+      "signature": "sN08LoQVpyDTK199QNWf9bfmbON+GjTGI/tAQUeLGOla8AKkCHjKrh09SZgpqMTFFLTSgDenYJxBhtdYReqlBA==",
+      "checksum": "6196580a300d1fce3da73ac2106ad99802f8b6d2ea42b28087288927de4af04d"
     }
   ]
 }

@@ -10,11 +10,11 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612022119",
+      "build": "202612030418",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-anthropic-2026.11.01.tar.gz",
       "min_mcharbor": "2026.12.01",
-      "signature": "KFywwd7HHOcyARGGBEm38uhKO8JzNEy6gL+bVOVejxx/EOyyna3CxcMpfJx9lj6K37cFzvTLUTORa8I6yi/TCQ==",
-      "checksum": "eccacc722d6b99983c983c0c501afd432ff01448a9ee875ff731a790c47485f7"
+      "signature": "0zU6NUTrfx43c5+H1zswD2p4aNaMsw4HFluhVQz5vzkEbor6xkKxLZ/V7Se0+N+ghD5p65O7ls2pIWIybCxzBg==",
+      "checksum": "2d30a1165b2fe23154bd4f329bfd6bca9fa4ab21a97017e89efa7b0e24e4b044"
     }
   ]
 }

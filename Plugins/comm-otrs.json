@@ -10,11 +10,11 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612022123",
+      "build": "202612030426",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-otrs-2026.11.01.tar.gz",
       "min_mcharbor": "2026.12.01",
-      "signature": "Mp2EqHfplwF4940ft+g1mu1cSCR8ZC538dNxRdjgIEKZVna0FGdjgkg5lekRQz9QkfWK+gY/ck1kKIk02AUTBA==",
-      "checksum": "16758df1261c9c737d152bb3ca44f2630778bd9dfaca9d00a18e0074fe6e3304"
+      "signature": "rRjoJdKDHE0cnPlQM7k420J/4GfKa2oMPp9MpIndW5FjtWr1MwIYu4bZk3/jyaZpFllXVOVQkFNj8lHxjOC8Cw==",
+      "checksum": "7698bd38264c3be49f3af9cba4352226bca901b92325bd6ea7d2d2f426fcbbfa"
     }
   ]
 }
