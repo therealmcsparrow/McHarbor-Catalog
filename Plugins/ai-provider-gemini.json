@@ -10,11 +10,10 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612030948",
+      "build": "202612031535",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-gemini-2026.11.01.tar.gz",
       "min_mcharbor": "2026.12.01",
-      "signature": "Y37uCKNosyVmYrhuzT104NJfYkXe7vTxcAyuNcbM+KyNag7HlfWZ2rxITdv0QR6Ry+KAH6oq6lfV/UPxg7v3Dg==",
-      "checksum": "f0e0cf52aac9ea8b7f59d30a928c134104cae801a33838562dbd494deca031bb"
+      "signature": "z1YIwlTD/zEkM8YRBCyyWYagE0lyH6Qiskhto1hzI/e+Vv1A22MYdnwWZJkZVExY35QiFUzE3C3bHXt6jvWGCA=="
     }
   ]
 }

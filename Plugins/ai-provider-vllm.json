@@ -10,11 +10,10 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612030951",
+      "build": "202612031538",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-vllm-2026.11.01.tar.gz",
       "min_mcharbor": "2026.12.01",
-      "signature": "KJaBGvjYbyt7OdOuKLmGjOYdSEbP4IKjYrROoiPSsoTHBj4ghabmBM3rJY1bXU+FEnmPCge6BtS3TaxK4fgKCw==",
-      "checksum": "1844028fe745fb22add47d299d5de06c1a7df83d9a08b1cd5be92f751cf9d1f3"
+      "signature": "bhXavt9pVyDMc1KZG4OlAieY+MWMTrS6qE/XYNmiQbMM2SDlj6NXtDG6qKuMmTd6pvf7GPRqlRCsDPdUrxhIBQ=="
     }
   ]
 }

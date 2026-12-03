@@ -10,11 +10,10 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612030955",
+      "build": "202612031545",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/scanner-clair-2026.11.01.tar.gz",
       "min_mcharbor": "2026.12.01",
-      "signature": "gEnyHysOOLISNPPPwKub75EWSOIEOVWJAbhjIBvu3v2N+Ue/MkH9iCTP/DwLq3omz9C5mYlSKajedZ0NTqWzAg==",
-      "checksum": "1ea896476bef7417f3bc7a6dd67dcab0ada0589bdf5e2224e36594e98bf2f39b"
+      "signature": "7Y6Gzqiq1ysxx/cL9eyyG5VyGqWVgKiXmPjPHuHkKNdjoZfkWpY9MdXsufcQXhUXhIGNObaHuC2iDLGEPa/GAg=="
     }
   ]
 }

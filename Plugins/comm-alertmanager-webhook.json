@@ -10,11 +10,10 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612030953",
+      "build": "202612031541",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-alertmanager-webhook-2026.11.01.tar.gz",
       "min_mcharbor": "2026.12.01",
-      "signature": "8E91By8ykqW5e6KEozFH4zZ+Dm3TaI33JcqEv5xapFtRCW+zlr243cBMeonY9fXGsBjk/pbJhhYRe2qglqlVDg==",
-      "checksum": "25374673c6757bc3a2b7ea494e4723aaece4f2fde1baf8017e3bf1393f13b28c"
+      "signature": "7X5TxzPgpLxbAI/6iFqZtNEcDgIK0ac19SEykAuYjrikk37X6Md69tnGIEVX8ldiS38SD6XHNQT/gVFnzCyvDg=="
     }
   ]
 }

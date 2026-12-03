@@ -10,11 +10,10 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612030952",
+      "build": "202612031538",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-exchange-2026.11.01.tar.gz",
       "min_mcharbor": "2026.12.01",
-      "signature": "QKiTo9Af5C4i7BZ/yicshkU6EH4XTOqFGdOPoDqXdjKyyWAA3WJMDbJqMCfOeiruMHUUUNaIT2DBjfH1RLMpCg==",
-      "checksum": "74512d73c5fdc7a120af240f0820d330b9d73c2b6c95a6051cbdcaaa683f596b"
+      "signature": "XsDOZMemeWZvk651biBdDSN7oPVmNj4VkKH9l18oiZgoUgz1Q7yMxOtobfMUVS0fPdDPxi3CLsz7HORigUrbBg=="
     }
   ]
 }

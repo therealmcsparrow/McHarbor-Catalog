@@ -10,11 +10,10 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612030950",
+      "build": "202612031537",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-openai-2026.11.01.tar.gz",
       "min_mcharbor": "2026.12.01",
-      "signature": "UFuRHaNXibE8YLnP8SjUU1+DizpcPTBT5VD7S649Rn9N2m01HaD9+wTFLa44DeXmUlYb+oMv81KQVXau3ZNUBw==",
-      "checksum": "5f47dfb1ad2acf54163025b9619d960c2cc84455aaf58a17021267c30af919b6"
+      "signature": "3PZ9kTkFwuHJHaEh071QVZ9QHBW7chSXN4GmqSGzD04gCp1KdKK0pVfpzvVKRhXWe9me4yeDXTxei7dDignECw=="
     }
   ]
 }

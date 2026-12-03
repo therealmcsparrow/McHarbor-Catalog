@@ -10,11 +10,10 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612030954",
+      "build": "202612031541",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-glpi-2026.11.01.tar.gz",
       "min_mcharbor": "2026.12.01",
-      "signature": "CKW0RHqS+Unzaf2nBk7FpO92HwNdGwTAA4EcurR7T91KElA3DEqKwU3EFMk+2jxSP8Z4JEfHF5aaMAL+pk2rBw==",
-      "checksum": "27402c667e48e5249b5bbee229130d9734338fbed7d3555cca56fe54759f229e"
+      "signature": "B6dX3CuiI4upafLomQIC+3hdSYsWgUrssi0zV9b9rgVyTH6o/SohG2H5H9GeYhV3nIeLBso7eSmgGVoqt3SoBw=="
     }
   ]
 }

@@ -10,11 +10,10 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612030951",
+      "build": "202612031537",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-perplexity-2026.11.01.tar.gz",
       "min_mcharbor": "2026.12.01",
-      "signature": "WD+CmKZ5GnQrUt88VmRmRpFLSPRGK+Ixxo+H6uvS7itMT95qEKzNMDOu5XIbscoKOO/XljFGYkzhviTC5aEoCQ==",
-      "checksum": "202d8ecf7d02dec0277f3f4eb0f9cb00122eeb832034fb0ee4741eec3ad37604"
+      "signature": "lKInFFbAgTJtWaw58X9mnMt0e+/KH3wAe7wA5R9vT0OgXCyM8GClr+0zdjo0vNjfku1o54xRGBCommcr7Zi7Dg=="
     }
   ]
 }
