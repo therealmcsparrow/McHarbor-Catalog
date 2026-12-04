@@ -1,0 +1,175 @@
+{
+  "spdxVersion": "SPDX-2.3",
+  "dataLicense": "CC0-1.0",
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "name": "ai-provider-perplexity-2026.11.01.tar.gz",
+  "documentNamespace": "https://anchore.com/syft/dir/scan-f16785bc-1928-496e-90ac-530b8041eff5",
+  "creationInfo": {
+    "licenseListVersion": "3.29",
+    "creators": [
+      "Organization: Anchore, Inc",
+      "Tool: syft-1.57.2"
+    ],
+    "created": "2026-12-04T11:55:00Z"
+  },
+  "packages": [
+    {
+      "SPDXID": "SPDXRef-Package-ai-provider-perplexity",
+      "name": "ai-provider-perplexity",
+      "versionInfo": "2026.11.01",
+      "packageFileName": "ai-provider-perplexity-2026.11.01.tar.gz",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "2a8f869778f93a195a1e6083840926d40dc010c98ae10c6bb3d202a2aa1bcf45"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "name": "github.com/therealmcsparrow/mcharbor",
+      "SPDXID": "SPDXRef-Package-go-module-github.com-therealmcsparrow-mcharbor-83574c786c524985",
+      "versionInfo": "UNKNOWN",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "sourceInfo": "acquired package info from go module information: /backend/ai-provider-perplexity.so",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:therealmcsparrow:mcharbor:*:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/therealmcsparrow/mcharbor"
+        }
+      ]
+    },
+    {
+      "name": "stdlib",
+      "SPDXID": "SPDXRef-Package-go-module-stdlib-bf7ca17683347734",
+      "versionInfo": "go1.27.4",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "sourceInfo": "acquired package info from go module information: /backend/ai-provider-perplexity.so",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:go:1.27.4:-:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/stdlib@1.27.4"
+        }
+      ]
+    },
+    {
+      "name": "/scan",
+      "SPDXID": "SPDXRef-DocumentRoot-Directory--scan",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": true,
+      "packageVerificationCode": {
+        "packageVerificationCodeValue": "bfacb8f15ac1658eebc11128caac60d1afe5f59e"
+      },
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "primaryPackagePurpose": "FILE"
+    }
+  ],
+  "files": [
+    {
+      "fileName": "backend/ai-provider-perplexity.so",
+      "SPDXID": "SPDXRef-File-backend-ai-provider-perplexity.so-c15da7518b056f59",
+      "fileTypes": [
+        "APPLICATION",
+        "BINARY"
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "4dcf5a554c85f61147f3496b9255f38a227095b2"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "792aa8003a5b3e0fb690b626222f0a349aa72c197a248426fdf19afdd57a82b7"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION"
+    }
+  ],
+  "relationships": [
+    {
+      "spdxElementId": "SPDXRef-DOCUMENT",
+      "relationshipType": "DESCRIBES",
+      "relatedSpdxElement": "SPDXRef-Package-ai-provider-perplexity"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-go-module-stdlib-bf7ca17683347734",
+      "relatedSpdxElement": "SPDXRef-Package-go-module-github.com-therealmcsparrow-mcharbor-83574c786c524985",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-go-module-github.com-therealmcsparrow-mcharbor-83574c786c524985",
+      "relatedSpdxElement": "SPDXRef-File-backend-ai-provider-perplexity.so-c15da7518b056f59",
+      "relationshipType": "OTHER",
+      "comment": "evident-by: indicates the package's existence is evident by the given file"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-go-module-stdlib-bf7ca17683347734",
+      "relatedSpdxElement": "SPDXRef-File-backend-ai-provider-perplexity.so-c15da7518b056f59",
+      "relationshipType": "OTHER",
+      "comment": "evident-by: indicates the package's existence is evident by the given file"
+    },
+    {
+      "spdxElementId": "SPDXRef-DocumentRoot-Directory--scan",
+      "relatedSpdxElement": "SPDXRef-Package-go-module-github.com-therealmcsparrow-mcharbor-83574c786c524985",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-DocumentRoot-Directory--scan",
+      "relatedSpdxElement": "SPDXRef-Package-go-module-stdlib-bf7ca17683347734",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-DocumentRoot-Directory--scan",
+      "relatedSpdxElement": "SPDXRef-File-backend-ai-provider-perplexity.so-c15da7518b056f59",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-ai-provider-perplexity",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Package-go-module-github.com-therealmcsparrow-mcharbor-83574c786c524985"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-ai-provider-perplexity",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Package-go-module-stdlib-bf7ca17683347734"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-ai-provider-perplexity",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-DocumentRoot-Directory--scan"
+    }
+  ]
+}

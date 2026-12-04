@@ -10,10 +10,12 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612040512",
+      "build": "202612041209",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-sftp-2026.11.01.tar.gz",
       "min_mcharbor": "2026.12.01",
-      "signature": "5HhFhJq2ulLfLMx8+Uw3L5/FOZaKxNzP4X3kRxKzqkrvrJEXa7cZso9N98GpDtuA9x+0wW48kPPu+gXc6u3NAg=="
+      "signature": "KMb2if3rgmPjmn0EsalkvZGmK6L2RI39/+3evga4ySa8+n8oIulKP8fYCCsk9sISICmfU6RLszkghvuECAkvDA==",
+      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-sftp-2026.11.01.tar.gz.spdx.json",
+      "sbom_signature": "kUtcodhv9D9c/FnXH330Py2+am0yAu8dXOK1M4ME1arOXYbGTwIcPl60Ym7H1864g0OvAOTuEb0heX3QrVtOAg=="
     }
   ]
 }

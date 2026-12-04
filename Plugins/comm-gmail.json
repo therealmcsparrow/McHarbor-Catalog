@@ -10,10 +10,12 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612032210",
+      "build": "202612041156",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-gmail-2026.11.01.tar.gz",
       "min_mcharbor": "2026.12.01",
-      "signature": "Bs8eAEBVlM6RKFowsk9fFZYmFfoVfI96miUCjYvdasiSaiX4M4byBrcGmmn/I7IMk2kalYIy0hCSg8M51LfdBg=="
+      "signature": "FkBpiUtrNG9jOhQaCG7nVpX3BApr/7sjQOWlasysfvxRtnjvzTbzeKhCc4hzbTCieW01DVj8j8wyvfoQiONzCw==",
+      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-gmail-2026.11.01.tar.gz.spdx.json",
+      "sbom_signature": "YL4WsYmA8yzMNyvZZPYQgyL7te/rasahFxOwjUFcnKHuj8M16qwf6JXNh0X3WZuPIvriLo0BLyMESKlJVSDcDg=="
     }
   ]
 }

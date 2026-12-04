@@ -10,10 +10,12 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612032208",
+      "build": "202612041152",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-llamacpp-2026.11.01.tar.gz",
       "min_mcharbor": "2026.12.01",
-      "signature": "IpRux4zPhGK5qnk2Z4gZfekf4IuOB/1z5QXyg7Af87ULxKaq68tAiNy38CF/P0wXa6XP1/P2qeD2p8Kce2qAAg=="
+      "signature": "KFCWZJPqNf5pZc+c2w9oOK5ViTTNeaqBt/xqEwZli84z0v4AXQrCZsC1SVfcAcxN528ubj+dNzgcu/w5gyJuCw==",
+      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-llamacpp-2026.11.01.tar.gz.spdx.json",
+      "sbom_signature": "On4oeKXWKU1M6Yln5dqAxlWR1Gtwvyj3/6hERV4Fu6Hx5Fh1v4NOq/zT4Off5b4iXC27NmgAuWUmWwUxaVWuBw=="
     }
   ]
 }

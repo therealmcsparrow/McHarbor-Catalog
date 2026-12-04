@@ -10,10 +10,12 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612032211",
+      "build": "202612041159",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-whatsapp-2026.11.01.tar.gz",
       "min_mcharbor": "2026.12.01",
-      "signature": "+60o/EmH/o0B624YocZeGygfx66S3vPBTDmB0iNq5RlDOFScumWmxhQu4iur6epuBgOzCNmW/GKv2yDnZBUHAA=="
+      "signature": "Zx9mSsKFSo7e4/wQseVQycNwyU9X+t7hRlTBDdGORCVqiKnjeXw4NNq8WX9upUW3/itZXBI0Flmod+1nnwXMBw==",
+      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-whatsapp-2026.11.01.tar.gz.spdx.json",
+      "sbom_signature": "aThvSIvEzNWdTsiWpPd0TznVewbqEXqzCMa8J2REx49trJ3tuyr4lYH0dP6UU471/Aho+pCuq1Qq1yKO+asYBQ=="
     }
   ]
 }
