@@ -1,10 +1,10 @@
 {
   "payloadType": "application/vnd.mcharbor.catalog.snapshot+json",
-  "payload": "eyJfdHlwZSI6InNuYXBzaG90IiwidmVyc2lvbiI6MjAyNjEyMDQxNjI1LCJyb290X3ZlcnNpb24iOjEsImluZGV4Ijp7InBhdGgiOiJpbmRleC5qc29uIiwic2hhMjU2IjoiNmE0NjhlZGU1M2ZmZjU0YWNhYzUxZTU3NWE1YjhlMGFjOTlhN2U2OWYzMWNlNDZiZDJkY2Q3ODkwYjIxOWE0YSIsImxlbmd0aCI6MTAzMjY0fX0=",
+  "payload": "eyJfdHlwZSI6InNuYXBzaG90IiwidmVyc2lvbiI6MjAyNjEyMDQxODI1LCJyb290X3ZlcnNpb24iOjEsImluZGV4Ijp7InBhdGgiOiJpbmRleC5qc29uIiwic2hhMjU2IjoiNmJlODVhNTRmMDRjZTAzMDBkNTZkY2Y2ODVjYjBjMTdiZDQ0NDg0YjczODBkN2VlMGNkMjQyNjE5NmQ3Y2E3MSIsImxlbmd0aCI6MTAzMzY0fX0=",
   "signatures": [
     {
       "keyid": "102919d9f47c6451922fbd1454f5383bb00f85a818f1c15b7a4407c7a2db8d2c",
-      "sig": "7bkcHGpHhfwDQVZw9L+dBc65q0IRBdvfYb0tAkexFRiqtIPbDJDNIn8A3cRVBGIf4cnpdCAmLjO1bPQdTr2DCQ=="
+      "sig": "7kkxwos7DaJF0PsBZ8+MbrWDaPxpf9My8wvfxpBJuFbdT1pTVMByOa5cgaA7dbXK9uvWvU3ueZgx22PeMHtICA=="
     }
   ]
 }

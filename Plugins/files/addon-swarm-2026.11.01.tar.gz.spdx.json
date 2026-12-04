@@ -3,14 +3,14 @@
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
   "name": "addon-swarm-2026.11.01.tar.gz",
-  "documentNamespace": "https://anchore.com/syft/dir/scan-116f1922-ca59-42ee-a28c-f5e9204d8ed2",
+  "documentNamespace": "https://anchore.com/syft/dir/scan-5aee1a7a-c9f0-4dca-b0bf-cee0b06dac97",
   "creationInfo": {
     "licenseListVersion": "3.29",
     "creators": [
       "Organization: Anchore, Inc",
       "Tool: syft-1.57.2"
     ],
-    "created": "2026-12-04T16:24:54Z"
+    "created": "2026-12-04T18:24:43Z"
   },
   "packages": [
     {
@@ -23,7 +23,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "bcc5ffca636a9ffda17c72fc8672d274bb8ba0646d85a9ce4905acfbc38d0a7f"
+          "checksumValue": "ec95b3a76df7fdb9452c0aec9bd559a0e6a789a8c81f440e3870db19e4b8cc89"
         }
       ],
       "licenseConcluded": "NOASSERTION",
@@ -6936,7 +6936,7 @@
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": true,
       "packageVerificationCode": {
-        "packageVerificationCodeValue": "4f800498176ffb77999d8197fc573b4b4e8fe572"
+        "packageVerificationCodeValue": "732b6080aac79b045082b54923d63cac74c7ca21"
       },
       "licenseConcluded": "NOASSERTION",
       "licenseDeclared": "NOASSERTION",
@@ -6955,11 +6955,11 @@
       "checksums": [
         {
           "algorithm": "SHA1",
-          "checksumValue": "b0f8701400b2444afc241aaf4233c8eab25bb177"
+          "checksumValue": "14fddf4b1ba30f7e1f0ec0557a9e976d0484c517"
         },
         {
           "algorithm": "SHA256",
-          "checksumValue": "9d70d5d6c407e9a1b4f24cb8cad8c9bc5874e4a62de8a1fdd8126e2441532fc6"
+          "checksumValue": "8b07e45a0dfcf01e7aca8215e365ec15681920ee904d1883c96989b8bbb5f73b"
         }
       ],
       "licenseConcluded": "NOASSERTION",
