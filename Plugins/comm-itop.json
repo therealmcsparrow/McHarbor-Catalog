@@ -10,12 +10,12 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612041159",
+      "build": "202612042143",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-itop-2026.11.01.tar.gz",
-      "min_mcharbor": "2026.12.01",
-      "signature": "MoZqmT18hlUL8lGViQKTeN2yXVQjcuWOdS9y+lYgqupHyfV7GrhFPBKeQhIflLy+bJpI3HoRTW6H1+ydvg53Aw==",
+      "min_mcharbor": "2026.12.01-rc.1",
+      "signature": "K+Spn0QCSdd+/CyEfj7eg0OJ47Iz0uk7Q5NB3jb7bxQ4hph9ZuL4rns7oetS/M+yD/NfO2ZTCT4F2pylpV8kDQ==",
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-itop-2026.11.01.tar.gz.spdx.json",
-      "sbom_signature": "0qKPpRt/t9Z80yCvpd4KS0MpnfNIxWd+pU722GCEDDdCITbwCpdsGRqpC6nH49wbS6MffLq50LAE0XbDneMJBw=="
+      "sbom_signature": "fEPK2tE760DGsVaBU9Vv9pZooWaZMJSdmhgPhtwojB+ImhLFxKaAdHk0qlHoox121xAsCrmWyn9CEQTKBMYyAw=="
     }
   ]
 }

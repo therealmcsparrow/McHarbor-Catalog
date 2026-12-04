@@ -3,14 +3,14 @@
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
   "name": "identity-generic-oidc-2026.11.01.tar.gz",
-  "documentNamespace": "https://anchore.com/syft/dir/scan-9ff0d272-d92c-4473-8b86-4aabfff7c8bd",
+  "documentNamespace": "https://anchore.com/syft/dir/scan-7d6eee8d-fb80-47a4-9059-454be1e8fb9d",
   "creationInfo": {
     "licenseListVersion": "3.29",
     "creators": [
       "Organization: Anchore, Inc",
       "Tool: syft-1.57.2"
     ],
-    "created": "2026-12-04T12:02:32Z"
+    "created": "2026-12-04T21:49:55Z"
   },
   "packages": [
     {
@@ -23,7 +23,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "e73fae0749f0420a4944f957ee1681f32c90444a64f563087c345cc3f931b44b"
+          "checksumValue": "6a74a7721d4ec7e8570b47ae4fabcb3c5109e47b60ac9110ccb8f0a082668fd5"
         }
       ],
       "licenseConcluded": "NOASSERTION",

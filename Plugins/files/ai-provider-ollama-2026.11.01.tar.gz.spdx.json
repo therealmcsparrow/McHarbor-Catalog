@@ -3,14 +3,14 @@
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
   "name": "ai-provider-ollama-2026.11.01.tar.gz",
-  "documentNamespace": "https://anchore.com/syft/dir/scan-6433fe95-c5b4-4d6b-813e-48b1cc3d5cae",
+  "documentNamespace": "https://anchore.com/syft/dir/scan-cdc8d9a7-89d0-4642-b1c3-5b736f72b757",
   "creationInfo": {
     "licenseListVersion": "3.29",
     "creators": [
       "Organization: Anchore, Inc",
       "Tool: syft-1.57.2"
     ],
-    "created": "2026-12-04T11:53:54Z"
+    "created": "2026-12-04T21:39:56Z"
   },
   "packages": [
     {
@@ -23,7 +23,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "3d61c7d2a412bc24685d2bd8f92783213c1180a9f29df1680ba4865b7bf0d46b"
+          "checksumValue": "e064ff5a5814ba9c105a9d38109c385a7e7d0a69d1de26deddaa50f423ac17bc"
         }
       ],
       "licenseConcluded": "NOASSERTION",

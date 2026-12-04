@@ -3,14 +3,14 @@
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
   "name": "ai-provider-openrouter-2026.11.01.tar.gz",
-  "documentNamespace": "https://anchore.com/syft/dir/scan-12bdc4eb-7836-4b13-b3c1-6f343a940ea8",
+  "documentNamespace": "https://anchore.com/syft/dir/scan-7f82a66e-9326-4fe7-ae37-352a88bbdeb1",
   "creationInfo": {
     "licenseListVersion": "3.29",
     "creators": [
       "Organization: Anchore, Inc",
       "Tool: syft-1.57.2"
     ],
-    "created": "2026-12-04T11:54:28Z"
+    "created": "2026-12-04T21:40:29Z"
   },
   "packages": [
     {
@@ -23,7 +23,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "9d8de844b557f840936da4d9c893633bbce72eedddf9a2b7063e236ba22dff3f"
+          "checksumValue": "82e76da7a80e77ec39ec829e81a1cfb7c13c9debc99500374a49a11de6cdf976"
         }
       ],
       "licenseConcluded": "NOASSERTION",

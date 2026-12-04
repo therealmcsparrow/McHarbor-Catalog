@@ -10,12 +10,12 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612041207",
+      "build": "202612042154",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-nfs-2026.11.01.tar.gz",
-      "min_mcharbor": "2026.12.01",
-      "signature": "JBER3bSBcO918N+dTmf4yOzRIuCezaorAbpdA7t9a+rP+LMh1iTZKLQQkM1NC/Qi3oAn7FE7rxEILpR9b5RaDg==",
+      "min_mcharbor": "2026.12.01-rc.1",
+      "signature": "eXeclh3dIkYjwdZIa1llTlnA+xeCCfoy2dXxJwCet8IjxfSYYNF+1UAgJQeTVjC87F5ehlIJHcE1XC3BUgGrBA==",
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-nfs-2026.11.01.tar.gz.spdx.json",
-      "sbom_signature": "5f+OypicAVDkM4eZsrYkiTVNKEoMcUj8gsITtc+C5970BrAZtI5AIXlWajkbBZsmhTfxC4TK8WKWFyFMRUieBw=="
+      "sbom_signature": "ZiRkyR7AJMtkn8zMQM01CXtPSx81inwy2+nAczETkFmSaFViMEH7vCr2tRkNy/PTYCoql0blhLSfccMZMnVxCw=="
     }
   ]
 }

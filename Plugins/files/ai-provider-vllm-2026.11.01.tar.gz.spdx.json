@@ -3,14 +3,14 @@
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
   "name": "ai-provider-vllm-2026.11.01.tar.gz",
-  "documentNamespace": "https://anchore.com/syft/dir/scan-16578090-341c-493b-8678-1e50539fdf0c",
+  "documentNamespace": "https://anchore.com/syft/dir/scan-d948831d-2ddd-46b9-9477-ff83af231f70",
   "creationInfo": {
     "licenseListVersion": "3.29",
     "creators": [
       "Organization: Anchore, Inc",
       "Tool: syft-1.57.2"
     ],
-    "created": "2026-12-04T11:55:32Z"
+    "created": "2026-12-04T21:41:37Z"
   },
   "packages": [
     {
@@ -23,7 +23,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "4a6b4d7d52301c009dcbefe8fbcce371ab64e6de6e4832055f6dc9c511fab016"
+          "checksumValue": "ad78cb280efcd1b8418901cb214bd05f844db4c49698699a60d7e5c3ca20df51"
         }
       ],
       "licenseConcluded": "NOASSERTION",

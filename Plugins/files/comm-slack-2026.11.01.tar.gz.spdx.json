@@ -3,14 +3,14 @@
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
   "name": "comm-slack-2026.11.01.tar.gz",
-  "documentNamespace": "https://anchore.com/syft/dir/scan-b9d692db-00f4-45a6-9f55-6ed07cc8e6e5",
+  "documentNamespace": "https://anchore.com/syft/dir/scan-28393894-2a40-45b6-a8a3-1606ca73c7a1",
   "creationInfo": {
     "licenseListVersion": "3.29",
     "creators": [
       "Organization: Anchore, Inc",
       "Tool: syft-1.57.2"
     ],
-    "created": "2026-12-04T11:58:13Z"
+    "created": "2026-12-04T21:47:26Z"
   },
   "packages": [
     {
@@ -23,7 +23,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "86c871a4225b59817034c67571717fc363a2abfef2629d7b9759de8161bfd99f"
+          "checksumValue": "1c56c5b789a9059da34c5b6a03b4466c6ff8042d73e2464d872f7c15803f03ea"
         }
       ],
       "licenseConcluded": "NOASSERTION",

@@ -10,12 +10,12 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612041208",
+      "build": "202612042154",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-onedrive-business-2026.11.01.tar.gz",
-      "min_mcharbor": "2026.12.01",
-      "signature": "LUE7/fYG7V0KVqH6hWdiQCA7AtRnNIZykmco/MzuEwrRjXRTBnDCrxZnrkEEr6XbcpVpJwfvnzVThIV2YH0OAQ==",
+      "min_mcharbor": "2026.12.01-rc.1",
+      "signature": "+EbI4vI7/1VFCKyECKCFvpoLwtXtTHsxdI7H1+aeukII+B+P760lMkHZ+ayGcBnBMIiv5FKzzB+ZlU7R1TPVCw==",
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-onedrive-business-2026.11.01.tar.gz.spdx.json",
-      "sbom_signature": "+AiQ6CvjsLR3CqkKEa9lSsJfJ4UNeWvifKmDeEILNVHQU8H8W0rPtXmd8b7Ppddqb8iLOIopONnAd2Zs1yMRAQ=="
+      "sbom_signature": "5NAVQYLnY4CsUBCiHSnMRiY9uWQ07ifN0anB+oUR5iAGI+7NeJzKKR46Pn+Fzvc3yJ8RBhkI5Tm9Y4qeaLpXAw=="
     }
   ]
 }

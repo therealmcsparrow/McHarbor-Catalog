@@ -10,12 +10,12 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612041203",
+      "build": "202612042150",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/logging-siem-2026.11.01.tar.gz",
-      "min_mcharbor": "2026.12.01",
-      "signature": "lFI9yo0cCRMUu7a52gsMSzTu8XLzrEXCbBgL1ene4IAimyjBy+h2z+1kjCyGZzgi8t7garPjqFc4Dk2eHbi4Dw==",
+      "min_mcharbor": "2026.12.01-rc.1",
+      "signature": "ihwqNl42vkAg35caZCWQjzYkZ/1d3VOPX4pUYKtQbkjelVRloYOLg6l8JyBanyADAAy7BdubsEmQhr0iq76zCQ==",
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/logging-siem-2026.11.01.tar.gz.spdx.json",
-      "sbom_signature": "C5P6paE5xUracZmFF5W/OTLrS/z7+5G0ZxWez9GLbCyotvSUUEZBIKUm6aTbGlCj/yka+UhxCiD8Tpq+qgGwAw=="
+      "sbom_signature": "wiDLzs9BoDZnypRLLs6f5du+nnTTwQVr5RUbcjvlTXz8T3vTgeDHo0+GJax8OZ7BrkkK7cE5pKRo0YgJ4xPvCQ=="
     }
   ]
 }

@@ -10,12 +10,12 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612041159",
+      "build": "202612042142",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-glpi-2026.11.01.tar.gz",
-      "min_mcharbor": "2026.12.01",
-      "signature": "A9LcnGy9b2g4E/HrfQrPqcNA2KptprJ6IoHgN+qCe0H4EQeKqpy0lTMPWteNgaqF8uQb5Jr62mNjKagr7fe4Bg==",
+      "min_mcharbor": "2026.12.01-rc.1",
+      "signature": "0D6/Xhc3atu02CvmlvVYgNAeGDqEtI/RyEn/WpDhBgGfQhhI5Ca9IYsp+Aau85uz9QCrbhs0mqMLCxzAlikuDw==",
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-glpi-2026.11.01.tar.gz.spdx.json",
-      "sbom_signature": "Ce2jqzgrlNpptjRaTKgPF8LYV+xkOQkMvixAB86OJMxIWccf1V2zf8IxCFF/rnOMnXsiiJmvfsatH0ewhp3SCQ=="
+      "sbom_signature": "afxM1p5yJ54ESXF9yYZYZtb34pMrJNCRorMGACgytEy+BXZaqu8bhv8otGO0XVASxeV7cs/ObiBBOkbrp1WWBg=="
     }
   ]
 }

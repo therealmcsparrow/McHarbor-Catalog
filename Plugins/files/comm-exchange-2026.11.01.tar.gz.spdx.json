@@ -3,14 +3,14 @@
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
   "name": "comm-exchange-2026.11.01.tar.gz",
-  "documentNamespace": "https://anchore.com/syft/dir/scan-18a38259-a1f3-4c8a-8117-52b6c4314483",
+  "documentNamespace": "https://anchore.com/syft/dir/scan-1ffd4b5a-62f2-4e50-a381-53e37a0e90c2",
   "creationInfo": {
     "licenseListVersion": "3.29",
     "creators": [
       "Organization: Anchore, Inc",
       "Tool: syft-1.57.2"
     ],
-    "created": "2026-12-04T11:56:10Z"
+    "created": "2026-12-04T21:42:52Z"
   },
   "packages": [
     {
@@ -23,7 +23,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "907427c136132fdf299c1c7d5df1941e4f44a939a41527606b73d0593b43a353"
+          "checksumValue": "fdcddcb416a0aa38dbab4e067ace4b548670af15d0e1fccde2fa7eb646f6409b"
         }
       ],
       "licenseConcluded": "NOASSERTION",

@@ -10,12 +10,12 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612041158",
+      "build": "202612042147",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-telegram-2026.11.01.tar.gz",
-      "min_mcharbor": "2026.12.01",
-      "signature": "bzhodmJhHxR4H+0E1WRk9tTMtdfBSGffx+yNGoZ8Fu1/mSp96ZiI7Q7Ha/qc0pA0HQSl4B+3WFSpd8GoTTsvDg==",
+      "min_mcharbor": "2026.12.01-rc.1",
+      "signature": "Tw5DX5hUFyntS17J9VC9AvtvtEi0qJXz2z+yKLrUcrju22ZHB5Bwc5uy10MrRbR8U4jGBYzsub+G+e6evqWGBg==",
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-telegram-2026.11.01.tar.gz.spdx.json",
-      "sbom_signature": "CYXpktTig57T9X7yFdjCfXruBj190bnicXY8Q4r3+7XyYLC91BRQNtt0UDHhNjuKzcz5twFc2JX/SJWyy4VgDA=="
+      "sbom_signature": "LLpLX/MpGJ89Khyxk/Q4kF9snUpyN2C9HFzH2SwezfOj42h37Od1L8TZyaOeTuLIDts0pdF+qifmVvsVHYp+BA=="
     }
   ]
 }

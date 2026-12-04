@@ -10,12 +10,12 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612041157",
+      "build": "202612042146",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-slack-2026.11.01.tar.gz",
-      "min_mcharbor": "2026.12.01",
-      "signature": "04QccHr8KUunrXAs/znaMv+ZiygqXC0pTmEMLHkuxo++oUKx0PctqjVEQ3/OuO/QTIVwutV0BvFHgHLnZyh/Bg==",
+      "min_mcharbor": "2026.12.01-rc.1",
+      "signature": "cpN73lWUc03knLXBV9HX/8orIsLMo4xEEwPO3Ppq6MdTThnBnS5MOCAAUL2QOZF7Y0xG72GLaKseB7yf8XgzAA==",
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-slack-2026.11.01.tar.gz.spdx.json",
-      "sbom_signature": "Boe6NIFI4rcVfp+RfvqQsn4qcz7UzCgaWfx8A2NBeimgpwSX5aVXZIkw4tx2EGtVdn9iTJM+jBOfJMWnrP5rBg=="
+      "sbom_signature": "6KqHvZVutYEn/tuqbL3hI408/7t3NvIzL2Pjm6INdTPahJFVqfg7/Tjg4FuihggCsgkyogxjrjXkjGPdcemQBA=="
     }
   ]
 }

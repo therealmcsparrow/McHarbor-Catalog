@@ -10,12 +10,12 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612041210",
+      "build": "202612042157",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-truenas-2026.11.01.tar.gz",
-      "min_mcharbor": "2026.12.01",
-      "signature": "zEjEeiShIGvjr4bMpT2f4CS9mcIm5BNxb/TQNdfWlj9obhsdOciLEbMm2amxCto1y0q7MjAMXTVuK1kYnJWEAQ==",
+      "min_mcharbor": "2026.12.01-rc.1",
+      "signature": "XaNVEwxOTypK9TtvxWWrO0JaLs+Z+nnjnbLNF2jdkXwB0O4lmwciHh9ytQi5vwnKlpwB13qh53AGOt2ED2IuDg==",
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-truenas-2026.11.01.tar.gz.spdx.json",
-      "sbom_signature": "EHbJEmKDPEXarjlB3aaM1Y6mo0VsGM9b9N3G3r2nr+aIMYefIf0iaBtuDQTm0NW4V9SgOav3YcbxiCJfw481BA=="
+      "sbom_signature": "zo5cg4es0lvMIwL5DMZUSwJpzu7MJ9sWlCO6/sy2DV3+cNc4e1EP57F73p4hVnjXW88VF+evPo+Gfpx0S5GPBw=="
     }
   ]
 }

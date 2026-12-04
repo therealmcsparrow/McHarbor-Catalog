@@ -10,12 +10,12 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612041207",
+      "build": "202612042154",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-nextcloud-2026.11.01.tar.gz",
-      "min_mcharbor": "2026.12.01",
-      "signature": "hcJQ0AhX/JzpZzXrdkI45SlkghSDN2qmR6KZPGbrjuZ9j+rXC2T79lyKuGzSZsbq/akMRorRic19NrE+Y1xbBA==",
+      "min_mcharbor": "2026.12.01-rc.1",
+      "signature": "aSM5FNx+S6y8cEIpzgil1Fi6JeemSFucCTjdrtUrDuBXHLaq4yPMhHHtYIK/hPjZb1ssH0axXkrDY3jzQlTNDQ==",
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-nextcloud-2026.11.01.tar.gz.spdx.json",
-      "sbom_signature": "6bi3a9FNSl3iHfUvCh6HUd4NqN+eOnV6o8A1D0P8OzR4Xn3DsBB1DDw6IBbOOjz9S3o+91VGHMNLCWmd77biCQ=="
+      "sbom_signature": "FJ4I1V/rj/3SfPLRvjly1oQ5uSjtHSXVlqV3wxNTTikjy79L117QZWe0Sp17Edgx5NRWlA9OHCxN7Dgm0KdEAQ=="
     }
   ]
 }

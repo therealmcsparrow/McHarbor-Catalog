@@ -10,12 +10,12 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612041146",
+      "build": "202612042136",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-anthropic-2026.11.01.tar.gz",
-      "min_mcharbor": "2026.12.01",
-      "signature": "BAFiPi4RsXk5B682CR1IFgdfUkj9qtLCTwf2fBUVGv6oXer5Hl5RJYEOTBePZk0o8jjEoL8dB0BxTjLv3WXxAg==",
+      "min_mcharbor": "2026.12.01-rc.1",
+      "signature": "zPfJOTMqTKgtJR+XIYpfvH0pVHBaB+kCthqs5HrcDKFTyoP03BBoqF65Zp+0E4yRWIUq+jqIKHF7CZsyQNV9BA==",
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-anthropic-2026.11.01.tar.gz.spdx.json",
-      "sbom_signature": "SJadLrZl2l8lqAJ1xH0g5i7icSsGBlLz385zzdg5dqIHV0h2/pYL5nkjKH1BAYF9S69Gx1ETlS04YNefu8mpDw=="
+      "sbom_signature": "XV8iCoHZodeedaor4S+pXCrMN3CGuWLQ741+5W3UEG+Eg8QccWr0E8bUvRFmDcxlylGvDJhrFoZhfJ+ObuINDw=="
     }
   ]
 }

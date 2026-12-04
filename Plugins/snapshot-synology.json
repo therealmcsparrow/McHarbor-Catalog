@@ -10,12 +10,12 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612041205",
+      "build": "202612042151",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/snapshot-synology-2026.11.01.tar.gz",
-      "min_mcharbor": "2026.12.01",
-      "signature": "ZM3XcN/IMOwNsnRrQlpkBKHgzLkmLl0H4gIzjI/BI3tyXKNS4tD/GyWZc8NGAy4EceHF3D7kTUxy1MhzexYYBA==",
+      "min_mcharbor": "2026.12.01-rc.1",
+      "signature": "7Hy9Zhm8T9MxCBNmWGb/uM2IdpV3aIJywSVZh9WFS6zrUjCUw7lE+f97TYWKXnwPJu+dTaDhqQ3ZsxVbonm7BA==",
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/snapshot-synology-2026.11.01.tar.gz.spdx.json",
-      "sbom_signature": "P04dcs3vw8ySnddyeDAr+hUlG1RZ96zbSWGgpQ8PrzIO7CUii81e33Ylwipy6FLWifzutSVTtL1yBxf/OowZDQ=="
+      "sbom_signature": "7m6y77d90uYBV99UeOFy+qXqlfXlWUSgYaBhSukWELCJislu+n65AOIEKhcUvBnAmBrLvOFZB3Lsg0LtARfaCQ=="
     }
   ]
 }

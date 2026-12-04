@@ -8,12 +8,12 @@
   "versions": [
     {
       "version": "2026.12.01",
-      "build": "202612041139",
+      "build": "202612042134",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-ingress-2026.12.01.tar.gz",
-      "min_mcharbor": "2026.12.01",
-      "signature": "1wS7LSfVfkjmib4YYZbbw5Nevx0G5ZhmzouBtiFamxGP1zRX/1Ml5IQHV74cAOxRwkRNvqzzx24OXze+7XYIDA==",
+      "min_mcharbor": "2026.12.01-rc.1",
+      "signature": "5QakDcFLmKpqs8X9WdeQD265eulBe6uq+AKZ+V17sfrokjKrjbzIpS9qmXlwlFrgd90maRtq9pm0bobowk0fCg==",
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-ingress-2026.12.01.tar.gz.spdx.json",
-      "sbom_signature": "zR0Krgt0hPdHJ6/mv6X7mdc96AbwRT1oOUj4NJ8nBW6FCvwv1aMlLkLIOFSeDHhEllqrIc675WLRzOGWlupYBw=="
+      "sbom_signature": "aTFEXhtgA2SU6pQGuQE28xdeHQEpf8DYq9mVfBlfzhn6Zw9ApfJjOXQhXStQR+d9y04v4HY59fsN6gOknUkpAQ=="
     }
   ]
 }

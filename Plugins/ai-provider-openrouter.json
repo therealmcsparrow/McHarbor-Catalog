@@ -10,12 +10,12 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612041153",
+      "build": "202612042140",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-openrouter-2026.11.01.tar.gz",
-      "min_mcharbor": "2026.12.01",
-      "signature": "2ReyNwM/DjKB2vekwRTIhPzE4ZBpoYuW4ncPAPDL2CyDsp4DZX2NVwXs6Q4Iy+BrrGfadrP6Wef3YA4VKQ99Bg==",
+      "min_mcharbor": "2026.12.01-rc.1",
+      "signature": "zNsNLebAmtX9LNQLkJ7iJFeB3o5FQqtIi9NoXIO81Ct3JI5GLEXlhPRWI39uOOgTrL1SST3lufl9UvIiLjgtDA==",
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-openrouter-2026.11.01.tar.gz.spdx.json",
-      "sbom_signature": "i3D1fGK8EJJzKe8cF5QvkIcRcwaBCEIydmATj63PGHABN79qnu12Ysj5hqUjF3bnu3MNXnoZEm7MOCNt89/aAw=="
+      "sbom_signature": "09AdV5pRMrQVSnbuSbzvPSwmpm9WnmT2CSw3bFKo1KNwKgSxh5dGGdweAYGGbaq8GBGhDrlB4fMaN0tl9IKICQ=="
     }
   ]
 }

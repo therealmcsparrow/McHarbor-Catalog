@@ -3,14 +3,14 @@
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
   "name": "storage-owncloud-2026.11.01.tar.gz",
-  "documentNamespace": "https://anchore.com/syft/dir/scan-8f8b087b-d647-467e-890e-d5551cdc6c35",
+  "documentNamespace": "https://anchore.com/syft/dir/scan-3fb64cf1-fe50-4e06-a43e-15f33948a8e4",
   "creationInfo": {
     "licenseListVersion": "3.29",
     "creators": [
       "Organization: Anchore, Inc",
       "Tool: syft-1.57.2"
     ],
-    "created": "2026-12-04T12:09:51Z"
+    "created": "2026-12-04T21:56:26Z"
   },
   "packages": [
     {
@@ -23,7 +23,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "1de9cbeef7dd6b4d33e590099ae4054b8b5ea1931513cd7056547a3b2013bf1e"
+          "checksumValue": "fe195e8bd409574662e4f6aa6cd6bc316980364ca8f9ca0550438e43742dc31f"
         }
       ],
       "licenseConcluded": "NOASSERTION",

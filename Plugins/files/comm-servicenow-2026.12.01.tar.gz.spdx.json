@@ -3,14 +3,14 @@
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
   "name": "comm-servicenow-2026.12.01.tar.gz",
-  "documentNamespace": "https://anchore.com/syft/dir/scan-bebd6709-6d3d-48b2-b796-707b1e48411c",
+  "documentNamespace": "https://anchore.com/syft/dir/scan-0a73250c-1e48-4262-97f1-b7c2401d634a",
   "creationInfo": {
     "licenseListVersion": "3.29",
     "creators": [
       "Organization: Anchore, Inc",
       "Tool: syft-1.57.2"
     ],
-    "created": "2026-12-04T16:24:50Z"
+    "created": "2026-12-04T21:46:49Z"
   },
   "packages": [
     {
@@ -23,7 +23,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "cee94790c443b06cbe5b8a2be6519494d9e23f49be661e60ad8c011aca2f5c5c"
+          "checksumValue": "5ffadef10274ef7eacea10614bf89a86844236a09b0597e8fd8965b50158bc67"
         }
       ],
       "licenseConcluded": "NOASSERTION",

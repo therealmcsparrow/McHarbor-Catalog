@@ -10,12 +10,12 @@
   "versions": [
     {
       "version": "2026.12.01",
-      "build": "202612041624",
+      "build": "202612042148",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-topdesk-2026.12.01.tar.gz",
-      "min_mcharbor": "2026.12.01",
-      "signature": "OiVxtfneicCJOu578z6VZzdGzG4cPnxIbplTbPvRtCvmAo128q6FXQaPPO6vYF9ibs3lE4R+fzkZX2tvEG5TDw==",
+      "min_mcharbor": "2026.12.01-rc.1",
+      "signature": "jqW5/4bN8MzR62MY4W+00d0sdJcnqu7AVsqtozvG6SEyI12nAgNobIn6fOIgwTM4FAeZutIXYsFCAbZc4I2nBQ==",
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-topdesk-2026.12.01.tar.gz.spdx.json",
-      "sbom_signature": "RmrkvLMbtzoUhOzO3a75oMR7yXST9AjoThphc6YE48mqmL+aJVMrNaisKOkromOjKTomPlpDhit65GgyacsCAw=="
+      "sbom_signature": "Nf/G4vQxDXXcJw8Pm/jCbBat+ubvWb5Qif3gvCm1a89Dx3bBIm/ZQSrposeRJb0b8RiMXLg8kkSdpyz6h2H5CA=="
     }
   ]
 }

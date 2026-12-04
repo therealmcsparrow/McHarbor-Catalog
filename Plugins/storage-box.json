@@ -10,12 +10,12 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612041206",
+      "build": "202612042152",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-box-2026.11.01.tar.gz",
-      "min_mcharbor": "2026.12.01",
-      "signature": "/wQ6pXeX94pAAgSKz4eXF31TMQStyw/+FB4LeNyawl9kqyYUoMuZe0hSt49tIP9zfhtkRbOMLvFZwO+2dGbPBw==",
+      "min_mcharbor": "2026.12.01-rc.1",
+      "signature": "2+UJXivC6mE8gkZL1wGMUN0uyN6CiyJ90eJLrkOTkbZFlfXrHvwUmWaYod502uShjXrFZNOIgc5cTIsuh4XaCg==",
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-box-2026.11.01.tar.gz.spdx.json",
-      "sbom_signature": "9Os13MF+le9t7/sAM+tuFjeC5RnO21yp5glIIvlHmH+aZJSRsZ/NKMuEjeFyLwKygPjmvBsVvQsdU04ihPGUAA=="
+      "sbom_signature": "M5YQfElA9rl/4bn2KSmQGrcLfPPP+hCbu0LwrL6/szRpgx0MENf4o1za0cvK625c9tkNFtNspugTV0Adsi+RDA=="
     }
   ]
 }

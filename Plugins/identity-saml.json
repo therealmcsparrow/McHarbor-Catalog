@@ -10,12 +10,12 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612041203",
+      "build": "202612042150",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/identity-saml-2026.11.01.tar.gz",
-      "min_mcharbor": "2026.12.01",
-      "signature": "WHVRYTcaUDn91X6boXTjzBdPFdtJo5vbY7aLJa1EYBBwW6jJbS9GFlZpUqPwRD+DHYoxBmKs0Ezrej7PkYRnBQ==",
+      "min_mcharbor": "2026.12.01-rc.1",
+      "signature": "5GskekYGUgZlnP99UJpHvCs60ruAAe9NOeGAlDBt0QVvIQKRj9UfZeXkjs45KYu/n5ueIICH6fNWnR/TuAogDw==",
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/identity-saml-2026.11.01.tar.gz.spdx.json",
-      "sbom_signature": "S30wv+2CcRm07wlLMunr2uhTVp4vCbAmHFCLN/WU6k5B88Isir+4ZjXqtnw2xVtINZ05TdTlbBrYPu5UXqpNAw=="
+      "sbom_signature": "uNaBcFAEXyEPkhxJUFktioXI3MYie8VEkxIZYhAJlD7xG2tNdbEFQuiVTR+8FeWYYih4wpLcARVnMcl/eMmSDw=="
     }
   ]
 }

@@ -10,12 +10,12 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612041204",
+      "build": "202612042151",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/scanner-trivy-2026.11.01.tar.gz",
-      "min_mcharbor": "2026.12.01",
-      "signature": "RM4rTvJ81AfNzKVcdPZUBidE03bCd6tzhWRZquRCbEhA9NTwQDBgNR6YYNH2xR7gghYPjG3oLPOvX0NUHf0XBQ==",
+      "min_mcharbor": "2026.12.01-rc.1",
+      "signature": "b7O/yAG9b74obqSFfB1Ka11FCXIWDLM+rt6Z/xOYPqiwQtU18B3uvptMt83Wi18v7JmKaKDPipRv4uSat8veBw==",
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/scanner-trivy-2026.11.01.tar.gz.spdx.json",
-      "sbom_signature": "Y+EzkLHkt8eCbYsHHH+sIpHnZRZcOORnwg7cDzdj2BPxmAOq0hkZY5lNt6kEjn5VdkYblwllMn/HoXEZUkymDw=="
+      "sbom_signature": "3qnVhnuh0E63lvDngA/7MOEqFP29LJIxOxh2IcI233dSUDAuHeHNAG1TN8yrMRg1gjvVa58jbgOoBfICYkdUCg=="
     }
   ]
 }
