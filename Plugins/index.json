@@ -78,14 +78,14 @@
     "versions": [
       {
         "version": "2026.11.01",
-        "build": "202612041141",
+        "build": "202612041622",
         "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-kvm-2026.11.01.tar.gz",
         "min_mcharbor": "2026.12.01",
-        "signature": "TZ5tuJ+gKU+26zMowW5am+8BigZ3+74aAS37u9rqenZ0RepQuo5As6kMrcWeQYjHrSSe33q8riG62IKWNY6JBQ==",
+        "signature": "CC4FOwVi49MwuRKkqtQLdC9zGcv0obcS2fX24CXb14dxMeMD566PuQXgZ7jVWoSdrkVsz6Vn4Dq+vFHo0HPtDw==",
         "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-kvm-2026.11.01.tar.gz.spdx.json",
-        "sbom_signature": "pLwwJq5Xzs0K3bwIozDPWEZOkl9BkYBYagb36Ov4VwenX2C1Wf/K/8Pk95MN+uKoGW7hQwYhNFRr7UKrQglgDA==",
-        "checksum": "7624d49149a512a886086f7fa30c2060e993d902bf692e3074f767417bee1807",
-        "sbom_sha256": "f6dccce5ed7b55dc4e3a09a122e68391a40bf5ce9233d9e33176ff6cd74dcb88"
+        "sbom_signature": "FQRD7uE1MG9CT859M/euy3sIiSUHDzsOq7siH9YJMdanoO1GuxNF4NzBMslbz5IU3EIvuy3ebriokI8mgKDeAQ==",
+        "checksum": "49c9d54f87f19adfb4d2020b4eb5b32f91e26ed2b05f2c2f4b8e2193f7d23f68",
+        "sbom_sha256": "8bde0bad309b8541ed796a6b2d963e4961e037d729490c149fef0cb9dbbd28a7"
       }
     ]
   },
@@ -101,14 +101,37 @@
     "versions": [
       {
         "version": "2026.11.01",
-        "build": "202612041143",
+        "build": "202612041622",
         "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-lxc-2026.11.01.tar.gz",
         "min_mcharbor": "2026.12.01",
-        "signature": "eVfbnnj5YtLrRImmSSdZRz8qwPs/l1on1jRPZ3FkXbw6DcOitrXX/0rh0yCJXxWEmXwKOeaXG54eaZZqB4qWBw==",
+        "signature": "e8Q7pfEbeShDfw608MIy0Z5EyjrrpG1Vf8dJUYRBF8z4l2/lV3eGwhnujzdBx65YK2UQaBY6s/BWDhpkB3rSAQ==",
         "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-lxc-2026.11.01.tar.gz.spdx.json",
-        "sbom_signature": "/NgBGCWkFoROlAIHVqRKpkw5nq5r711IF8EtyLPV5QA3noAa0Tj67Vnx1eClU8crnchdps5c1W6vJH01AhkJDA==",
-        "checksum": "a381f26e8c2953ea761bea058f3a6815e73cde7a1a5c79af9fb47b39e6b8d783",
-        "sbom_sha256": "4af8231c255c6da37c5f90efdcb370d5293f48c84a8a95836171e077da72dc8e"
+        "sbom_signature": "YV0zptgF1plFqRPa4BuTmJtUo/wB8OqV/xXtPv1MJFnkMBM1AqVL6mc7LGkyT7Kf8KE+OaXvGmWO7ykuzEFBBw==",
+        "checksum": "914f4d347e72fefb77e48a1f0b4e94e10f279a5c334b5c5791d00c0101e19a60",
+        "sbom_sha256": "a51f5422e847718d41909e297246243990edda30fb01294afffd7985cc9e1b94"
+      }
+    ]
+  },
+  {
+    "slug": "addon-podman",
+    "name": "Podman",
+    "author": "McSparrow <support@mcsparrow.eu>",
+    "license": "Apache-2.0",
+    "homepage": "https://www.mcharbor.eu/docs/plugins",
+    "description": "Podman pods and Kubernetes YAML on Podman environments: list, inspect, start, stop, restart, pause, kill and remove pods, play and tear down Kubernetes YAML, and generate YAML from a running pod. It talks to the environment's own libpod API, so it stores nothing and needs no credentials of its own.",
+    "category": "Orchestration",
+    "icon": "plugin.svg",
+    "versions": [
+      {
+        "version": "2026.12.01",
+        "build": "202612041622",
+        "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-podman-2026.12.01.tar.gz",
+        "min_mcharbor": "2026.12.01",
+        "signature": "qWlxJznjDp6mPMKj1P3PBiWxcr6Y//kowFLA1hbyzajTYN+CGSDqM5uAQ9DVGt4ygzJwJFPVk+O+DYmpgdFvAw==",
+        "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-podman-2026.12.01.tar.gz.spdx.json",
+        "sbom_signature": "oI0iCj6OwEbKPffa5JpKKtipOojHZmM2vj0zUWiqC0bAOfmIT7eBASOgAb/RZn1ISRarbz0xSu1LJnWKr/NWBQ==",
+        "checksum": "976c67e0c198295abd2abe3c26e043dad852e3e48d0bb678bc61a742a274f24b",
+        "sbom_sha256": "e49d653a39690582b754630a0f5bb373a839b04e2414e2fc9e7f599b0a8ba8b5"
       }
     ]
   },
@@ -147,14 +170,14 @@
     "versions": [
       {
         "version": "2026.11.01",
-        "build": "202612041145",
+        "build": "202612041622",
         "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-swarm-2026.11.01.tar.gz",
         "min_mcharbor": "2026.12.01",
-        "signature": "5xYjMpN88XEdLYMqetY4dgZbJP6M8lJWSIX+VL/0udjUIxSASbZTVdvzGuQWhnc/+rPSWWsxrG2iNZ9UYL0YBg==",
+        "signature": "77/PIYEJoyxucx8epFxQtJStkJwg4RRGZAq1jgVoB+Z7VzFSkbv747SFI3ClZ9gnTH8G1QR7jSJ0BAY9kTF+Bw==",
         "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-swarm-2026.11.01.tar.gz.spdx.json",
-        "sbom_signature": "/fMMY61S0gNjO1KWnWl9IGTvaT9OfxhLKemgL11zDw4aj9y0/c7BbS0ecAwAGx0NmPO4cpDriDTDH65vcJiWAA==",
-        "checksum": "bbe77e28b03144770ee83d94225aa5f5a42aff507eaa1ae1bc174fcdfc4ebed2",
-        "sbom_sha256": "af3b561a4e7f8e2871303c299d1dfd91266f80a636fbd28683b1f8351f6407f4"
+        "sbom_signature": "sTyYxoOzrC0kHmnGqWoWwN/FWessgAVXpBIYPaV7aswmUEPfS3Qew+qbtd3OR6rwOERQJJgKjv94Do+XcQ+hCQ==",
+        "checksum": "bcc5ffca636a9ffda17c72fc8672d274bb8ba0646d85a9ce4905acfbc38d0a7f",
+        "sbom_sha256": "7a971f8aa246de3b875e397669bd062f669a88c2c3117fc2d79275d40aacb217"
       }
     ]
   },
@@ -642,6 +665,29 @@
     ]
   },
   {
+    "slug": "comm-freshservice",
+    "name": "Freshservice",
+    "author": "McSparrow <support@mcsparrow.eu>",
+    "license": "Apache-2.0",
+    "homepage": "https://www.mcharbor.eu/docs/plugins",
+    "description": "Freshservice channel. Opens, notes and resolves incident tickets through API v2 and syncs their status back through Workflow Automator webhooks or polling.",
+    "category": "Communication channels",
+    "icon": "plugin.svg",
+    "versions": [
+      {
+        "version": "2026.12.01",
+        "build": "202612041622",
+        "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-freshservice-2026.12.01.tar.gz",
+        "min_mcharbor": "2026.12.01",
+        "signature": "8+Em2HwenJE/gJw01ijULmlg9elNy8BZksu1AmgxCx4ZRdLQoaYk3ctQvtkOZBwqx/wO7ijhCr3XwNm4vfCOBQ==",
+        "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-freshservice-2026.12.01.tar.gz.spdx.json",
+        "sbom_signature": "styNgh+Pv9aO50OsCFxtQaKQHJYietP1jnubBiEVPITOjB7GcAuE3hs/F03zhMAQrZlO+XU1rQOpWa+u4uD8AA==",
+        "checksum": "f6ac0665a4ffe6610bbb9ec5f8fedc4a9a83cdf877c67d7efa051e6eb91b6e5d",
+        "sbom_sha256": "76299e3de6e21e18d39b5a3331b5f3649422a59e5fb9fbb0ca50839076edde5c"
+      }
+    ]
+  },
+  {
     "slug": "comm-glpi",
     "name": "GLPI",
     "author": "McSparrow <support@mcsparrow.eu>",
@@ -734,6 +780,29 @@
     ]
   },
   {
+    "slug": "comm-jira-service-management",
+    "name": "Jira Service Management",
+    "author": "McSparrow <support@mcsparrow.eu>",
+    "license": "Apache-2.0",
+    "homepage": "https://www.mcharbor.eu/docs/plugins",
+    "description": "Jira Service Management channel. Raises requests or JSM Operations alerts from McHarbor alerts, resolves them on recovery, and syncs their status back. Cloud and Data Center.",
+    "category": "Communication channels",
+    "icon": "plugin.svg",
+    "versions": [
+      {
+        "version": "2026.12.01",
+        "build": "202612041622",
+        "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-jira-service-management-2026.12.01.tar.gz",
+        "min_mcharbor": "2026.12.01",
+        "signature": "4CM83ofyNkunkg2UQK/6knilRZuinvFWx0F18p6LHF2uBpcXywi7AJIRnwUCY07DNVg6RvqKzxXOiLD73wfUCQ==",
+        "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-jira-service-management-2026.12.01.tar.gz.spdx.json",
+        "sbom_signature": "pT7wiJX3zhrs5oslEWlJ5M6MeoElaj+ZvTwzzTtRsPXWddbySump0CJr169QEFr/96kWB/7wfFnkrbScb0AVAw==",
+        "checksum": "b42900319c9806c53262a4c4fc9d7623db4fca6ff5278021f049edc89a7beb18",
+        "sbom_sha256": "4ff7e8a31c95740562a0621ac0899ada0c15a08a5fead295bd59fdc3ad83e27a"
+      }
+    ]
+  },
+  {
     "slug": "comm-ntfy",
     "name": "ntfy",
     "author": "McSparrow <support@mcsparrow.eu>",
@@ -753,6 +822,29 @@
         "sbom_signature": "E8/Dzeu5E9hjSnDh822I4wTTzKbTXm8DQxwb4IC2YPTI1xqV6WFVWQvcsKie3wRKHapKWuRpVHohHV4TQ9lLBQ==",
         "checksum": "a1284b1b65ad08afe2bd72d4174756eecd9ced05941d787976a0349f1195ef34",
         "sbom_sha256": "3247a1d98cb609a494b1a0b5cdf2fbe6c0984a3487a395c0e7a88cd669c1c34d"
+      }
+    ]
+  },
+  {
+    "slug": "comm-opentext-sm",
+    "name": "OpenText Service Management",
+    "author": "McSparrow <support@mcsparrow.eu>",
+    "license": "Apache-2.0",
+    "homepage": "https://www.mcharbor.eu/docs/plugins",
+    "description": "Adds OpenText Service Management (formerly SMAX) as an incident channel: alerts open, comment on and resolve incidents through the Case Exchange REST API, and status flows back by poll or webhook.",
+    "category": "Communication channels",
+    "icon": "plugin.svg",
+    "versions": [
+      {
+        "version": "2026.12.01",
+        "build": "202612041623",
+        "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-opentext-sm-2026.12.01.tar.gz",
+        "min_mcharbor": "2026.12.01",
+        "signature": "YGfZzHlBh1RwbY7Eq3A0C0KzZYkoNNCBzkF9nQmwpk8J5qX6C+Bsjjhwktvtc+k/UAQgHt35vImWERrKld9bAQ==",
+        "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-opentext-sm-2026.12.01.tar.gz.spdx.json",
+        "sbom_signature": "MF2iNiRTDU4OfOVNhNg712FMoAHdO93xWuBrOnLMJHGNKhWSUBciXwEWxv7u85Ht1DXcP/Dt6Tc/JjHhpnQcBQ==",
+        "checksum": "54e82be17d4922b94e20fcccc5d53fd9c9909e4eea61550a28b45150ec83b2a7",
+        "sbom_sha256": "b7a09cf44ecc861e4acef3bd58d29c91f885a122b53ebdc70d495af5a8a1a80a"
       }
     ]
   },
@@ -822,6 +914,29 @@
         "sbom_signature": "873jK9lyeZLkf7ZavVwhhgQ3cWtGJFULI42Kbj8JAT5Dc8L/DhchB/Hc59IaGHyHSyP8CnaF7LD+dyyUnzCQDA==",
         "checksum": "47b9c2f72b2cdc211fe66246d264bbad4e09fe9a460562b43986aa28a0f9e79b",
         "sbom_sha256": "bdaa7a9d24593561524589c84dd6e908b2a30fb83d3f7d9f9d6b9e6fa0300eef"
+      }
+    ]
+  },
+  {
+    "slug": "comm-servicenow",
+    "name": "ServiceNow",
+    "author": "McSparrow <support@mcsparrow.eu>",
+    "license": "Apache-2.0",
+    "homepage": "https://www.mcharbor.eu/docs/plugins",
+    "description": "ServiceNow ITSM channel. Opens, updates and resolves incidents (Table API) or sends Event Management events, and syncs their state back to McHarbor.",
+    "category": "Communication channels",
+    "icon": "plugin.svg",
+    "versions": [
+      {
+        "version": "2026.12.01",
+        "build": "202612041623",
+        "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-servicenow-2026.12.01.tar.gz",
+        "min_mcharbor": "2026.12.01",
+        "signature": "zwx0RS/qrcKCezO4JbQ3w9DdS80gHdV/P9y97zPBccYHBT3H2NEErdE5pwI+0ciDKEYyTuFilmNuiqOY0q1JBA==",
+        "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-servicenow-2026.12.01.tar.gz.spdx.json",
+        "sbom_signature": "hh4GQ8jCJR+80udOcL8XSSbFUBIzoepljj0RmAJW0lKoS0h7nVY/A9iDovnCZwIxldgklYHy4Rr/djpFtQSjBQ==",
+        "checksum": "cee94790c443b06cbe5b8a2be6519494d9e23f49be661e60ad8c011aca2f5c5c",
+        "sbom_sha256": "dc89411afcdedae51b16b6d37eb37c99f3ccdba6de1d785e75e3c05e9a331c9c"
       }
     ]
   },
@@ -937,6 +1052,29 @@
         "sbom_signature": "CYXpktTig57T9X7yFdjCfXruBj190bnicXY8Q4r3+7XyYLC91BRQNtt0UDHhNjuKzcz5twFc2JX/SJWyy4VgDA==",
         "checksum": "21634a27b0e14e3f9299fa7551986c00ad74cb3468d38af2cf49e8c528244a7e",
         "sbom_sha256": "40cd7d8b5bdec03b67784581af9980b52b1ac484dade2f7e0a0204387f5a70c2"
+      }
+    ]
+  },
+  {
+    "slug": "comm-topdesk",
+    "name": "TOPdesk",
+    "author": "McSparrow <support@mcsparrow.eu>",
+    "license": "Apache-2.0",
+    "homepage": "https://www.mcharbor.eu/docs/plugins",
+    "description": "TOPdesk incident channel. Opens, updates and closes TOPdesk incidents for McHarbor alerts and reads their status back through an action sequence or polling.",
+    "category": "Communication channels",
+    "icon": "plugin.svg",
+    "versions": [
+      {
+        "version": "2026.12.01",
+        "build": "202612041624",
+        "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-topdesk-2026.12.01.tar.gz",
+        "min_mcharbor": "2026.12.01",
+        "signature": "OiVxtfneicCJOu578z6VZzdGzG4cPnxIbplTbPvRtCvmAo128q6FXQaPPO6vYF9ibs3lE4R+fzkZX2tvEG5TDw==",
+        "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-topdesk-2026.12.01.tar.gz.spdx.json",
+        "sbom_signature": "RmrkvLMbtzoUhOzO3a75oMR7yXST9AjoThphc6YE48mqmL+aJVMrNaisKOkromOjKTomPlpDhit65GgyacsCAw==",
+        "checksum": "a0d0b8b9f359037734d74bd4b362c3f6711338f710fff30701f06e56122adcab",
+        "sbom_sha256": "f19279dad88eabf93a3e6e494e274d2995950598e8efe6448566b310aa0184bf"
       }
     ]
   },

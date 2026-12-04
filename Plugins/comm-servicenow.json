@@ -1,0 +1,21 @@
+{
+  "slug": "comm-servicenow",
+  "name": "ServiceNow",
+  "author": "McSparrow <support@mcsparrow.eu>",
+  "license": "Apache-2.0",
+  "homepage": "https://www.mcharbor.eu/docs/plugins",
+  "description": "ServiceNow ITSM channel. Opens, updates and resolves incidents (Table API) or sends Event Management events, and syncs their state back to McHarbor.",
+  "category": "Communication channels",
+  "icon": "plugin.svg",
+  "versions": [
+    {
+      "version": "2026.12.01",
+      "build": "202612041623",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-servicenow-2026.12.01.tar.gz",
+      "min_mcharbor": "2026.12.01",
+      "signature": "zwx0RS/qrcKCezO4JbQ3w9DdS80gHdV/P9y97zPBccYHBT3H2NEErdE5pwI+0ciDKEYyTuFilmNuiqOY0q1JBA==",
+      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-servicenow-2026.12.01.tar.gz.spdx.json",
+      "sbom_signature": "hh4GQ8jCJR+80udOcL8XSSbFUBIzoepljj0RmAJW0lKoS0h7nVY/A9iDovnCZwIxldgklYHy4Rr/djpFtQSjBQ=="
+    }
+  ]
+}

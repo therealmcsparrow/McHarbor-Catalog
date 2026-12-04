@@ -10,12 +10,12 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612041143",
+      "build": "202612041622",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-lxc-2026.11.01.tar.gz",
       "min_mcharbor": "2026.12.01",
-      "signature": "eVfbnnj5YtLrRImmSSdZRz8qwPs/l1on1jRPZ3FkXbw6DcOitrXX/0rh0yCJXxWEmXwKOeaXG54eaZZqB4qWBw==",
+      "signature": "e8Q7pfEbeShDfw608MIy0Z5EyjrrpG1Vf8dJUYRBF8z4l2/lV3eGwhnujzdBx65YK2UQaBY6s/BWDhpkB3rSAQ==",
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-lxc-2026.11.01.tar.gz.spdx.json",
-      "sbom_signature": "/NgBGCWkFoROlAIHVqRKpkw5nq5r711IF8EtyLPV5QA3noAa0Tj67Vnx1eClU8crnchdps5c1W6vJH01AhkJDA=="
+      "sbom_signature": "YV0zptgF1plFqRPa4BuTmJtUo/wB8OqV/xXtPv1MJFnkMBM1AqVL6mc7LGkyT7Kf8KE+OaXvGmWO7ykuzEFBBw=="
     }
   ]
 }

@@ -10,12 +10,12 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612041141",
+      "build": "202612041622",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-kvm-2026.11.01.tar.gz",
       "min_mcharbor": "2026.12.01",
-      "signature": "TZ5tuJ+gKU+26zMowW5am+8BigZ3+74aAS37u9rqenZ0RepQuo5As6kMrcWeQYjHrSSe33q8riG62IKWNY6JBQ==",
+      "signature": "CC4FOwVi49MwuRKkqtQLdC9zGcv0obcS2fX24CXb14dxMeMD566PuQXgZ7jVWoSdrkVsz6Vn4Dq+vFHo0HPtDw==",
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-kvm-2026.11.01.tar.gz.spdx.json",
-      "sbom_signature": "pLwwJq5Xzs0K3bwIozDPWEZOkl9BkYBYagb36Ov4VwenX2C1Wf/K/8Pk95MN+uKoGW7hQwYhNFRr7UKrQglgDA=="
+      "sbom_signature": "FQRD7uE1MG9CT859M/euy3sIiSUHDzsOq7siH9YJMdanoO1GuxNF4NzBMslbz5IU3EIvuy3ebriokI8mgKDeAQ=="
     }
   ]
 }

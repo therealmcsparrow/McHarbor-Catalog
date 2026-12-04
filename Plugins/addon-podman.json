@@ -1,0 +1,21 @@
+{
+  "slug": "addon-podman",
+  "name": "Podman",
+  "author": "McSparrow <support@mcsparrow.eu>",
+  "license": "Apache-2.0",
+  "homepage": "https://www.mcharbor.eu/docs/plugins",
+  "description": "Podman pods and Kubernetes YAML on Podman environments: list, inspect, start, stop, restart, pause, kill and remove pods, play and tear down Kubernetes YAML, and generate YAML from a running pod. It talks to the environment's own libpod API, so it stores nothing and needs no credentials of its own.",
+  "category": "Orchestration",
+  "icon": "plugin.svg",
+  "versions": [
+    {
+      "version": "2026.12.01",
+      "build": "202612041622",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-podman-2026.12.01.tar.gz",
+      "min_mcharbor": "2026.12.01",
+      "signature": "qWlxJznjDp6mPMKj1P3PBiWxcr6Y//kowFLA1hbyzajTYN+CGSDqM5uAQ9DVGt4ygzJwJFPVk+O+DYmpgdFvAw==",
+      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-podman-2026.12.01.tar.gz.spdx.json",
+      "sbom_signature": "oI0iCj6OwEbKPffa5JpKKtipOojHZmM2vj0zUWiqC0bAOfmIT7eBASOgAb/RZn1ISRarbz0xSu1LJnWKr/NWBQ=="
+    }
+  ]
+}
