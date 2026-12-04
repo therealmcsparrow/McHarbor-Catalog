@@ -10,10 +10,10 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612031537",
+      "build": "202612032209",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-ollama-2026.11.01.tar.gz",
       "min_mcharbor": "2026.12.01",
-      "signature": "trWrTuuRsrEKXZtSyMbcWNnthz5mXa2LvYa7bIUgXGFvP9tSqKsRHOeGfhBLsU6z+zamJbje7rpN2EQfpVHbAw=="
+      "signature": "gNlBaaVmjI6EO7p/dWIFjzUYBhqIYuBG1mI9QGxjiLF1PV+Fj4R9VT2cx03B4BjErE/ncBw34EwUo2InuApzAQ=="
     }
   ]
 }

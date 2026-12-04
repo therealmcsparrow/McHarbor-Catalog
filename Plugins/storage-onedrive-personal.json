@@ -10,10 +10,10 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612031551",
+      "build": "202612040511",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-onedrive-personal-2026.11.01.tar.gz",
       "min_mcharbor": "2026.12.01",
-      "signature": "DT2L78LTizHVEiVh1QPZiWooOxWK9e4O6g1VZUSrAs2LtDAiRVQoKG+rPePRI6xDp2nplJhrWOL52aryD/QNDg=="
+      "signature": "9RjpG84fumJKkpLXq2/7WNzcSL0EE760jhpDi7X5QG3kmh6NWZsd4ZehGOPqa/djDUvUOGx4Bp3Od8SijEAeCg=="
     }
   ]
 }

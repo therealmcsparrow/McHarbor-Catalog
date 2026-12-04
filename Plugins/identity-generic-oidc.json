@@ -10,10 +10,10 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612031542",
+      "build": "202612032212",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/identity-generic-oidc-2026.11.01.tar.gz",
       "min_mcharbor": "2026.12.01",
-      "signature": "QztZiks8DLlJ1OkK+VYrcC8WiaUySvLyyA/W2aJTnk0RvvcGjusB8tcmrbEormnrrJ5ZPx5xnmF98CgnYR6hBg=="
+      "signature": "aPAq353hhK9rQM/P2ISRvxKMRmVkYlv/Zt8tGWBfTPDTCZrziuYOStLNsndQJ2+QG+EMoe3WS+8fANAShcGVCg=="
     }
   ]
 }

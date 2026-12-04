@@ -10,10 +10,10 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612031542",
+      "build": "202612032212",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-zammad-2026.11.01.tar.gz",
       "min_mcharbor": "2026.12.01",
-      "signature": "Ml64SawKCLq/tar+a1IEttqVpAC9osWfm1f6ejAtc6zgF8gbC8dAqsqG7r4o7fcbDdMK33EMYrKur1Poyme1Bg=="
+      "signature": "q02vgcrVGW/eVYPOZm6Vn+jJo+jrt9TrCsXxBiqnSCHluG2OSvITr0RcRvBwp32gPTlFFuG/GwNuYHhclTgTCw=="
     }
   ]
 }

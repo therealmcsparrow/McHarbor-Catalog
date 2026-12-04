@@ -10,10 +10,10 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612031535",
+      "build": "202612032208",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-lmstudio-2026.11.01.tar.gz",
       "min_mcharbor": "2026.12.01",
-      "signature": "Mm9y8aJ9OUl+bYn9JT0MGE/DTo8XbVpVr2zXjahV9xTET0JOw6kRqqCjB42jo/0oW9nRuHjg/FK0g8NUxxHpDA=="
+      "signature": "+RIZiRqA+yzdnYgtCVoeaqigTu6Xw/G3HBdd/47k5dsnx2L5QSUm2nDIpKVcsPnadmdeZ7L8k1VwcAex4iHjCg=="
     }
   ]
 }

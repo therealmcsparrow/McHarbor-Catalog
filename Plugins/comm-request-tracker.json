@@ -10,10 +10,10 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612031542",
+      "build": "202612032212",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-request-tracker-2026.11.01.tar.gz",
       "min_mcharbor": "2026.12.01",
-      "signature": "CQsAKHNQ+6fxHAFHEaMtJ+KpaSmbEc16vG8zHABEgT+y1w583iNFKMpLLWhZxIfw6jJ/s6tnj4U87jJKarVpBw=="
+      "signature": "QX5ZBtgZFC0jMqU19CLOB2eydmsGdW49o7/2do2MJYGKspRdjtnbetNGkwYaPtqqeEvZf7fu6c6asVfO76bvCw=="
     }
   ]
 }

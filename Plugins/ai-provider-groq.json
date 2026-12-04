@@ -10,10 +10,10 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612031535",
+      "build": "202612032208",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-groq-2026.11.01.tar.gz",
       "min_mcharbor": "2026.12.01",
-      "signature": "F4CitG06n0izDjcvSVVBzKGh3rsCF4cDhN2llZkLQk36OdDGRak6kTzwr/VGIGClQWqP9eUXINa7G9cIO+e9BA=="
+      "signature": "XOefvBXIqJS6rusjbktaY3WZWOhcBblaYadtea1l4qwt46XQgdxw+is6BTXWB6600IrvYoXTK0+wke22LKSNCw=="
     }
   ]
 }

@@ -10,10 +10,10 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612031551",
+      "build": "202612040511",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-opencloud-2026.11.01.tar.gz",
       "min_mcharbor": "2026.12.01",
-      "signature": "TXyMlHMVQO5JapAfoIYetZMkXXOYdmlBjEnwaqLZgzKEXzDHxwPo1RdKLcVl4dWnbDD74b+Fkui5vBFzxr6wDA=="
+      "signature": "7bSHmGnefteexe7J/DsScZqdGQV+S7R1JAaHn7zhKJXNiOzoYAMWFxC3wq5MZPHwCatyNesIaH4J2uH64TbsAA=="
     }
   ]
 }

@@ -10,10 +10,10 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612031542",
+      "build": "202612032212",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/identity-entra-id-2026.11.01.tar.gz",
       "min_mcharbor": "2026.12.01",
-      "signature": "fk6Fs7cQabWXESdhWroPD/4K+qyMNw45wwtkkKBSaAjfKnLiJZCstqtW45kxt/lE4UX+RTWoO6KjlalB7hwODA=="
+      "signature": "oX/IcRga6qx3zlYsa1mUAiATIgUpSS6bsHgO3F4FjpWnpW4YZku6HksLq1HLAvYobDHYL/TRMdh0GEAK2mv3Bg=="
     }
   ]
 }
