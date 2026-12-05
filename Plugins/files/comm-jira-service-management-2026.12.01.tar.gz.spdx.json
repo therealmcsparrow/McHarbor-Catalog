@@ -3,14 +3,14 @@
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
   "name": "comm-jira-service-management-2026.12.01.tar.gz",
-  "documentNamespace": "https://anchore.com/syft/dir/scan-abc068d0-3cfc-4af4-a397-0473aa4c8e8f",
+  "documentNamespace": "https://anchore.com/syft/dir/scan-394db054-9e60-4ad5-914e-945600857a19",
   "creationInfo": {
     "licenseListVersion": "3.29",
     "creators": [
       "Organization: Anchore, Inc",
       "Tool: syft-1.57.2"
     ],
-    "created": "2026-12-04T21:44:48Z"
+    "created": "2026-12-05T09:50:37Z"
   },
   "packages": [
     {
@@ -23,7 +23,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "f44a89519a44fe27000604724a12d58fbfc7e2079e7aeb38a91e25895f5f8e59"
+          "checksumValue": "728bb9194b4fef6b07e466766122baf010013c24172354e6e8835ec5158f5d81"
         }
       ],
       "licenseConcluded": "NOASSERTION",

@@ -10,12 +10,12 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612042141",
+      "build": "202612050933",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-xai-2026.11.01.tar.gz",
-      "min_mcharbor": "2026.12.01-rc.1",
-      "signature": "hbSy4VPxSy35B5q6adplKCFq/rRksaReMqn8XZ3RwCaepFzCDGBI+mAqDD/HU6BW+gMJY1LZHlPIylVdb9A9Cg==",
+      "min_mcharbor": "2026.12.01",
+      "signature": "eq89UBKXL2O2O5WEi7Du58pJ61avBi9LRSYXcKWQ6wxGfXYzIsjFh5LhGd6EzwmgbMhVosTxRigXYduMK9alDQ==",
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-xai-2026.11.01.tar.gz.spdx.json",
-      "sbom_signature": "oXjFvFAAX8RbTF3e8H1wT85F5RnTfhMjYdnZiVZBd3+fWgn8Hv0ZQYd3eDQ4FQCOFKORL9URqfqKmZt/dzSSAQ=="
+      "sbom_signature": "7YNc7OHyKxa6+ox/rC6BbA/dtbSy22QKTG8EM1NifIvavzBUVsSioQFNdzU2zwumCarq38AFfJz1l+xn8F1pBg=="
     }
   ]
 }

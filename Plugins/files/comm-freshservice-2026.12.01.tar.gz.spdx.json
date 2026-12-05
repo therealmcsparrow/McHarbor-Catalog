@@ -3,14 +3,14 @@
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
   "name": "comm-freshservice-2026.12.01.tar.gz",
-  "documentNamespace": "https://anchore.com/syft/dir/scan-73e59add-05cb-400e-b68a-82877eaa9bef",
+  "documentNamespace": "https://anchore.com/syft/dir/scan-95d32bb7-14fc-4b39-847c-84c5074e998d",
   "creationInfo": {
     "licenseListVersion": "3.29",
     "creators": [
       "Organization: Anchore, Inc",
       "Tool: syft-1.57.2"
     ],
-    "created": "2026-12-04T21:42:52Z"
+    "created": "2026-12-05T09:41:14Z"
   },
   "packages": [
     {
@@ -23,7 +23,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "a5030c140fb3fe70e1607ed3125c7a20b2a36507094de7745f36be77b99ca89a"
+          "checksumValue": "68c07372d6d00a224fd9745ce1c057f1312455ce4749da0f47bba43ca341472a"
         }
       ],
       "licenseConcluded": "NOASSERTION",

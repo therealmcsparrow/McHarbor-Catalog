@@ -3,14 +3,14 @@
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
   "name": "comm-discord-2026.11.01.tar.gz",
-  "documentNamespace": "https://anchore.com/syft/dir/scan-f63d22af-e54b-451e-8937-dd591075c23f",
+  "documentNamespace": "https://anchore.com/syft/dir/scan-8478f8ad-bc31-4d84-976b-0135366a7694",
   "creationInfo": {
     "licenseListVersion": "3.29",
     "creators": [
       "Organization: Anchore, Inc",
       "Tool: syft-1.57.2"
     ],
-    "created": "2026-12-04T21:42:17Z"
+    "created": "2026-12-05T09:34:51Z"
   },
   "packages": [
     {
@@ -23,7 +23,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "ccda78fdf9d2cdc964522d6dfbd4a4abdbab9c3ab32454dbdffa8571a3583d76"
+          "checksumValue": "64febb139f4c79662efcfdd2061e9baaee7339760d700fb6790810580abe432e"
         }
       ],
       "licenseConcluded": "NOASSERTION",

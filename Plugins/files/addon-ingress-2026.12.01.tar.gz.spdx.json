@@ -3,14 +3,14 @@
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
   "name": "addon-ingress-2026.12.01.tar.gz",
-  "documentNamespace": "https://anchore.com/syft/dir/scan-4cb95fbb-315f-4f35-9cc7-3b62b1fa43ed",
+  "documentNamespace": "https://anchore.com/syft/dir/scan-57ba1617-7b3b-4d09-84a1-2c19153abc65",
   "creationInfo": {
     "licenseListVersion": "3.29",
     "creators": [
       "Organization: Anchore, Inc",
       "Tool: syft-1.57.2"
     ],
-    "created": "2026-12-04T21:35:27Z"
+    "created": "2026-12-05T09:25:10Z"
   },
   "packages": [
     {
@@ -23,7 +23,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "2f2ad80e9a3bbbfa8a34ed441332e1cb4bd099c6633237fcc7b0c7dfd3c158c2"
+          "checksumValue": "c3b90a71c21270f20bb4b4ec03dd9728a7619736c5b82cec47ada7e1752964f5"
         }
       ],
       "licenseConcluded": "NOASSERTION",
@@ -3803,15 +3803,15 @@
     },
     {
       "name": "github.com/go-sql-driver/mysql",
-      "SPDXID": "SPDXRef-Package-go-module-github.com-go-sql-driver-mysql-d7b848f6f7963443",
-      "versionInfo": "v1.10.2",
+      "SPDXID": "SPDXRef-Package-go-module-github.com-go-sql-driver-mysql-ca88be7b8213da9d",
+      "versionInfo": "v1.11.0",
       "supplier": "NOASSERTION",
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": false,
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "e5346f1af7330e885430e09103968201781f4993a8fe83434850ffd91ac2852d"
+          "checksumValue": "d1d167baeda647b83ef129a8feb2f5f32d569d32e056b1edb7349a85fdb419be"
         }
       ],
       "sourceInfo": "acquired package info from go module information: /backend/addon-ingress.so",
@@ -3822,32 +3822,32 @@
         {
           "referenceCategory": "SECURITY",
           "referenceType": "cpe23Type",
-          "referenceLocator": "cpe:2.3:a:go-sql-driver:mysql:v1.10.2:*:*:*:*:*:*:*"
+          "referenceLocator": "cpe:2.3:a:go-sql-driver:mysql:v1.11.0:*:*:*:*:*:*:*"
         },
         {
           "referenceCategory": "SECURITY",
           "referenceType": "cpe23Type",
-          "referenceLocator": "cpe:2.3:a:go_sql_driver:mysql:v1.10.2:*:*:*:*:*:*:*"
+          "referenceLocator": "cpe:2.3:a:go_sql_driver:mysql:v1.11.0:*:*:*:*:*:*:*"
         },
         {
           "referenceCategory": "SECURITY",
           "referenceType": "cpe23Type",
-          "referenceLocator": "cpe:2.3:a:go-sql:mysql:v1.10.2:*:*:*:*:*:*:*"
+          "referenceLocator": "cpe:2.3:a:go-sql:mysql:v1.11.0:*:*:*:*:*:*:*"
         },
         {
           "referenceCategory": "SECURITY",
           "referenceType": "cpe23Type",
-          "referenceLocator": "cpe:2.3:a:go_sql:mysql:v1.10.2:*:*:*:*:*:*:*"
+          "referenceLocator": "cpe:2.3:a:go_sql:mysql:v1.11.0:*:*:*:*:*:*:*"
         },
         {
           "referenceCategory": "SECURITY",
           "referenceType": "cpe23Type",
-          "referenceLocator": "cpe:2.3:a:go:mysql:v1.10.2:*:*:*:*:*:*:*"
+          "referenceLocator": "cpe:2.3:a:go:mysql:v1.11.0:*:*:*:*:*:*:*"
         },
         {
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceType": "purl",
-          "referenceLocator": "pkg:golang/github.com/go-sql-driver/mysql@v1.10.2"
+          "referenceLocator": "pkg:golang/github.com/go-sql-driver/mysql@v1.11.0"
         }
       ]
     },
@@ -5902,15 +5902,15 @@
     },
     {
       "name": "modernc.org/sqlite",
-      "SPDXID": "SPDXRef-Package-go-module-modernc.org-sqlite-73670b86b74716f5",
-      "versionInfo": "v1.63.0",
+      "SPDXID": "SPDXRef-Package-go-module-modernc.org-sqlite-340c8f8af2560e1c",
+      "versionInfo": "v1.64.0",
       "supplier": "NOASSERTION",
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": false,
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "0a5c5acea44535fafb5cf1d354b6f2cd3573d8f8d63f3f817c936ed9ef090ccb"
+          "checksumValue": "c42a0b711736837de02e499a46b72c24b8adaf84d13101866f71f81d8b3799b3"
         }
       ],
       "sourceInfo": "acquired package info from go module information: /backend/addon-ingress.so",
@@ -5921,7 +5921,7 @@
         {
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceType": "purl",
-          "referenceLocator": "pkg:golang/modernc.org/sqlite@v1.63.0"
+          "referenceLocator": "pkg:golang/modernc.org/sqlite@v1.64.0"
         }
       ]
     },
@@ -6610,7 +6610,7 @@
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": true,
       "packageVerificationCode": {
-        "packageVerificationCodeValue": "748784c014d8d3696ab98d31634928ee4b5d19d4"
+        "packageVerificationCodeValue": "ed31ff0754574a86499d212b7b0c36f43a9037d7"
       },
       "licenseConcluded": "NOASSERTION",
       "licenseDeclared": "NOASSERTION",
@@ -6629,11 +6629,11 @@
       "checksums": [
         {
           "algorithm": "SHA1",
-          "checksumValue": "a57a6dba1e751163bdf45d3bcf71105ee98e9c31"
+          "checksumValue": "b7766e0e5629bb550c54506ab01852bc9ded096b"
         },
         {
           "algorithm": "SHA256",
-          "checksumValue": "76c032e4dce335daec8999c54f4a7246417f18814faf1eba99d6a6d680b8a29f"
+          "checksumValue": "cf7b3a2145eee5a4365ba5def1379680f56f4a9bfa8b6dc7f2fe89e130246043"
         }
       ],
       "licenseConcluded": "NOASSERTION",
@@ -6752,6 +6752,11 @@
       "relationshipType": "DEPENDENCY_OF"
     },
     {
+      "spdxElementId": "SPDXRef-Package-go-module-modernc.org-sqlite-340c8f8af2560e1c",
+      "relatedSpdxElement": "SPDXRef-Package-go-module-github.com-therealmcsparrow-mcharbor-b6601a85da2f1b3b",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
       "spdxElementId": "SPDXRef-Package-go-module-go.opentelemetry.io-contrib-instrumentation-net-http-otelhttp-34eac48defecadab",
       "relatedSpdxElement": "SPDXRef-Package-go-module-github.com-therealmcsparrow-mcharbor-b6601a85da2f1b3b",
       "relationshipType": "DEPENDENCY_OF"
@@ -6848,11 +6853,6 @@
     },
     {
       "spdxElementId": "SPDXRef-Package-go-module-modernc.org-mathutil-72d2f4b8fddd928f",
-      "relatedSpdxElement": "SPDXRef-Package-go-module-github.com-therealmcsparrow-mcharbor-b6601a85da2f1b3b",
-      "relationshipType": "DEPENDENCY_OF"
-    },
-    {
-      "spdxElementId": "SPDXRef-Package-go-module-modernc.org-sqlite-73670b86b74716f5",
       "relatedSpdxElement": "SPDXRef-Package-go-module-github.com-therealmcsparrow-mcharbor-b6601a85da2f1b3b",
       "relationshipType": "DEPENDENCY_OF"
     },
@@ -7002,6 +7002,11 @@
       "relationshipType": "DEPENDENCY_OF"
     },
     {
+      "spdxElementId": "SPDXRef-Package-go-module-github.com-go-sql-driver-mysql-ca88be7b8213da9d",
+      "relatedSpdxElement": "SPDXRef-Package-go-module-github.com-therealmcsparrow-mcharbor-b6601a85da2f1b3b",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
       "spdxElementId": "SPDXRef-Package-go-module-github.com-shopspring-decimal-cc2fa3e05e117828",
       "relatedSpdxElement": "SPDXRef-Package-go-module-github.com-therealmcsparrow-mcharbor-b6601a85da2f1b3b",
       "relationshipType": "DEPENDENCY_OF"
@@ -7024,11 +7029,6 @@
     {
       "spdxElementId": "SPDXRef-Package-npm-picomatch-d27ea56c3adb6f6f",
       "relatedSpdxElement": "SPDXRef-Package-npm-tinyglobby-bb22278e2058089b",
-      "relationshipType": "DEPENDENCY_OF"
-    },
-    {
-      "spdxElementId": "SPDXRef-Package-go-module-github.com-go-sql-driver-mysql-d7b848f6f7963443",
-      "relatedSpdxElement": "SPDXRef-Package-go-module-github.com-therealmcsparrow-mcharbor-b6601a85da2f1b3b",
       "relationshipType": "DEPENDENCY_OF"
     },
     {
@@ -7237,6 +7237,12 @@
       "comment": "evident-by: indicates the package's existence is evident by the given file"
     },
     {
+      "spdxElementId": "SPDXRef-Package-go-module-modernc.org-sqlite-340c8f8af2560e1c",
+      "relatedSpdxElement": "SPDXRef-File-backend-addon-ingress.so-7e9a7669a09dab8e",
+      "relationshipType": "OTHER",
+      "comment": "evident-by: indicates the package's existence is evident by the given file"
+    },
+    {
       "spdxElementId": "SPDXRef-Package-go-module-go.opentelemetry.io-contrib-instrumentation-net-http-otelhttp-34eac48defecadab",
       "relatedSpdxElement": "SPDXRef-File-backend-addon-ingress.so-7e9a7669a09dab8e",
       "relationshipType": "OTHER",
@@ -7418,12 +7424,6 @@
     },
     {
       "spdxElementId": "SPDXRef-Package-go-module-modernc.org-mathutil-72d2f4b8fddd928f",
-      "relatedSpdxElement": "SPDXRef-File-backend-addon-ingress.so-7e9a7669a09dab8e",
-      "relationshipType": "OTHER",
-      "comment": "evident-by: indicates the package's existence is evident by the given file"
-    },
-    {
-      "spdxElementId": "SPDXRef-Package-go-module-modernc.org-sqlite-73670b86b74716f5",
       "relatedSpdxElement": "SPDXRef-File-backend-addon-ingress.so-7e9a7669a09dab8e",
       "relationshipType": "OTHER",
       "comment": "evident-by: indicates the package's existence is evident by the given file"
@@ -7717,6 +7717,12 @@
       "comment": "evident-by: indicates the package's existence is evident by the given file"
     },
     {
+      "spdxElementId": "SPDXRef-Package-go-module-github.com-go-sql-driver-mysql-ca88be7b8213da9d",
+      "relatedSpdxElement": "SPDXRef-File-backend-addon-ingress.so-7e9a7669a09dab8e",
+      "relationshipType": "OTHER",
+      "comment": "evident-by: indicates the package's existence is evident by the given file"
+    },
+    {
       "spdxElementId": "SPDXRef-Package-go-module-github.com-shopspring-decimal-cc2fa3e05e117828",
       "relatedSpdxElement": "SPDXRef-File-backend-addon-ingress.so-7e9a7669a09dab8e",
       "relationshipType": "OTHER",
@@ -7767,12 +7773,6 @@
     {
       "spdxElementId": "SPDXRef-Package-npm--typescript-typescript-aix-ppc64-d35da5f3dcae48f8",
       "relatedSpdxElement": "SPDXRef-File-package-lock.json-fd71c2238fc07657",
-      "relationshipType": "OTHER",
-      "comment": "evident-by: indicates the package's existence is evident by the given file"
-    },
-    {
-      "spdxElementId": "SPDXRef-Package-go-module-github.com-go-sql-driver-mysql-d7b848f6f7963443",
-      "relatedSpdxElement": "SPDXRef-File-backend-addon-ingress.so-7e9a7669a09dab8e",
       "relationshipType": "OTHER",
       "comment": "evident-by: indicates the package's existence is evident by the given file"
     },
@@ -8209,7 +8209,7 @@
     },
     {
       "spdxElementId": "SPDXRef-DocumentRoot-Directory--scan",
-      "relatedSpdxElement": "SPDXRef-Package-go-module-github.com-go-sql-driver-mysql-d7b848f6f7963443",
+      "relatedSpdxElement": "SPDXRef-Package-go-module-github.com-go-sql-driver-mysql-ca88be7b8213da9d",
       "relationshipType": "CONTAINS"
     },
     {
@@ -8439,7 +8439,7 @@
     },
     {
       "spdxElementId": "SPDXRef-DocumentRoot-Directory--scan",
-      "relatedSpdxElement": "SPDXRef-Package-go-module-modernc.org-sqlite-73670b86b74716f5",
+      "relatedSpdxElement": "SPDXRef-Package-go-module-modernc.org-sqlite-340c8f8af2560e1c",
       "relationshipType": "CONTAINS"
     },
     {
@@ -8875,7 +8875,7 @@
     {
       "spdxElementId": "SPDXRef-Package-addon-ingress",
       "relationshipType": "CONTAINS",
-      "relatedSpdxElement": "SPDXRef-Package-go-module-github.com-go-sql-driver-mysql-d7b848f6f7963443"
+      "relatedSpdxElement": "SPDXRef-Package-go-module-github.com-go-sql-driver-mysql-ca88be7b8213da9d"
     },
     {
       "spdxElementId": "SPDXRef-Package-addon-ingress",
@@ -9105,7 +9105,7 @@
     {
       "spdxElementId": "SPDXRef-Package-addon-ingress",
       "relationshipType": "CONTAINS",
-      "relatedSpdxElement": "SPDXRef-Package-go-module-modernc.org-sqlite-73670b86b74716f5"
+      "relatedSpdxElement": "SPDXRef-Package-go-module-modernc.org-sqlite-340c8f8af2560e1c"
     },
     {
       "spdxElementId": "SPDXRef-Package-addon-ingress",

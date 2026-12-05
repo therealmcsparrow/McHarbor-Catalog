@@ -10,12 +10,12 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612042149",
+      "build": "202612050941",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/identity-generic-oidc-2026.11.01.tar.gz",
-      "min_mcharbor": "2026.12.01-rc.1",
-      "signature": "8i1gh92jc+dLrmVyOUat7X3B6RvaLz/mttQtsol6bkh9L9AHKCLrXvB9SXcrPGMNGqwRijgAHgr/alGwID2LDw==",
+      "min_mcharbor": "2026.12.01",
+      "signature": "82YQ4uob9OJzFIMKruEkfFhlZFYb0Ehe0pf7T/m7eEf69GJqNIFESduYZGhbGMwKHKqPUuFaZsatquzUrcXvAw==",
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/identity-generic-oidc-2026.11.01.tar.gz.spdx.json",
-      "sbom_signature": "dummJ3mjUeISGu7bSjG2+MA5MrpiiIl3XpiLbGR9HKbCWNhcH3GT0h5l+RvxrYM3lnqhfM58cyaTFjQjkF0ICA=="
+      "sbom_signature": "BC9oCFcEXTFmMj1H0P4+wKtG6/SZs1WPtMPJ/CfbsFly9H+EWxbn4WRbpJ/GSwNl5A4Iiigjgx3R9j84S5ugAg=="
     }
   ]
 }

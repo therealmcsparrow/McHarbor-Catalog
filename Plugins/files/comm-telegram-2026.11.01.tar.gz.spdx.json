@@ -3,14 +3,14 @@
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
   "name": "comm-telegram-2026.11.01.tar.gz",
-  "documentNamespace": "https://anchore.com/syft/dir/scan-69e84436-f017-4f99-8e1b-b8943d719607",
+  "documentNamespace": "https://anchore.com/syft/dir/scan-b6619a8f-319e-4db3-abfe-a75e7b15c2b0",
   "creationInfo": {
     "licenseListVersion": "3.29",
     "creators": [
       "Organization: Anchore, Inc",
       "Tool: syft-1.57.2"
     ],
-    "created": "2026-12-04T21:48:04Z"
+    "created": "2026-12-05T09:37:54Z"
   },
   "packages": [
     {
@@ -23,7 +23,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "1fe9d11662e4e32100498034d78a83bd9d0b802814e05f84ff19662d32b99de9"
+          "checksumValue": "7e10d1f3e9898be1b99cedb4c0ef88defcbf0b94c3fdba49ac8bd28edb6c4fce"
         }
       ],
       "licenseConcluded": "NOASSERTION",

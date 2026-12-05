@@ -3,14 +3,14 @@
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
   "name": "comm-glpi-2026.11.01.tar.gz",
-  "documentNamespace": "https://anchore.com/syft/dir/scan-bada633e-9e8b-414f-ac66-d7d3865f58ba",
+  "documentNamespace": "https://anchore.com/syft/dir/scan-ce0ea75c-81e6-44ab-a8c5-0c0d8e2b8d57",
   "creationInfo": {
     "licenseListVersion": "3.29",
     "creators": [
       "Organization: Anchore, Inc",
       "Tool: syft-1.57.2"
     ],
-    "created": "2026-12-04T21:43:30Z"
+    "created": "2026-12-05T09:39:03Z"
   },
   "packages": [
     {
@@ -23,7 +23,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "63a421193930ffae36cd4462171dbeec755b6ebfdbc853637a0c62bf1f038caf"
+          "checksumValue": "b9c43b4fedf66b97780d72579b667624ccf9f0ac253eea33cd3295ffc317e0d1"
         }
       ],
       "licenseConcluded": "NOASSERTION",

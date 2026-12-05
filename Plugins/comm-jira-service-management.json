@@ -10,12 +10,12 @@
   "versions": [
     {
       "version": "2026.12.01",
-      "build": "202612042144",
+      "build": "202612050950",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-jira-service-management-2026.12.01.tar.gz",
-      "min_mcharbor": "2026.12.01-rc.1",
-      "signature": "kvGq2ZgKOtnrj3gZbuVtwDEeQfAmx+LHR/lsgv6pyAjWaJtmUUIWXKUAzxrHwPen9fAiQtCKEmoZmIdtf8a2BA==",
+      "min_mcharbor": "2026.12.01",
+      "signature": "/yZUqTNsQpjYNEhdxbFmOq31ard4QcuOG52xnc49qvzIpttXdwPPolxKJI23BEb2bfucopRntOouErlXkw8lBA==",
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-jira-service-management-2026.12.01.tar.gz.spdx.json",
-      "sbom_signature": "fWBbgEjOujvIU1hcWK2kjwVceCwZkIKoVe+2zgMLL88oUbRTd5XjYpCw1ARvh2BX5PDx3P1Biyt3oDfUTOJyDg=="
+      "sbom_signature": "NrWjyB/afYkBWos25JnnPqLIBjwSD54ktGEzlLfOL7ZABpThpp0qlFtS46dzeVZM5kqY9zBqlwqP70Y1xXnPDA=="
     }
   ]
 }

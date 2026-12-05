@@ -10,12 +10,12 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612042155",
+      "build": "202612050948",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-samba-2026.11.01.tar.gz",
-      "min_mcharbor": "2026.12.01-rc.1",
-      "signature": "iM4aVC2HSbOMhp+u5zP+4aAaLe23e/Wm45lx8Mp0yEsVzmx93VZiYJnkzGga6HNBW02V3QvrtXEITNNGChk2CQ==",
+      "min_mcharbor": "2026.12.01",
+      "signature": "zHAqzTI5c57tAyKfNprkdz+jJJ5ahZg5GNm4jY1z2dhSkPHVRj5UkuUB8lIkUNkRQRRHGofRY++b3jwt7MzMBw==",
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-samba-2026.11.01.tar.gz.spdx.json",
-      "sbom_signature": "MtwyXn3liaQolTu9BF44TJ4nisTS3tephEfqCZjaK9CfPH5T7HwpTcd4PHHxU3OD2U8sLR6u9dUq7n7K7p3HBg=="
+      "sbom_signature": "mrCAcwIp8NH0Nprmkw7lxCMFp97P/IR7gRkgYLVa3p0noqMQGdXZCuBoGQL9D05JrtcntfvEGOjqE2C69NTxCg=="
     }
   ]
 }

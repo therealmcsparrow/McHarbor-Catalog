@@ -10,12 +10,12 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612042149",
+      "build": "202612050941",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/identity-google-2026.11.01.tar.gz",
-      "min_mcharbor": "2026.12.01-rc.1",
-      "signature": "xgieslD7gnR5kdpJOw29lP9b5WDo1V+YANAefZ1XgF2LAa81v9qEt4pMicaWmK5G38a4a0ysApXJVZCjUjKtBA==",
+      "min_mcharbor": "2026.12.01",
+      "signature": "DqqUxgdnfC1n1gRzkGCBqhjtztYj5euQyaL5f/stXufPaKjUWMxcgJLT5KCXTiUsBLFl6vpSS+/VdqtCqVBcCQ==",
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/identity-google-2026.11.01.tar.gz.spdx.json",
-      "sbom_signature": "/m4olu3g1ckCF9H4G1eni+1Ppto22l2bCT7CzSCWm7ySKw4JsuqTzhYGJE1SxgkHDsAI0XndfCjHRHTu1JC3DA=="
+      "sbom_signature": "m6UDBiBtospxozVMTj/JP2rBfZdn9CGArZWWAJUoATfUDeuuf+piRASrpsySpBb+9tABIcme/cCqMluiBREsAA=="
     }
   ]
 }

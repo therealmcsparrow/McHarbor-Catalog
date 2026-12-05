@@ -10,12 +10,12 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612042141",
+      "build": "202612050938",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-alertmanager-webhook-2026.11.01.tar.gz",
-      "min_mcharbor": "2026.12.01-rc.1",
-      "signature": "N6FINPTmyxod407bOQjEQq2MOVyQ2Mg28HZgZ5iS0LUOZUF2m6V8+u6oDeItsgRAAqID51cEnrbgaXcqfUmzBg==",
+      "min_mcharbor": "2026.12.01",
+      "signature": "0nQZgAxpjvVjlv679BQSf3buz9tflnlyuBemgc9sJl0drHd80KhJljCM8+R3OnkziWw5lP6f/PcoQu8j1kIgAw==",
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-alertmanager-webhook-2026.11.01.tar.gz.spdx.json",
-      "sbom_signature": "/j0L9/W/jrraDUBOCturno7ro9FTFwweW4AgIPIr+7OolTg8iUYznNa8S9s2XY4OAyjU0AgR+fSbTK1rotG2AQ=="
+      "sbom_signature": "COuAToXy13gDzNTpJbvPgR9iPX6SGHVWEONnimR+Tz/haXsyswJTVLXwH1Rx7OO1l1QctjRCvOZQnu4wEZsoAQ=="
     }
   ]
 }

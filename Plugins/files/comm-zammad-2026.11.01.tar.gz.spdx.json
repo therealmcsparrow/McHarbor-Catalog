@@ -3,14 +3,14 @@
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
   "name": "comm-zammad-2026.11.01.tar.gz",
-  "documentNamespace": "https://anchore.com/syft/dir/scan-631550cf-9315-4833-9e00-42f9d6127db9",
+  "documentNamespace": "https://anchore.com/syft/dir/scan-093e40ff-b3f2-4378-aaf5-0441bdbffa83",
   "creationInfo": {
     "licenseListVersion": "3.29",
     "creators": [
       "Organization: Anchore, Inc",
       "Tool: syft-1.57.2"
     ],
-    "created": "2026-12-04T21:49:22Z"
+    "created": "2026-12-05T09:40:34Z"
   },
   "packages": [
     {
@@ -23,7 +23,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "5d87b9e5cbaf3fc38e5ff2e71e09db7e7151b5b0f9ca8387897d67e28a876bec"
+          "checksumValue": "a95818ad94c7ba2cd1a71a92bbc10381101897af32485bb7e38560db0f14f541"
         }
       ],
       "licenseConcluded": "NOASSERTION",

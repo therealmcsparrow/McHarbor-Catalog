@@ -10,12 +10,12 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612042150",
+      "build": "202612050942",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/identity-ldap-2026.11.01.tar.gz",
-      "min_mcharbor": "2026.12.01-rc.1",
-      "signature": "ktk4YL+ios/UST1qPlMSWH8S+DX7llkBXfLVtI/A0Gv6Ep9Ogpo1f1mHuwAcmIAImRVDkxi5cnUR103HhIZICQ==",
+      "min_mcharbor": "2026.12.01",
+      "signature": "KYpuJ7luTI58mVx9KAsH5ZhVQjZ7l9ja0N/2ksqMA1BhH4YmtbdfdeZlaIzl1hUyniiiFmhXREG8SixNaoakBg==",
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/identity-ldap-2026.11.01.tar.gz.spdx.json",
-      "sbom_signature": "qRl76YstBCJUnTJC+rvz5TaCNjKpFt7AHM4qaaJklHS63jCXeSrZJPQg30YMDPeJhi4XPJszmx7v42iwddcZAg=="
+      "sbom_signature": "Z/GATUPonFLUERnvllFLHLgyt8oPrn6KeLAbjQ75Itvi9IAbdzJg3J2amTHWemSs1Iu09qm9aNTI7ELWoNYhBw=="
     }
   ]
 }

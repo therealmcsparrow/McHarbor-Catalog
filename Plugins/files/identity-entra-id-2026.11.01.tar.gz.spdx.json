@@ -3,14 +3,14 @@
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
   "name": "identity-entra-id-2026.11.01.tar.gz",
-  "documentNamespace": "https://anchore.com/syft/dir/scan-60ea54c8-a644-4cc1-bdf2-a04395a1b754",
+  "documentNamespace": "https://anchore.com/syft/dir/scan-38cfc7be-f59d-4d78-94de-fb19a28cd757",
   "creationInfo": {
     "licenseListVersion": "3.29",
     "creators": [
       "Organization: Anchore, Inc",
       "Tool: syft-1.57.2"
     ],
-    "created": "2026-12-04T21:49:22Z"
+    "created": "2026-12-05T09:41:50Z"
   },
   "packages": [
     {
@@ -23,7 +23,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "c4ca48cc20f46c708d5b1784286b0c596b91dcb70b9f7ce437fd37248c76cb4d"
+          "checksumValue": "06168ace0cc485189dc33fee1417a4a493c1fd37e428f57756ce8d1d860fc018"
         }
       ],
       "licenseConcluded": "NOASSERTION",

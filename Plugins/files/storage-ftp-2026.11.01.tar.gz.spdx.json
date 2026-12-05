@@ -3,14 +3,14 @@
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
   "name": "storage-ftp-2026.11.01.tar.gz",
-  "documentNamespace": "https://anchore.com/syft/dir/scan-e4fb21f3-57ef-4c92-bb23-733c3f4b7109",
+  "documentNamespace": "https://anchore.com/syft/dir/scan-17ef15fc-83b9-4b18-b2a9-cc3d84c05875",
   "creationInfo": {
     "licenseListVersion": "3.29",
     "creators": [
       "Organization: Anchore, Inc",
       "Tool: syft-1.57.2"
     ],
-    "created": "2026-12-04T21:53:58Z"
+    "created": "2026-12-05T09:46:50Z"
   },
   "packages": [
     {
@@ -23,7 +23,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "29be2b60236305bcf72bfeead0b79817c0873da93cc4a4dd4e6f9ebf4cf33d32"
+          "checksumValue": "6f1644b59bc3e61fcfc8c7ec50b52b75b2b246b4166ff1ea30a04fc2e7e1bb2a"
         }
       ],
       "licenseConcluded": "NOASSERTION",

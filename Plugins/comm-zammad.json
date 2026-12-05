@@ -10,12 +10,12 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612042148",
+      "build": "202612050939",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-zammad-2026.11.01.tar.gz",
-      "min_mcharbor": "2026.12.01-rc.1",
-      "signature": "GVhzuIk5QJ/c7wMHB2f/MN37Nt9icjSl7KKvXSibRON9l1Vq2ztqIsXyJrQqTGYdxzAm7a6wmJJYvQvOwz00CQ==",
+      "min_mcharbor": "2026.12.01",
+      "signature": "DWidObM4N3+V2RDCuhzsMYzAn4lrX5BaaE2ygc3Z6XE/GjKIto1K94A6MmmPj/8oYwtkOlCRAKeUmyFXxcO/CA==",
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-zammad-2026.11.01.tar.gz.spdx.json",
-      "sbom_signature": "JBeqZFChGfi+sEpu1SLUcVzi0Xop65NpPHK6C8n8eocci7sgLgKtRY7HjzuiAmh/li+zwbcvm61BvOob9JY4Aw=="
+      "sbom_signature": "VyggRFzPWFO1QY+jBW8SmZBjGKB9Z+3Qf8SzYzNzu3+lOONOjcatbbkVnsKrZhWNsfHIUnhAlw5Ekgd+jZ/BAA=="
     }
   ]
 }

@@ -10,12 +10,12 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612042139",
+      "build": "202612050932",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-ollama-2026.11.01.tar.gz",
-      "min_mcharbor": "2026.12.01-rc.1",
-      "signature": "Tl5/FRXnRN6Det3l/OXm2qc4ydp8GFHb6Xob3CEAG/Y2/7XWVOc3HHoAuZhf8Itb+uaFijTqiyoaKFY2jiywDQ==",
+      "min_mcharbor": "2026.12.01",
+      "signature": "OuLAeGNp0bRkmOm+7RMksclyLfbaumyRndr4/KsrySSVeUpqjximEgM+mfTT5+4xALu8Pmm0SOrJwAbhXn0qCQ==",
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-ollama-2026.11.01.tar.gz.spdx.json",
-      "sbom_signature": "cbPzZglhzohe6XefHq8s5JzSAd8Sjxw179kz4v7+3s/j5Zx9wRRtsZ1kZN85TEIQ29L6o7SZehz7rgguP/lBCQ=="
+      "sbom_signature": "iQMzlF9T/V+xR4r7Hw1vPa8f/+xWB3AkUGIdl8ERjeQw05XBxMMsJdrhxVQyXptO9nwH5N848R3zikSSdkyIBg=="
     }
   ]
 }

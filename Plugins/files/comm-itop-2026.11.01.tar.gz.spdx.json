@@ -3,14 +3,14 @@
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
   "name": "comm-itop-2026.11.01.tar.gz",
-  "documentNamespace": "https://anchore.com/syft/dir/scan-44dec9a3-17e6-4fae-91f0-d9a41c63934a",
+  "documentNamespace": "https://anchore.com/syft/dir/scan-4652f91d-2b25-42c3-a3aa-0187e5253ae5",
   "creationInfo": {
     "licenseListVersion": "3.29",
     "creators": [
       "Organization: Anchore, Inc",
       "Tool: syft-1.57.2"
     ],
-    "created": "2026-12-04T21:44:08Z"
+    "created": "2026-12-05T09:39:16Z"
   },
   "packages": [
     {
@@ -23,7 +23,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "8f25af56537e6249fb0d9a01b767e422255683efde4bfec72fd2ce2d2186d9dd"
+          "checksumValue": "41979c7e6f1fe16b63338ddf3bdbc3d8efa9e5f525f05959bc29d54c25c88985"
         }
       ],
       "licenseConcluded": "NOASSERTION",

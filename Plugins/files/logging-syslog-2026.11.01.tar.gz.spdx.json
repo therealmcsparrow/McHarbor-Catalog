@@ -3,14 +3,14 @@
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
   "name": "logging-syslog-2026.11.01.tar.gz",
-  "documentNamespace": "https://anchore.com/syft/dir/scan-a566e79f-e53b-46b6-b389-bd6256d87fda",
+  "documentNamespace": "https://anchore.com/syft/dir/scan-87039a7f-c1f5-4b59-89a4-595d0e91d56b",
   "creationInfo": {
     "licenseListVersion": "3.29",
     "creators": [
       "Organization: Anchore, Inc",
       "Tool: syft-1.57.2"
     ],
-    "created": "2026-12-04T21:51:09Z"
+    "created": "2026-12-05T09:43:47Z"
   },
   "packages": [
     {
@@ -23,7 +23,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "c51e98058195532e9b68d13c31a76e865d740b763cb7abb96fe21c995d17b2eb"
+          "checksumValue": "1b4023e3e2b0afd53c343e801e62bb15020ba999484e627a15a3a599eb6636ec"
         }
       ],
       "licenseConcluded": "NOASSERTION",

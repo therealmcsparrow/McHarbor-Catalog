@@ -3,14 +3,14 @@
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
   "name": "ai-provider-groq-2026.11.01.tar.gz",
-  "documentNamespace": "https://anchore.com/syft/dir/scan-1f8ebaa1-1d47-481c-84fd-55773f54effd",
+  "documentNamespace": "https://anchore.com/syft/dir/scan-4a2b54a7-6309-49d7-bd0d-60e8d6eaf1b3",
   "creationInfo": {
     "licenseListVersion": "3.29",
     "creators": [
       "Organization: Anchore, Inc",
       "Tool: syft-1.57.2"
     ],
-    "created": "2026-12-04T21:38:16Z"
+    "created": "2026-12-05T09:30:59Z"
   },
   "packages": [
     {
@@ -23,7 +23,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "6da08cfdecaad6ff2ddd5a71d0be403f2e974ca1220fb3b6e88b8191b555ebb1"
+          "checksumValue": "7fc04acf567199d5df126dda9bb74b85e3e75c99891ed79c965579424cea3144"
         }
       ],
       "licenseConcluded": "NOASSERTION",

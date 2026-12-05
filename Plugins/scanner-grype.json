@@ -10,12 +10,12 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612042151",
+      "build": "202612050943",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/scanner-grype-2026.11.01.tar.gz",
-      "min_mcharbor": "2026.12.01-rc.1",
-      "signature": "CNWed3G70N1YGRnE7hGxcTLtTcBUmKFOuWBIQwjVc4mgU0KYmg+oHiJLV7Jv3lAksflFPbUpLyqhZT0a0oXZCA==",
+      "min_mcharbor": "2026.12.01",
+      "signature": "/JIjQM/QyRJqfbuu94u+BwcDuEWa/o0Wrf9NrqB8FCeF0/dXkB0BkuYobkQtDTfiFUfiCXA0rjHE0twjdrTIBQ==",
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/scanner-grype-2026.11.01.tar.gz.spdx.json",
-      "sbom_signature": "joLMm9wsDB/6epOzVFgJkB2EV7fQmPsaaX8jYYYNqvCW27/abMdLUzkiN2NUn08S4V3OBKuk7tfRIUmRrPqhDg=="
+      "sbom_signature": "vHp9a8SaXMsgCRfhO3yJVaZyi06Xgpd6UCBdmcuujuB2U0p7C5/+JpBVWMz+cqCq8IN/WxUxt5H5+379fw/gAQ=="
     }
   ]
 }

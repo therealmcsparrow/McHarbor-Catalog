@@ -3,14 +3,14 @@
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
   "name": "addon-kubernetes-2026.11.01.tar.gz",
-  "documentNamespace": "https://anchore.com/syft/dir/scan-9264ffea-bf0e-4d97-a4e1-a843e3b8f4be",
+  "documentNamespace": "https://anchore.com/syft/dir/scan-6fb59eb9-95e3-4158-84c8-91ef45cfb5fe",
   "creationInfo": {
     "licenseListVersion": "3.29",
     "creators": [
       "Organization: Anchore, Inc",
       "Tool: syft-1.57.2"
     ],
-    "created": "2026-12-04T21:35:34Z"
+    "created": "2026-12-05T09:27:00Z"
   },
   "packages": [
     {
@@ -23,7 +23,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "db55453115be3bfbbc209c486655699e40be3012559c802637393f1847a2a85a"
+          "checksumValue": "dbf71075e359081c27e6494e4eb6300e0c9e768279882e579e831a6f056999f9"
         }
       ],
       "licenseConcluded": "NOASSERTION",
@@ -4062,15 +4062,15 @@
     },
     {
       "name": "github.com/go-sql-driver/mysql",
-      "SPDXID": "SPDXRef-Package-go-module-github.com-go-sql-driver-mysql-15f10805e49da763",
-      "versionInfo": "v1.10.2",
+      "SPDXID": "SPDXRef-Package-go-module-github.com-go-sql-driver-mysql-c6ce98df3e0aef2e",
+      "versionInfo": "v1.11.0",
       "supplier": "NOASSERTION",
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": false,
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "e5346f1af7330e885430e09103968201781f4993a8fe83434850ffd91ac2852d"
+          "checksumValue": "d1d167baeda647b83ef129a8feb2f5f32d569d32e056b1edb7349a85fdb419be"
         }
       ],
       "sourceInfo": "acquired package info from go module information: /backend/addon-kubernetes.so",
@@ -4081,32 +4081,32 @@
         {
           "referenceCategory": "SECURITY",
           "referenceType": "cpe23Type",
-          "referenceLocator": "cpe:2.3:a:go-sql-driver:mysql:v1.10.2:*:*:*:*:*:*:*"
+          "referenceLocator": "cpe:2.3:a:go-sql-driver:mysql:v1.11.0:*:*:*:*:*:*:*"
         },
         {
           "referenceCategory": "SECURITY",
           "referenceType": "cpe23Type",
-          "referenceLocator": "cpe:2.3:a:go_sql_driver:mysql:v1.10.2:*:*:*:*:*:*:*"
+          "referenceLocator": "cpe:2.3:a:go_sql_driver:mysql:v1.11.0:*:*:*:*:*:*:*"
         },
         {
           "referenceCategory": "SECURITY",
           "referenceType": "cpe23Type",
-          "referenceLocator": "cpe:2.3:a:go-sql:mysql:v1.10.2:*:*:*:*:*:*:*"
+          "referenceLocator": "cpe:2.3:a:go-sql:mysql:v1.11.0:*:*:*:*:*:*:*"
         },
         {
           "referenceCategory": "SECURITY",
           "referenceType": "cpe23Type",
-          "referenceLocator": "cpe:2.3:a:go_sql:mysql:v1.10.2:*:*:*:*:*:*:*"
+          "referenceLocator": "cpe:2.3:a:go_sql:mysql:v1.11.0:*:*:*:*:*:*:*"
         },
         {
           "referenceCategory": "SECURITY",
           "referenceType": "cpe23Type",
-          "referenceLocator": "cpe:2.3:a:go:mysql:v1.10.2:*:*:*:*:*:*:*"
+          "referenceLocator": "cpe:2.3:a:go:mysql:v1.11.0:*:*:*:*:*:*:*"
         },
         {
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceType": "purl",
-          "referenceLocator": "pkg:golang/github.com/go-sql-driver/mysql@v1.10.2"
+          "referenceLocator": "pkg:golang/github.com/go-sql-driver/mysql@v1.11.0"
         }
       ]
     },
@@ -6461,15 +6461,15 @@
     },
     {
       "name": "modernc.org/sqlite",
-      "SPDXID": "SPDXRef-Package-go-module-modernc.org-sqlite-ed8c7ecc5ac99225",
-      "versionInfo": "v1.63.0",
+      "SPDXID": "SPDXRef-Package-go-module-modernc.org-sqlite-f8c6290dbca9ec4d",
+      "versionInfo": "v1.64.0",
       "supplier": "NOASSERTION",
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": false,
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "0a5c5acea44535fafb5cf1d354b6f2cd3573d8f8d63f3f817c936ed9ef090ccb"
+          "checksumValue": "c42a0b711736837de02e499a46b72c24b8adaf84d13101866f71f81d8b3799b3"
         }
       ],
       "sourceInfo": "acquired package info from go module information: /backend/addon-kubernetes.so",
@@ -6480,7 +6480,7 @@
         {
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceType": "purl",
-          "referenceLocator": "pkg:golang/modernc.org/sqlite@v1.63.0"
+          "referenceLocator": "pkg:golang/modernc.org/sqlite@v1.64.0"
         }
       ]
     },
@@ -7136,7 +7136,7 @@
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": true,
       "packageVerificationCode": {
-        "packageVerificationCodeValue": "1bb40ec59b165cf2ad69697b6bd2a6ad14a7c1fe"
+        "packageVerificationCodeValue": "84aec1de5a761b996f042542aa178144324f9543"
       },
       "licenseConcluded": "NOASSERTION",
       "licenseDeclared": "NOASSERTION",
@@ -7155,11 +7155,11 @@
       "checksums": [
         {
           "algorithm": "SHA1",
-          "checksumValue": "828b0690ef711cdb45e2b4017f9776acc791ff24"
+          "checksumValue": "ce9c0528418a9c70f38c4e087da8d85ffffeaf59"
         },
         {
           "algorithm": "SHA256",
-          "checksumValue": "c700dcdcfb5b4c996376ae5859bff1e971ca758cb245f6baabe467bd11c22f1b"
+          "checksumValue": "1538058460074e424d297fd39e78b9a5aef93c58674659805f469c4178332fa4"
         }
       ],
       "licenseConcluded": "NOASSERTION",
@@ -7244,11 +7244,6 @@
     },
     {
       "spdxElementId": "SPDXRef-Package-go-module-github.com-json-iterator-go-141a03217965c68c",
-      "relatedSpdxElement": "SPDXRef-Package-go-module-github.com-therealmcsparrow-mcharbor-8c787a170a763f28",
-      "relationshipType": "DEPENDENCY_OF"
-    },
-    {
-      "spdxElementId": "SPDXRef-Package-go-module-github.com-go-sql-driver-mysql-15f10805e49da763",
       "relatedSpdxElement": "SPDXRef-Package-go-module-github.com-therealmcsparrow-mcharbor-8c787a170a763f28",
       "relationshipType": "DEPENDENCY_OF"
     },
@@ -7603,6 +7598,11 @@
       "relationshipType": "DEPENDENCY_OF"
     },
     {
+      "spdxElementId": "SPDXRef-Package-go-module-github.com-go-sql-driver-mysql-c6ce98df3e0aef2e",
+      "relatedSpdxElement": "SPDXRef-Package-go-module-github.com-therealmcsparrow-mcharbor-8c787a170a763f28",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
       "spdxElementId": "SPDXRef-Package-go-module-go.yaml.in-yaml-v3-c8eed291e0850d58",
       "relatedSpdxElement": "SPDXRef-Package-go-module-github.com-therealmcsparrow-mcharbor-8c787a170a763f28",
       "relationshipType": "DEPENDENCY_OF"
@@ -7678,11 +7678,6 @@
       "relationshipType": "DEPENDENCY_OF"
     },
     {
-      "spdxElementId": "SPDXRef-Package-go-module-modernc.org-sqlite-ed8c7ecc5ac99225",
-      "relatedSpdxElement": "SPDXRef-Package-go-module-github.com-therealmcsparrow-mcharbor-8c787a170a763f28",
-      "relationshipType": "DEPENDENCY_OF"
-    },
-    {
       "spdxElementId": "SPDXRef-Package-npm-source-map-js-ef14348a3e7aef73",
       "relatedSpdxElement": "SPDXRef-Package-npm-postcss-85862ea220345438",
       "relationshipType": "DEPENDENCY_OF"
@@ -7699,6 +7694,11 @@
     },
     {
       "spdxElementId": "SPDXRef-Package-go-module-golang.org-x-net-f86ca5fa4b90a1d4",
+      "relatedSpdxElement": "SPDXRef-Package-go-module-github.com-therealmcsparrow-mcharbor-8c787a170a763f28",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-go-module-modernc.org-sqlite-f8c6290dbca9ec4d",
       "relatedSpdxElement": "SPDXRef-Package-go-module-github.com-therealmcsparrow-mcharbor-8c787a170a763f28",
       "relationshipType": "DEPENDENCY_OF"
     },
@@ -7785,12 +7785,6 @@
     },
     {
       "spdxElementId": "SPDXRef-Package-go-module-github.com-json-iterator-go-141a03217965c68c",
-      "relatedSpdxElement": "SPDXRef-File-backend-addon-kubernetes.so-0428b1d97ffddf1a",
-      "relationshipType": "OTHER",
-      "comment": "evident-by: indicates the package's existence is evident by the given file"
-    },
-    {
-      "spdxElementId": "SPDXRef-Package-go-module-github.com-go-sql-driver-mysql-15f10805e49da763",
       "relatedSpdxElement": "SPDXRef-File-backend-addon-kubernetes.so-0428b1d97ffddf1a",
       "relationshipType": "OTHER",
       "comment": "evident-by: indicates the package's existence is evident by the given file"
@@ -8402,6 +8396,12 @@
       "comment": "evident-by: indicates the package's existence is evident by the given file"
     },
     {
+      "spdxElementId": "SPDXRef-Package-go-module-github.com-go-sql-driver-mysql-c6ce98df3e0aef2e",
+      "relatedSpdxElement": "SPDXRef-File-backend-addon-kubernetes.so-0428b1d97ffddf1a",
+      "relationshipType": "OTHER",
+      "comment": "evident-by: indicates the package's existence is evident by the given file"
+    },
+    {
       "spdxElementId": "SPDXRef-Package-npm--typescript-typescript-linux-ppc64-c6ed1ada82ed4b0d",
       "relatedSpdxElement": "SPDXRef-File-package-lock.json-fd71c2238fc07657",
       "relationshipType": "OTHER",
@@ -8546,12 +8546,6 @@
       "comment": "evident-by: indicates the package's existence is evident by the given file"
     },
     {
-      "spdxElementId": "SPDXRef-Package-go-module-modernc.org-sqlite-ed8c7ecc5ac99225",
-      "relatedSpdxElement": "SPDXRef-File-backend-addon-kubernetes.so-0428b1d97ffddf1a",
-      "relationshipType": "OTHER",
-      "comment": "evident-by: indicates the package's existence is evident by the given file"
-    },
-    {
       "spdxElementId": "SPDXRef-Package-npm-source-map-js-ef14348a3e7aef73",
       "relatedSpdxElement": "SPDXRef-File-package-lock.json-fd71c2238fc07657",
       "relationshipType": "OTHER",
@@ -8583,6 +8577,12 @@
     },
     {
       "spdxElementId": "SPDXRef-Package-go-module-golang.org-x-net-f86ca5fa4b90a1d4",
+      "relatedSpdxElement": "SPDXRef-File-backend-addon-kubernetes.so-0428b1d97ffddf1a",
+      "relationshipType": "OTHER",
+      "comment": "evident-by: indicates the package's existence is evident by the given file"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-go-module-modernc.org-sqlite-f8c6290dbca9ec4d",
       "relatedSpdxElement": "SPDXRef-File-backend-addon-kubernetes.so-0428b1d97ffddf1a",
       "relationshipType": "OTHER",
       "comment": "evident-by: indicates the package's existence is evident by the given file"
@@ -8973,7 +8973,7 @@
     },
     {
       "spdxElementId": "SPDXRef-DocumentRoot-Directory--scan",
-      "relatedSpdxElement": "SPDXRef-Package-go-module-github.com-go-sql-driver-mysql-15f10805e49da763",
+      "relatedSpdxElement": "SPDXRef-Package-go-module-github.com-go-sql-driver-mysql-c6ce98df3e0aef2e",
       "relationshipType": "CONTAINS"
     },
     {
@@ -9258,7 +9258,7 @@
     },
     {
       "spdxElementId": "SPDXRef-DocumentRoot-Directory--scan",
-      "relatedSpdxElement": "SPDXRef-Package-go-module-modernc.org-sqlite-ed8c7ecc5ac99225",
+      "relatedSpdxElement": "SPDXRef-Package-go-module-modernc.org-sqlite-f8c6290dbca9ec4d",
       "relationshipType": "CONTAINS"
     },
     {
@@ -9729,7 +9729,7 @@
     {
       "spdxElementId": "SPDXRef-Package-addon-kubernetes",
       "relationshipType": "CONTAINS",
-      "relatedSpdxElement": "SPDXRef-Package-go-module-github.com-go-sql-driver-mysql-15f10805e49da763"
+      "relatedSpdxElement": "SPDXRef-Package-go-module-github.com-go-sql-driver-mysql-c6ce98df3e0aef2e"
     },
     {
       "spdxElementId": "SPDXRef-Package-addon-kubernetes",
@@ -10014,7 +10014,7 @@
     {
       "spdxElementId": "SPDXRef-Package-addon-kubernetes",
       "relationshipType": "CONTAINS",
-      "relatedSpdxElement": "SPDXRef-Package-go-module-modernc.org-sqlite-ed8c7ecc5ac99225"
+      "relatedSpdxElement": "SPDXRef-Package-go-module-modernc.org-sqlite-f8c6290dbca9ec4d"
     },
     {
       "spdxElementId": "SPDXRef-Package-addon-kubernetes",

@@ -9,13 +9,13 @@
   "icon": "plugin.svg",
   "versions": [
     {
-      "version": "2026.11.01",
-      "build": "202612041823",
-      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-swarm-2026.11.01.tar.gz",
+      "version": "2026.12.01",
+      "build": "202612050928",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-swarm-2026.12.01.tar.gz",
       "min_mcharbor": "2026.12.01",
-      "signature": "XOM9TMHb3bXpAohulHN4reWwmUWqT5JocjbBDAazaqNBhyTbzNVeJs8UWKZyv/apozZb4gkao5uzOFdHrLN1BQ==",
-      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-swarm-2026.11.01.tar.gz.spdx.json",
-      "sbom_signature": "tl/YsdzbLdvQKNNRyhQhrAJogkLpAW4mtRsRfzLK5Hb8OF/MGJJMf8Zb0T5P9gpioEXbo3v0xOR5PuJBAnuyCQ=="
+      "signature": "chIA2gdYBFgIVfL48E8WeiH2oQrdGwrRFLhK+nQJNy/0zP6edoxn3HrpEBB7SsKJ4U389eTbkguQ2iraanOjBA==",
+      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-swarm-2026.12.01.tar.gz.spdx.json",
+      "sbom_signature": "wsh4DyhUNbysPGAT9Bu68XFm+bzrB8hHz9BXaS514i3vHCBfjH6CBkHNlWerA4shWUYvIuk3lsQENA5IX/ozBw=="
     }
   ],
   "prerelease_versions": [

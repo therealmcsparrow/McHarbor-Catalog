@@ -3,14 +3,14 @@
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
   "name": "comm-gotify-2026.11.01.tar.gz",
-  "documentNamespace": "https://anchore.com/syft/dir/scan-5c234d10-1ad1-4f9f-a7aa-97745026d990",
+  "documentNamespace": "https://anchore.com/syft/dir/scan-0443d2ee-3e24-4ad4-a7f9-b001a7a61658",
   "creationInfo": {
     "licenseListVersion": "3.29",
     "creators": [
       "Organization: Anchore, Inc",
       "Tool: syft-1.57.2"
     ],
-    "created": "2026-12-04T21:44:08Z"
+    "created": "2026-12-05T09:35:49Z"
   },
   "packages": [
     {
@@ -23,7 +23,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "bc14428a48f3278529516985d81174497516a8dd0d71aa18df0caca16280aa06"
+          "checksumValue": "78697364dc77817e262fe6ad916b8ee867faab1135833e04082b8adc24c6e558"
         }
       ],
       "licenseConcluded": "NOASSERTION",

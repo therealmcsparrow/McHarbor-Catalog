@@ -3,14 +3,14 @@
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
   "name": "comm-whatsapp-2026.11.01.tar.gz",
-  "documentNamespace": "https://anchore.com/syft/dir/scan-d87fe78d-1047-442b-b453-86c13d977b5e",
+  "documentNamespace": "https://anchore.com/syft/dir/scan-dcf82bf1-81de-4dbb-9e46-50c26560b8c7",
   "creationInfo": {
     "licenseListVersion": "3.29",
     "creators": [
       "Organization: Anchore, Inc",
       "Tool: syft-1.57.2"
     ],
-    "created": "2026-12-04T21:48:41Z"
+    "created": "2026-12-05T09:38:24Z"
   },
   "packages": [
     {
@@ -23,7 +23,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "9d461fd3fe22a15fe88962dc2b65013b52e0cd189c99638dd269cdd0b84e3247"
+          "checksumValue": "8783a51230b195964ba1c1365c233f9e265daefebf99450dcd0de900ac3d0f87"
         }
       ],
       "licenseConcluded": "NOASSERTION",

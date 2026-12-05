@@ -3,14 +3,14 @@
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
   "name": "scanner-grype-2026.11.01.tar.gz",
-  "documentNamespace": "https://anchore.com/syft/dir/scan-064c2fce-dc1d-4787-9af4-0b54c1115c4b",
+  "documentNamespace": "https://anchore.com/syft/dir/scan-c87d0dbf-5978-482f-830e-e0187853615a",
   "creationInfo": {
     "licenseListVersion": "3.29",
     "creators": [
       "Organization: Anchore, Inc",
       "Tool: syft-1.57.2"
     ],
-    "created": "2026-12-04T21:51:45Z"
+    "created": "2026-12-05T09:44:29Z"
   },
   "packages": [
     {
@@ -23,7 +23,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "dd7ed28a1e24dec37de51c7db1243b6c321f7a594dce69efca118f90018f318a"
+          "checksumValue": "fab6e70cb29dca17ac4965981dbcbffeecb42a4bd4497f2fa7a9751d5085308b"
         }
       ],
       "licenseConcluded": "NOASSERTION",

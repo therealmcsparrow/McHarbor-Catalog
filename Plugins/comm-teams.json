@@ -10,12 +10,12 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612042147",
+      "build": "202612050937",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-teams-2026.11.01.tar.gz",
-      "min_mcharbor": "2026.12.01-rc.1",
-      "signature": "T+q6MfVXstEkHcWebMa0wcaC1uMfWzEXar0FSsj6w4Tsq88Eb7Bt7fg/15pRL2a2pymtQsgGmQV3DwHL7kN7Cw==",
+      "min_mcharbor": "2026.12.01",
+      "signature": "gJXtAkRuRCVPjgO6AGYtu9Kx9/T/Ue8Oz0koxfcZnXY8/2tPSTnJvQIUAjkyx9dBhVlRo3FUVkIwSevDh9ydDw==",
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-teams-2026.11.01.tar.gz.spdx.json",
-      "sbom_signature": "I9IEOY4kScQVSP4Gi2OHL8Ww5Nj9M0xqXMIZ6ot7kMb4nS0dYKPEyMf8FkS6X3oKGVPqZN2WtqWWgfH/7detBQ=="
+      "sbom_signature": "R/g5yvk+oGcpFGN5Q/wLHj9PUx6xouuuGOc6OY/++sL9RyDMxjOHkKTjFt5w8zdsST1jySF4YLXYIY6YA5ZWCQ=="
     }
   ]
 }

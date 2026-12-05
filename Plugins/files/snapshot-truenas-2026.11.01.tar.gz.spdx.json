@@ -3,14 +3,14 @@
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
   "name": "snapshot-truenas-2026.11.01.tar.gz",
-  "documentNamespace": "https://anchore.com/syft/dir/scan-85b210b8-b107-4428-9afa-bc6d6851b624",
+  "documentNamespace": "https://anchore.com/syft/dir/scan-a7416b6e-6cdf-4d29-9729-a119249dbdb8",
   "creationInfo": {
     "licenseListVersion": "3.29",
     "creators": [
       "Organization: Anchore, Inc",
       "Tool: syft-1.57.2"
     ],
-    "created": "2026-12-04T21:53:05Z"
+    "created": "2026-12-05T09:45:37Z"
   },
   "packages": [
     {
@@ -23,7 +23,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "e50dc36ef0b0b34f48eeeaaeebd903614bdc3c508454e39395b9e95dc055dc1c"
+          "checksumValue": "ccf06f0e504ccf5f3699424b858777013207005c3f730d151599a0c9ce862c64"
         }
       ],
       "licenseConcluded": "NOASSERTION",

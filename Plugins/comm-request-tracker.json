@@ -10,12 +10,12 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612042145",
+      "build": "202612050939",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-request-tracker-2026.11.01.tar.gz",
-      "min_mcharbor": "2026.12.01-rc.1",
-      "signature": "IVMRJ/EpPdW3epu5nzO6KBX6iz73DhV9LTdICLSSLQmEZ9WTgih7e1WjJTL7UrfU0RA5jmg0xH3rT7JZtuEHDA==",
+      "min_mcharbor": "2026.12.01",
+      "signature": "A8FZ06O95K0+1LQdtPGt4jWrmINYxsK7lO6dAK/xiwbXSsstxYnW/W9Ik/Zm3R890kV7tTH7q24OAeaLEgVLBw==",
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-request-tracker-2026.11.01.tar.gz.spdx.json",
-      "sbom_signature": "jkUjKcn6zN/JE7vDUkMxLhqVMwA5I9b/IS+zHgwDr1I5OhOOkOR6B6S+fdY3xj/2FIoFAxJuoqMVkEAo6eWMBQ=="
+      "sbom_signature": "JlEc2nrKdHyc7P4qMe+kuR4E7IH89i5Bb9I4rAKZngEP+zi3JOel1lOBCjvtdzHofKGGlecsBwDuG6KoAmV0DQ=="
     }
   ]
 }

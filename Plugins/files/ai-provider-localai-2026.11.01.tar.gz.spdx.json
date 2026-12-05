@@ -3,14 +3,14 @@
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
   "name": "ai-provider-localai-2026.11.01.tar.gz",
-  "documentNamespace": "https://anchore.com/syft/dir/scan-b7897fbc-dfb3-4e9d-9a0f-453d1eb29db1",
+  "documentNamespace": "https://anchore.com/syft/dir/scan-a836bd3a-c70e-4bac-8414-62064bf20404",
   "creationInfo": {
     "licenseListVersion": "3.29",
     "creators": [
       "Organization: Anchore, Inc",
       "Tool: syft-1.57.2"
     ],
-    "created": "2026-12-04T21:39:22Z"
+    "created": "2026-12-05T09:31:58Z"
   },
   "packages": [
     {
@@ -23,7 +23,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "b86eb031eb3f4d4a30f611b8638b31f0c5f3effacd0768c530248958fb325756"
+          "checksumValue": "0f3390bdfb70caa5c241de0dd31abff20227d320b7d970129e2655603699b552"
         }
       ],
       "licenseConcluded": "NOASSERTION",

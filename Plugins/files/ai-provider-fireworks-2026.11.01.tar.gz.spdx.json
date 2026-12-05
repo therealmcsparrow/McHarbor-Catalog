@@ -3,14 +3,14 @@
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
   "name": "ai-provider-fireworks-2026.11.01.tar.gz",
-  "documentNamespace": "https://anchore.com/syft/dir/scan-b0826515-79ea-4a20-b076-55f84f9b8155",
+  "documentNamespace": "https://anchore.com/syft/dir/scan-0c44d64e-1165-4115-adc8-e26eac3da2e1",
   "creationInfo": {
     "licenseListVersion": "3.29",
     "creators": [
       "Organization: Anchore, Inc",
       "Tool: syft-1.57.2"
     ],
-    "created": "2026-12-04T21:37:44Z"
+    "created": "2026-12-05T09:30:26Z"
   },
   "packages": [
     {
@@ -23,7 +23,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "2824731dbd8a3376aaa7048ef2e863977cc144b78f84be8fd0fdb8c2935dead1"
+          "checksumValue": "6bd8a5170ab17bf95e2db2cae59e62e943b5e96b74f59f28b033d826785e3f9e"
         }
       ],
       "licenseConcluded": "NOASSERTION",

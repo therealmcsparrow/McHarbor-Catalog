@@ -10,12 +10,12 @@
   "versions": [
     {
       "version": "2026.11.01",
-      "build": "202612042136",
+      "build": "202612050929",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-cohere-2026.11.01.tar.gz",
-      "min_mcharbor": "2026.12.01-rc.1",
-      "signature": "O10FZS+dtZzZKaOaToutgGWUTQRllmMb8BqaDW8qiwyTTspKg7ZvrOzrlwhFFZRF/otK2qBjoaYlYbTHfMuqAg==",
+      "min_mcharbor": "2026.12.01",
+      "signature": "MAYeg8sYI0W5d9OEbSEk/R+U9CibDNgkeEDI7b5kko7T1VzQU+7Nef9Vgk2cTaDAyysErgRx3V9dIvQlaO6VDA==",
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-cohere-2026.11.01.tar.gz.spdx.json",
-      "sbom_signature": "MstkIeatbjRfHdKxT9EL2Foeg9BTrofBZyVQ0go5vjdXRAwsybpqiLFcUbJR5zbHmX1F1wbjUqA44yxdd0uSCA=="
+      "sbom_signature": "MU5HSwHVy9MuFSzkPTQVNytsK4ycuyjPD+NTk6iWYd2J9XUrn9TJc8g9ALxr0nsGHPynRKlO2FJzx4yXSHVpCg=="
     }
   ]
 }
