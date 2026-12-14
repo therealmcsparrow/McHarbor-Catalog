@@ -10,23 +10,12 @@
   "versions": [
     {
       "version": "2026.12.02",
-      "build": "202612050927",
+      "build": "202612142347",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-reporting-2026.12.02.tar.gz",
       "min_mcharbor": "2026.12.01",
-      "signature": "6v7PLsx4cV4cwxvh+LVP+N8GhVT2zWAAJgaxvtrk9h4N+L4PPgY5lGR+FbSfZt4KMNWgjElsj8JNKGRkhz39AQ==",
+      "signature": "Q/SPlIKWtRKAwDsEBHs7wYMDpgjbUyYRV47qZcB+7g7DpwFzqinriMaYUCp6fnG2+ddAXmpQ+sb38aWKTCeyAg==",
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-reporting-2026.12.02.tar.gz.spdx.json",
-      "sbom_signature": "a+BUeVr/Xrfq8+rQyqNL+pHYWB1K7eRH15W6deGZS79k2Ya6paVH9Qgvm4I5MQAPieHjSMVUy+FDutpJPsssBw=="
-    }
-  ],
-  "prerelease_versions": [
-    {
-      "version": "2026.12.02-rc.1",
-      "build": "202612042322",
-      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-reporting-2026.12.02-rc.1.tar.gz",
-      "min_mcharbor": "2026.12.01-rc.1",
-      "signature": "OYgxwFcDRpHZLsoi9soODOAVHZugbBtbLEWDPzSd5YUjn+Ml0g8Fi7973EKmJKZC3hXCyWV9i9bA6+BysLOaCg==",
-      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-reporting-2026.12.02-rc.1.tar.gz.spdx.json",
-      "sbom_signature": "pFY7LrhxVhV7OFQpDN/RKTQfjRrBiK3lKpIZwzFUXzP9QV0u9UZYK13J3ITPn0KOUDrOrXEgZ+maekU1XCYhBw=="
+      "sbom_signature": "mv+O2P5BZHOlYWoHRRtJ8yfox344tUshfmayBuqd1JtqCBEmlKb+9n3D4LcvpjncEmd3y3iR6bvZDlOg/+giDw=="
     }
   ]
 }

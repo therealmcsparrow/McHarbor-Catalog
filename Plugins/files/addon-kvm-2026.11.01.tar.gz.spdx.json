@@ -3,14 +3,14 @@
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
   "name": "addon-kvm-2026.11.01.tar.gz",
-  "documentNamespace": "https://anchore.com/syft/dir/scan-f14a03ec-ae50-4e1d-bcd4-0d545725521a",
+  "documentNamespace": "https://anchore.com/syft/dir/scan-17faf2de-16f9-41fc-90f5-a20dfbcb62e6",
   "creationInfo": {
     "licenseListVersion": "3.29",
     "creators": [
       "Organization: Anchore, Inc",
       "Tool: syft-1.57.2"
     ],
-    "created": "2026-12-05T09:26:21Z"
+    "created": "2026-12-14T23:45:36Z"
   },
   "packages": [
     {
@@ -23,7 +23,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "34c637a51c7ec3e5d64d28963be3f9f9a41d5acd3a6506ef0182a9049efcd7c4"
+          "checksumValue": "001e10b3c86e1e9eef8f17780987035f5fb8be5ecac0350ebb052a8c8e9b0d2c"
         }
       ],
       "licenseConcluded": "NOASSERTION",
@@ -6115,7 +6115,7 @@
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": true,
       "packageVerificationCode": {
-        "packageVerificationCodeValue": "6330e6a4582288eb8428153a7491a0279cf65a6f"
+        "packageVerificationCodeValue": "67ad14ef64546cf46d53061fe90203a47b16a6a6"
       },
       "licenseConcluded": "NOASSERTION",
       "licenseDeclared": "NOASSERTION",
@@ -6134,11 +6134,11 @@
       "checksums": [
         {
           "algorithm": "SHA1",
-          "checksumValue": "5dc15b28cddee945109b736f40e280b8baaab997"
+          "checksumValue": "3e2026e0a9fdd9a41e23fae5affaad336d26cfec"
         },
         {
           "algorithm": "SHA256",
-          "checksumValue": "55dcf0058b97604ed1860e593d6f4ba4dbfa3af83b9da9f59a34a8333cac396e"
+          "checksumValue": "e648ea41dd16dcc6624107ddad931a4fdabaf01625b2ba5d53dbc5231a386218"
         }
       ],
       "licenseConcluded": "NOASSERTION",
