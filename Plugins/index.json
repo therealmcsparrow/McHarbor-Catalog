@@ -1401,6 +1401,29 @@
     ]
   },
   {
+    "slug": "storage-azure-blob",
+    "name": "Azure Blob Storage",
+    "author": "McSparrow <support@mcsparrow.eu>",
+    "license": "Apache-2.0",
+    "homepage": "https://www.mcharbor.eu/docs/plugins",
+    "description": "Azure Blob Storage backup destination. Sign in with a storage account key, a SAS token or a Microsoft Entra ID service principal. Streams large backups in blocks and supports sovereign clouds and Azurite through an endpoint override.",
+    "category": "Storage destinations",
+    "icon": "plugin.svg",
+    "versions": [
+      {
+        "version": "2026.12.01",
+        "build": "202612172118",
+        "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-azure-blob-2026.12.01.tar.gz",
+        "min_mcharbor": "2026.12.01",
+        "signature": "opEm1jceQaYVGTBS1Q+hV6AnI50zZJdN7O9cJMl6wLZ2ylHKhStz0dFb/nvHMTwKJUB8B7QqNms3sI/wSCjzCA==",
+        "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-azure-blob-2026.12.01.tar.gz.spdx.json",
+        "sbom_signature": "z1HmGwRQNJyPjZU1uQnyH2CxKC8U4gsrTQL3IsTY+eM6iOmbergUGqkmYHee4qYvwBZusQADMhgwa5JahjIhCQ==",
+        "checksum": "70168716f253f1e533a10118862c69568398b97bd144d9864cd8d96b3b0c4e57",
+        "sbom_sha256": "97f301fb5fcb51881b8a042366b2d61d5b9efafdbf51ccad32ca85f0e71fe5b6"
+      }
+    ]
+  },
+  {
     "slug": "storage-box",
     "name": "Box",
     "author": "McSparrow <info@mcsparrow.eu>",
