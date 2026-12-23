@@ -1,0 +1,175 @@
+{
+  "spdxVersion": "SPDX-2.3",
+  "dataLicense": "CC0-1.0",
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "name": "scanner-grype-2026.12.02.tar.gz",
+  "documentNamespace": "https://anchore.com/syft/dir/scan-f896e104-51d3-48be-a054-189357df311d",
+  "creationInfo": {
+    "licenseListVersion": "3.29",
+    "creators": [
+      "Organization: Anchore, Inc",
+      "Tool: syft-1.57.2"
+    ],
+    "created": "2026-12-23T20:43:25Z"
+  },
+  "packages": [
+    {
+      "SPDXID": "SPDXRef-Package-scanner-grype",
+      "name": "scanner-grype",
+      "versionInfo": "2026.12.02",
+      "packageFileName": "scanner-grype-2026.12.02.tar.gz",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "bffaf502544e7df377a0eaf095468ec7da4c46d082e64dc331286d7b4745bdfa"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "name": "github.com/therealmcsparrow/mcharbor",
+      "SPDXID": "SPDXRef-Package-go-module-github.com-therealmcsparrow-mcharbor-b0fec74a6afbc9c3",
+      "versionInfo": "UNKNOWN",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "sourceInfo": "acquired package info from go module information: /backend/scanner-grype.so",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:therealmcsparrow:mcharbor:*:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/therealmcsparrow/mcharbor"
+        }
+      ]
+    },
+    {
+      "name": "stdlib",
+      "SPDXID": "SPDXRef-Package-go-module-stdlib-b122b61fe9def113",
+      "versionInfo": "go1.27.5",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "sourceInfo": "acquired package info from go module information: /backend/scanner-grype.so",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:go:1.27.5:-:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/stdlib@1.27.5"
+        }
+      ]
+    },
+    {
+      "name": "/scan",
+      "SPDXID": "SPDXRef-DocumentRoot-Directory--scan",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": true,
+      "packageVerificationCode": {
+        "packageVerificationCodeValue": "e6ba748332a8e3c0284590d2d7257c67b694c9fc"
+      },
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "primaryPackagePurpose": "FILE"
+    }
+  ],
+  "files": [
+    {
+      "fileName": "backend/scanner-grype.so",
+      "SPDXID": "SPDXRef-File-backend-scanner-grype.so-a845154dc619175a",
+      "fileTypes": [
+        "APPLICATION",
+        "BINARY"
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "bf3fccbf7b883a2a0e887c6a9e2d9ba8f66414df"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1bcca56ed2bfaa2c8d4456a50d6fd0593df61e557a733a815ac4fcf9d2b983ef"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION"
+    }
+  ],
+  "relationships": [
+    {
+      "spdxElementId": "SPDXRef-DOCUMENT",
+      "relationshipType": "DESCRIBES",
+      "relatedSpdxElement": "SPDXRef-Package-scanner-grype"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-go-module-stdlib-b122b61fe9def113",
+      "relatedSpdxElement": "SPDXRef-Package-go-module-github.com-therealmcsparrow-mcharbor-b0fec74a6afbc9c3",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-go-module-github.com-therealmcsparrow-mcharbor-b0fec74a6afbc9c3",
+      "relatedSpdxElement": "SPDXRef-File-backend-scanner-grype.so-a845154dc619175a",
+      "relationshipType": "OTHER",
+      "comment": "evident-by: indicates the package's existence is evident by the given file"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-go-module-stdlib-b122b61fe9def113",
+      "relatedSpdxElement": "SPDXRef-File-backend-scanner-grype.so-a845154dc619175a",
+      "relationshipType": "OTHER",
+      "comment": "evident-by: indicates the package's existence is evident by the given file"
+    },
+    {
+      "spdxElementId": "SPDXRef-DocumentRoot-Directory--scan",
+      "relatedSpdxElement": "SPDXRef-Package-go-module-github.com-therealmcsparrow-mcharbor-b0fec74a6afbc9c3",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-DocumentRoot-Directory--scan",
+      "relatedSpdxElement": "SPDXRef-Package-go-module-stdlib-b122b61fe9def113",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-DocumentRoot-Directory--scan",
+      "relatedSpdxElement": "SPDXRef-File-backend-scanner-grype.so-a845154dc619175a",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-scanner-grype",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Package-go-module-github.com-therealmcsparrow-mcharbor-b0fec74a6afbc9c3"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-scanner-grype",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Package-go-module-stdlib-b122b61fe9def113"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-scanner-grype",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-DocumentRoot-Directory--scan"
+    }
+  ]
+}

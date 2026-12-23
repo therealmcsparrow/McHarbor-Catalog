@@ -9,13 +9,13 @@
   "icon": "plugin.svg",
   "versions": [
     {
-      "version": "2026.12.01",
-      "build": "202612231452",
-      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/scanner-grype-2026.12.01.tar.gz",
+      "version": "2026.12.02",
+      "build": "202612232042",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/scanner-grype-2026.12.02.tar.gz",
       "min_mcharbor": "2026.12.03",
-      "signature": "3NrBD1Rv7KTQSqIUKq8nywAJrqK/bcsgeT0GymfaI59CSmjdgcvLlV+jKEIpErPDcUoxDHxw4ypOYngC5kZwCA==",
-      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/scanner-grype-2026.12.01.tar.gz.spdx.json",
-      "sbom_signature": "OIV5Hwm+MFDzhPf2O3UeMWDFyQFH80n70VRvvwxWgHfQpfQsIi7wPCIMT+PbVxjkj1eugjPst5EQiUbO4XG0Dg=="
+      "signature": "xa5aF9vgpwiI9PQ+J4pZUGaTMDWvgOcZFwKOeC18sY7nlpTfRY+1HFAF+8kGjtIMt67ldstpVB4IINcatJHrBg==",
+      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/scanner-grype-2026.12.02.tar.gz.spdx.json",
+      "sbom_signature": "zfagU1Y+M5Q5UgKY6fQlGdgoq1nmbpjwBdwDBkGIuH2V/+ctHWvbTXcefbgyeh8em33MaZ/dPbZRpWllVSsdBQ=="
     }
   ]
 }
