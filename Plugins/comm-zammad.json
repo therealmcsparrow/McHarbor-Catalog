@@ -9,24 +9,13 @@
   "icon": "plugin.svg",
   "versions": [
     {
-      "version": "2026.11.01",
-      "build": "202612050939",
-      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-zammad-2026.11.01.tar.gz",
-      "min_mcharbor": "2026.12.01",
-      "signature": "DWidObM4N3+V2RDCuhzsMYzAn4lrX5BaaE2ygc3Z6XE/GjKIto1K94A6MmmPj/8oYwtkOlCRAKeUmyFXxcO/CA==",
-      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-zammad-2026.11.01.tar.gz.spdx.json",
-      "sbom_signature": "VyggRFzPWFO1QY+jBW8SmZBjGKB9Z+3Qf8SzYzNzu3+lOONOjcatbbkVnsKrZhWNsfHIUnhAlw5Ekgd+jZ/BAA=="
-    }
-  ],
-  "prerelease_versions": [
-    {
-      "version": "2026.12.01-rc.1",
-      "build": "202612230613",
-      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-zammad-2026.12.01-rc.1.tar.gz",
-      "min_mcharbor": "2026.12.03-rc.1",
-      "signature": "vbBTXNJOQh2K3B/eha722BHt+FdgQKlZJXg8SupfRZiz7bUBpYfl0zY6rKdad3LCPQeSkHUHNCW+st6R9JisBA==",
-      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-zammad-2026.12.01-rc.1.tar.gz.spdx.json",
-      "sbom_signature": "ui0aiKeMYSvI1fstzjVwinqLW6EwXKZDmpHwxP2Qce2bOfFYNNudNjL6JgQoxjY8JPv1qO91LBXyVWsfBOl0BA=="
+      "version": "2026.12.01",
+      "build": "202612231448",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-zammad-2026.12.01.tar.gz",
+      "min_mcharbor": "2026.12.03",
+      "signature": "3Lv1O/Y5cA90Hfzp3OnlzUw2uvJ3YOuvxRlH7XOB7IPduTy93b/JekVKTdk+fjZMIPGOltB5lvoHpqkeIX7jCg==",
+      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-zammad-2026.12.01.tar.gz.spdx.json",
+      "sbom_signature": "kwU9q4D5M+h7o1tONfnzHnKaUg9QIyOpWchwQlXueTwel7MJ4QP1g2M165BrxqNeJBf03jO0wY2XPanyYtHwCA=="
     }
   ]
 }

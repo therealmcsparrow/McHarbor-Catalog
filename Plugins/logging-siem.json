@@ -9,24 +9,13 @@
   "icon": "plugin.svg",
   "versions": [
     {
-      "version": "2026.11.01",
-      "build": "202612050943",
-      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/logging-siem-2026.11.01.tar.gz",
-      "min_mcharbor": "2026.12.01",
-      "signature": "iEWkFcBr0q/kIw1xU4g5dumZYcD2BRQnmIBCKMRSOSkKqLVk0EkU4xHtwlAmSvKAC5Xigbrojgtq1EgKB2JgDg==",
-      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/logging-siem-2026.11.01.tar.gz.spdx.json",
-      "sbom_signature": "V/AydYsiIlEC3EC5G+KFtLzoheBulBfaNc1DFoxcCfciVrUuB15dLMXnf5bW8NR7PGuV0cl59X/sLDau1FbIDQ=="
-    }
-  ],
-  "prerelease_versions": [
-    {
-      "version": "2026.12.01-rc.1",
-      "build": "202612230618",
-      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/logging-siem-2026.12.01-rc.1.tar.gz",
-      "min_mcharbor": "2026.12.03-rc.1",
-      "signature": "Z+yLPk5LPEqSLsifObzvucvF284gM06TQWE4ebXIj8XFgpc1dSrY5fK4EH2Z1XjJAc/6e3xUrtnEryjrX4OFAw==",
-      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/logging-siem-2026.12.01-rc.1.tar.gz.spdx.json",
-      "sbom_signature": "QkRPbwPSD3aO4GV7nyxCLzAtFqt4t5rUvNQAXBSGA3IP2IK74o4FOY+dKlh2qfUruMVmm/bF3+S4126oDqX6Dw=="
+      "version": "2026.12.01",
+      "build": "202612231451",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/logging-siem-2026.12.01.tar.gz",
+      "min_mcharbor": "2026.12.03",
+      "signature": "khpoVQ/xu6eFhht8SFuQy1YIi8DqXKYewlD0xLBqmFSrgTRD0HQDzJmbfuLkWZBpm79stigYpmW1sEBhAIG3BA==",
+      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/logging-siem-2026.12.01.tar.gz.spdx.json",
+      "sbom_signature": "KLY+jaSj1Eto5o/NMCw8QOY4yhDJoKttYt33SbIH+Yd/yUgMUiIdtSgNBfMayuiJpXyg1F+i3QlVsUWWyY8UDA=="
     }
   ]
 }

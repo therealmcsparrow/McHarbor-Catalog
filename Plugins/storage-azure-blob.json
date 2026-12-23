@@ -9,24 +9,13 @@
   "icon": "plugin.svg",
   "versions": [
     {
-      "version": "2026.12.01",
-      "build": "202612172118",
-      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-azure-blob-2026.12.01.tar.gz",
-      "min_mcharbor": "2026.12.01",
-      "signature": "opEm1jceQaYVGTBS1Q+hV6AnI50zZJdN7O9cJMl6wLZ2ylHKhStz0dFb/nvHMTwKJUB8B7QqNms3sI/wSCjzCA==",
-      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-azure-blob-2026.12.01.tar.gz.spdx.json",
-      "sbom_signature": "z1HmGwRQNJyPjZU1uQnyH2CxKC8U4gsrTQL3IsTY+eM6iOmbergUGqkmYHee4qYvwBZusQADMhgwa5JahjIhCQ=="
-    }
-  ],
-  "prerelease_versions": [
-    {
-      "version": "2026.12.02-rc.1",
-      "build": "202612230626",
-      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-azure-blob-2026.12.02-rc.1.tar.gz",
-      "min_mcharbor": "2026.12.03-rc.1",
-      "signature": "sUm9zw3I7MZ/PWN9kloFeWfk1drjohJzuXGKzX77+gMmOwpAxVkdHEp8SeGAcH4rW74SmoticipvQA+iPEPSCQ==",
-      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-azure-blob-2026.12.02-rc.1.tar.gz.spdx.json",
-      "sbom_signature": "VR8QT6eqxMRoVIKDgAMotTPbMD1UyKZXFzyFziZ8ODKLUwEkmCLylfIizwZ95Sw+T4OFpbI9HtsI6mFtZhw0Bw=="
+      "version": "2026.12.02",
+      "build": "202612231455",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-azure-blob-2026.12.02.tar.gz",
+      "min_mcharbor": "2026.12.03",
+      "signature": "Rou0yXPiNllU6dcJKM7JNtV4pYvXsc++9uXogdB/17psJflfQvcwWgr5fKVdBuBIlwSJYrQ8i1i/kzpUJgDTBw==",
+      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-azure-blob-2026.12.02.tar.gz.spdx.json",
+      "sbom_signature": "HYasCDetA+C1V5oRMiuYh3XFJi/DN82H1uJLV/ICc6t/+/FT3ns3B7Y7epsN1wGyBZHvxEVV8vdnAswhVDL0Ag=="
     }
   ]
 }

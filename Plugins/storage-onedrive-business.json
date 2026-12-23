@@ -9,24 +9,13 @@
   "icon": "plugin.svg",
   "versions": [
     {
-      "version": "2026.11.01",
-      "build": "202612050947",
-      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-onedrive-business-2026.11.01.tar.gz",
-      "min_mcharbor": "2026.12.01",
-      "signature": "u5uCxcCeqTnLTiNU1HbHG/PVYvZXasejKMDPU5A5XeHAyNpI6XU4wlO3mGoWSFn3qMvenwScYgtKcT7oW662BA==",
-      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-onedrive-business-2026.11.01.tar.gz.spdx.json",
-      "sbom_signature": "ncYduElbLOgV3pR7urlkQqkVeihavauj4OP45DwpaEwEpchaMk/Zu2BqzK7Q3I4PHqMSOE4i9QQi4a8BtFZjCA=="
-    }
-  ],
-  "prerelease_versions": [
-    {
-      "version": "2026.12.01-rc.1",
-      "build": "202612230630",
-      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-onedrive-business-2026.12.01-rc.1.tar.gz",
-      "min_mcharbor": "2026.12.03-rc.1",
-      "signature": "zhFRiYrWDHWqhx1kweKmAY60jJj1h3EBGPqbuidQQmXUdXH7VMW3vnpRHWR5F70JcztVmuhos5v8vGBMoQxGBQ==",
-      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-onedrive-business-2026.12.01-rc.1.tar.gz.spdx.json",
-      "sbom_signature": "Fa0Hbv1J+E9EQA8tF9pK17rHAnwi/k4zxydRSVpCdFwBK/8KyApPpWduP1MBc+Xi9P8/ZC93IhWrquVsOLeUBw=="
+      "version": "2026.12.01",
+      "build": "202612231457",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-onedrive-business-2026.12.01.tar.gz",
+      "min_mcharbor": "2026.12.03",
+      "signature": "qZiKrd2hcJRKh6dZI0USwRlONaWOpUB0l4MR3rjCcl4MsxsacV4Xi5f/yVAFxnmhpsCfcSrcLLPkeNSLF8/vCA==",
+      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-onedrive-business-2026.12.01.tar.gz.spdx.json",
+      "sbom_signature": "sVeg+ZcYm7ZqOuJ8n4sAca5qwPQ4QD2y24m+NstNF2lct1u3xsUEqiVMI96RqUSo3EFtoDV4SJPmEzSY0j8ZBg=="
     }
   ]
 }

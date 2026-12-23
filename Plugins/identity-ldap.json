@@ -9,24 +9,13 @@
   "icon": "plugin.svg",
   "versions": [
     {
-      "version": "2026.11.01",
-      "build": "202612050942",
-      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/identity-ldap-2026.11.01.tar.gz",
-      "min_mcharbor": "2026.12.01",
-      "signature": "KYpuJ7luTI58mVx9KAsH5ZhVQjZ7l9ja0N/2ksqMA1BhH4YmtbdfdeZlaIzl1hUyniiiFmhXREG8SixNaoakBg==",
-      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/identity-ldap-2026.11.01.tar.gz.spdx.json",
-      "sbom_signature": "Z/GATUPonFLUERnvllFLHLgyt8oPrn6KeLAbjQ75Itvi9IAbdzJg3J2amTHWemSs1Iu09qm9aNTI7ELWoNYhBw=="
-    }
-  ],
-  "prerelease_versions": [
-    {
-      "version": "2026.12.01-rc.1",
-      "build": "202612230616",
-      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/identity-ldap-2026.12.01-rc.1.tar.gz",
-      "min_mcharbor": "2026.12.03-rc.1",
-      "signature": "mqc0gvF+JaVIwa5u02whsJjrdFp2K31MWmNjRu8Cl232lJ7vHRf9cfVwcordQ5xxL/i16d41XUkyZ3yHeXSMDw==",
-      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/identity-ldap-2026.12.01-rc.1.tar.gz.spdx.json",
-      "sbom_signature": "HcFF9uAhx9QvS88s8lzN+uVlOJ7NyT16ifg/QNY5J9B0dp42ijUw0QPC3+adAkLF/DKiCRmy05MUChG2bSJSBQ=="
+      "version": "2026.12.01",
+      "build": "202612231449",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/identity-ldap-2026.12.01.tar.gz",
+      "min_mcharbor": "2026.12.03",
+      "signature": "0ftkR4w6hlbYfFUTZ5ceSsPBn065mgx/B+zxDWpcx+XUd4wFk5Nm54+Tvbn6DphlKIlHxRlHOQtm+TL7vI+KBA==",
+      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/identity-ldap-2026.12.01.tar.gz.spdx.json",
+      "sbom_signature": "8EFxBYUN+kM+dCXTShC13Gq50cGa5wDD1xlN7J2b3rv9cKY8h1vVtw2hptRNEnSmSuj9r3xPZ9NMB3Msfb/RCA=="
     }
   ]
 }

@@ -7,24 +7,13 @@
   "icon": "plugin.svg",
   "versions": [
     {
-      "version": "2026.12.01",
-      "build": "202612142342",
-      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-ingress-2026.12.01.tar.gz",
-      "min_mcharbor": "2026.12.01",
-      "signature": "8Y44nWRm7Y9Bg7rlwckH8yPNMaaKxvE/3GOuSBNG/ucd1JzlOuGG6Vup4s+e2ktdNxnb8ffhkc4lFqF1wQ7hAw==",
-      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-ingress-2026.12.01.tar.gz.spdx.json",
-      "sbom_signature": "Tlj71pjE7gsuL7wj7EVjSvJvplmfliZKCdUJwV46tHzKUJaJe+WtDPoSOgxUjl/2WebLlj4W4prL2fTIoC+gBw=="
-    }
-  ],
-  "prerelease_versions": [
-    {
-      "version": "2026.12.05-rc.1",
-      "build": "202612230538",
-      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-ingress-2026.12.05-rc.1.tar.gz",
-      "min_mcharbor": "2026.12.03-rc.1",
-      "signature": "rVthm5UKdalK5JhRYuZn+VKJfgDLS5yVDUL4cABooDQHj8NUOSzOdq6Cv3nsHCjWZ5NwvvNw2v9WZijUbQdWAA==",
-      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-ingress-2026.12.05-rc.1.tar.gz.spdx.json",
-      "sbom_signature": "2vcL6rsz3dBSsfPnYUzLmdY8g9JpgaEsMitxx0fYr7/5bVCeFNcjm2AqNFjZgzMGMfm6VzeGcGoxaUJE+KakDg=="
+      "version": "2026.12.05",
+      "build": "202612231430",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-ingress-2026.12.05.tar.gz",
+      "min_mcharbor": "2026.12.03",
+      "signature": "xSWrUO1JjXdH67h3QqBg/KkWtkNOiQQe4ymYuQ87BIuFi/a6u75OmeAVVMlNVJLdY0z4T87zMpAiEvb9hyEOAg==",
+      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-ingress-2026.12.05.tar.gz.spdx.json",
+      "sbom_signature": "cTfYhlO4lqFY6f9/v9U1IODSj2IvF4KlY9UJuGwJEFoG+mvBqXqaTDw+VUODTyPh0sT5EETm7mwYZEEIYdSFBQ=="
     }
   ]
 }

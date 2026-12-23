@@ -9,24 +9,13 @@
   "icon": "plugin.svg",
   "versions": [
     {
-      "version": "2026.11.01",
-      "build": "202612050948",
-      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-onedrive-personal-2026.11.01.tar.gz",
-      "min_mcharbor": "2026.12.01",
-      "signature": "2bog6AF9tPEuum2XcMrEHhK+NJaC14uMgGmwGZMcmgzJLWyaj/YkkGQTceaSTUUJ/sYuNTJNWJ24OfuRjCuRBw==",
-      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-onedrive-personal-2026.11.01.tar.gz.spdx.json",
-      "sbom_signature": "lJoNcshNUIxPnMMNglz8yK+s9MxzV9iKH3csbDgI0Na+HCPWMLwUixLTPT11LVvNOyTgmQj+Tm/wx4Wj/nvcAQ=="
-    }
-  ],
-  "prerelease_versions": [
-    {
-      "version": "2026.12.01-rc.1",
-      "build": "202612230630",
-      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-onedrive-personal-2026.12.01-rc.1.tar.gz",
-      "min_mcharbor": "2026.12.03-rc.1",
-      "signature": "OgXvi4+Y8DTgNGWpzG9Qtwq1ToBGKFA98mGCMPEKpEDPHPzdGZOEehpsKMgsG/g6KdS8fJEVhlsmHN+xhqqNDQ==",
-      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-onedrive-personal-2026.12.01-rc.1.tar.gz.spdx.json",
-      "sbom_signature": "s0dTgTlR6QQPEaIsLUirS3jUPdcpTjQ7XzAszxDYM8IP9ErhxXQckAHxnESUJv8lxxTKilnAezY4wnfF8ohyBw=="
+      "version": "2026.12.01",
+      "build": "202612231458",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-onedrive-personal-2026.12.01.tar.gz",
+      "min_mcharbor": "2026.12.03",
+      "signature": "lRfuGJ8m5B5Nh69+mKSrJ9bRx9J5Yj4WCgxFDfX6ek2PEx2RGmNOXvYjYOVKLe2jIeJSru3kvh5Tj2/th++dCw==",
+      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-onedrive-personal-2026.12.01.tar.gz.spdx.json",
+      "sbom_signature": "DVjt7nUEgLbN5ZzPrMTvIj3yhLmKdJfTDNIT+k381fpfGCZ6QZKJ9+OebAj4YfmWTY2u7KfO9GkBHI3VTjwRAA=="
     }
   ]
 }

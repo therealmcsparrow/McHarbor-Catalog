@@ -9,24 +9,13 @@
   "icon": "plugin.svg",
   "versions": [
     {
-      "version": "2026.11.01",
-      "build": "202612050929",
-      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-cohere-2026.11.01.tar.gz",
-      "min_mcharbor": "2026.12.01",
-      "signature": "MAYeg8sYI0W5d9OEbSEk/R+U9CibDNgkeEDI7b5kko7T1VzQU+7Nef9Vgk2cTaDAyysErgRx3V9dIvQlaO6VDA==",
-      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-cohere-2026.11.01.tar.gz.spdx.json",
-      "sbom_signature": "MU5HSwHVy9MuFSzkPTQVNytsK4ycuyjPD+NTk6iWYd2J9XUrn9TJc8g9ALxr0nsGHPynRKlO2FJzx4yXSHVpCg=="
-    }
-  ],
-  "prerelease_versions": [
-    {
-      "version": "2026.12.01-rc.1",
-      "build": "202612230551",
-      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-cohere-2026.12.01-rc.1.tar.gz",
-      "min_mcharbor": "2026.12.03-rc.1",
-      "signature": "XvjRlrMQL3NZI+NrdumA80ohcBC9PyQ/ohq6WokTNsJW/aF5ez3XihhwDH8WrRe8BNqpojet4ao70w+rVzo8Cg==",
-      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-cohere-2026.12.01-rc.1.tar.gz.spdx.json",
-      "sbom_signature": "4RwIfS6w0eo3dU2E3nMha1T70k3zHJfkZrQnZL5WTgEGST+XSo0aFPHE1DK2NYHmX5aJaFbDd1liVCnWP0ezAw=="
+      "version": "2026.12.01",
+      "build": "202612231437",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-cohere-2026.12.01.tar.gz",
+      "min_mcharbor": "2026.12.03",
+      "signature": "VPMqheYGNzmk3bWlEqe1htHxY2c9xcCfiIR12OMxf3n81TvR25qQ2Q9AI1oJ7UG3yWGgz1hax9gdYk4sbr65Ag==",
+      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-cohere-2026.12.01.tar.gz.spdx.json",
+      "sbom_signature": "YFC/Zsmw9yxr8G1TTvXVFf27c9HpJMZoQrypEP2hoZmfIM124b8hXEUkg9KO9nMH8ijZelodkOt5FY4McqGSAQ=="
     }
   ]
 }

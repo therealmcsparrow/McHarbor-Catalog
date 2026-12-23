@@ -9,24 +9,13 @@
   "icon": "plugin.svg",
   "versions": [
     {
-      "version": "2026.11.01",
-      "build": "202612050930",
-      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-groq-2026.11.01.tar.gz",
-      "min_mcharbor": "2026.12.01",
-      "signature": "FxWERda0SiPGOdNVUGWCFY0TV2nXdpV0PBwm9Ri3Uuowdkyt3fHpOjq2p+08WeFely19dF4vr3L1pZS+uPvJCg==",
-      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-groq-2026.11.01.tar.gz.spdx.json",
-      "sbom_signature": "AZ27k99zBDhgRmlK2pwOou8LF48dSnZzuDD5Ubn5A2TC7ywCifsUsKhNaIw1xIdFh7EGJZzaBiQhwZzpk54mDg=="
-    }
-  ],
-  "prerelease_versions": [
-    {
-      "version": "2026.12.01-rc.1",
-      "build": "202612230553",
-      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-groq-2026.12.01-rc.1.tar.gz",
-      "min_mcharbor": "2026.12.03-rc.1",
-      "signature": "S5TdSrsTwzUrm8nsgJqBC41LGRR3g2QdhhjIR+ym024DfbfGWILB5uGZwP373uVCuvDeJcmsc4kTIEZezjL+AQ==",
-      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-groq-2026.12.01-rc.1.tar.gz.spdx.json",
-      "sbom_signature": "AS8ysmbyiSFuD5k28ceDpDnAVL4LfVEhIT5yC7TIZYZVyH7AYqV6mGN5PUbfEXbAvlbEm+pmuvYvhVuaWzwsAA=="
+      "version": "2026.12.01",
+      "build": "202612231439",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-groq-2026.12.01.tar.gz",
+      "min_mcharbor": "2026.12.03",
+      "signature": "aFCkEXmwg1mu6M2OGt2ReCjIv2fr+1Xddx8foHr1aYK+WL0ZP/64QQN8xhx3BbYPfrz4SjrlEdwVSg/SDG9aAQ==",
+      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-groq-2026.12.01.tar.gz.spdx.json",
+      "sbom_signature": "mDTizzb48Ygdb+Khx0n2fwGH7h8a2y+fV1j9zhM+tnL6n6QyvzYrGOyNh3fZZZaIdkZbhSNr9T4AWPn9ZxhuAw=="
     }
   ]
 }

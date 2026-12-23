@@ -9,24 +9,13 @@
   "icon": "plugin.svg",
   "versions": [
     {
-      "version": "2026.12.02",
-      "build": "202612142347",
-      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-reporting-2026.12.02.tar.gz",
-      "min_mcharbor": "2026.12.01",
-      "signature": "Q/SPlIKWtRKAwDsEBHs7wYMDpgjbUyYRV47qZcB+7g7DpwFzqinriMaYUCp6fnG2+ddAXmpQ+sb38aWKTCeyAg==",
-      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-reporting-2026.12.02.tar.gz.spdx.json",
-      "sbom_signature": "mv+O2P5BZHOlYWoHRRtJ8yfox344tUshfmayBuqd1JtqCBEmlKb+9n3D4LcvpjncEmd3y3iR6bvZDlOg/+giDw=="
-    }
-  ],
-  "prerelease_versions": [
-    {
-      "version": "2026.12.05-rc.1",
-      "build": "202612230546",
-      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-reporting-2026.12.05-rc.1.tar.gz",
-      "min_mcharbor": "2026.12.03-rc.1",
-      "signature": "SSL4E/tq54/ZFi+M7sq9zDAgR3WiYXgL3o+86ng+HD7JweXalyGy930wb6rXhBf3SYADquMHUeeTup5rXbaOCw==",
-      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-reporting-2026.12.05-rc.1.tar.gz.spdx.json",
-      "sbom_signature": "0XvY71+pTZXbEzQjndxkObEBpg5iScGbPW2rS7fh+/ItoAOM2AVD72gzrK0LcMtx/CLEXLL51i51JQGmxF4ACA=="
+      "version": "2026.12.05",
+      "build": "202612231434",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-reporting-2026.12.05.tar.gz",
+      "min_mcharbor": "2026.12.03",
+      "signature": "PSvLLuhmmgQfKNNL1p/TW1nLWJRmFpEK72znsHoQTDTGBWUVEZZslbUUxzhi9xiSyjDgq42SwPAlJ0rSafLUBQ==",
+      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-reporting-2026.12.05.tar.gz.spdx.json",
+      "sbom_signature": "S19HUDA9FSkn9SL6qScHnx6+KlCOZlofk2OBlCqxXOSPEVQ9nPWegtD3cRWS6unLM3eF3YpgANVWRUxcvuHcAQ=="
     }
   ]
 }

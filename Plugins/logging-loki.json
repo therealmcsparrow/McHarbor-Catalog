@@ -5,16 +5,15 @@
   "description": ">-",
   "slug": "logging-loki",
   "icon": "plugin.svg",
-  "versions": [],
-  "prerelease_versions": [
+  "versions": [
     {
-      "version": "2026.12.05-rc.1",
-      "build": "202612230617",
-      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/logging-loki-2026.12.05-rc.1.tar.gz",
-      "min_mcharbor": "2026.12.03-rc.1",
-      "signature": "mI7EHA8GiuAsb2ubVcHbKdDej87WSpxW9p83Dllt1sdG7QPv325LrFjpXNjn+npl6IWdlodlHFguxEuF8A+dAQ==",
-      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/logging-loki-2026.12.05-rc.1.tar.gz.spdx.json",
-      "sbom_signature": "4wl4Tiv9feXXfFyNe4YyPtRxDeySTszgaf8rLex8YbgeFby/Vfpo/LQAlqhN/Qv3F7AdzkPmHt2tNezmCn0KAw=="
+      "version": "2026.12.05",
+      "build": "202612231450",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/logging-loki-2026.12.05.tar.gz",
+      "min_mcharbor": "2026.12.03",
+      "signature": "lMTggryVg1+Cj2HtCbkMLG1T5jG0VWDU8orthp9seftYrG/o9KILQxY343RTZYIuCp8ZUQ2WGSs3t3GRnA9tDA==",
+      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/logging-loki-2026.12.05.tar.gz.spdx.json",
+      "sbom_signature": "lUZq7dJi0DAjg8Vv5528I+DuTE/tUI43e/nNjFIqN6beapjs4w9/1Ah3dKTK/vk8PzSbSIXJMxS/rdmb9UNFBQ=="
     }
   ]
 }

@@ -9,24 +9,13 @@
   "icon": "plugin.svg",
   "versions": [
     {
-      "version": "2026.11.01",
-      "build": "202612050936",
-      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-slack-2026.11.01.tar.gz",
-      "min_mcharbor": "2026.12.01",
-      "signature": "vl4ixi7lXfa/Hca7pQQt60GSztWLOD0YlLP0j+31mRdayuGukkLf7QiT1LVLph24l5ECbIloP+5QJuLu2DStAA==",
-      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-slack-2026.11.01.tar.gz.spdx.json",
-      "sbom_signature": "eVXe66DdPIM8Rg+gMsmiCLCzuJeVP4ZzXV8s1Gi0j2Jm7H0APr8Mr+XJ7RSQUSmxWwlTj21WOhjUVPClQfdMBg=="
-    }
-  ],
-  "prerelease_versions": [
-    {
-      "version": "2026.12.01-rc.1",
-      "build": "202612230610",
-      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-slack-2026.12.01-rc.1.tar.gz",
-      "min_mcharbor": "2026.12.03-rc.1",
-      "signature": "wc+rbxZWOPGyPCHh2tOpZtWySJGkLX+JjkA009BpSZAcjYE9WDFBaFSWq/EefSCDFMtV0P9gWVCPzc37rqR8DA==",
-      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-slack-2026.12.01-rc.1.tar.gz.spdx.json",
-      "sbom_signature": "y5hounssy7hMSzbJ9/BrU2i1LRq0aTDI1C/Q7v07h7NLmQ6KbdZvSpVyGt6+ZxJ0OZieAiTPg6mFCq6fAQPSBw=="
+      "version": "2026.12.01",
+      "build": "202612231444",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-slack-2026.12.01.tar.gz",
+      "min_mcharbor": "2026.12.03",
+      "signature": "pAfXh5C0ifH8U0EYfSfTHCwkiPzP5FFYS3IJBCT71RdmsVUieK88oOPBjr8GqJPkKZjPUR0ANCKq9xTbFSluCA==",
+      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-slack-2026.12.01.tar.gz.spdx.json",
+      "sbom_signature": "5mm/Vm460vEYsGPyaQKZLfveJy0SATDfM++w7wtE/266zmbPmIjpfH58RLngMZINwdDt7NNUoQvjhpGNtRQdAA=="
     }
   ]
 }

@@ -9,24 +9,13 @@
   "icon": "plugin.svg",
   "versions": [
     {
-      "version": "2026.11.01",
-      "build": "202612050939",
-      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-otrs-2026.11.01.tar.gz",
-      "min_mcharbor": "2026.12.01",
-      "signature": "WgJK53QNU34gHZI98PzSAPsDxyOD8KSh9xORqkHK6sT7TIxUVjLYs03Z3rssxDJmm5QiHZMQF7rUxTwlv6iYAQ==",
-      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-otrs-2026.11.01.tar.gz.spdx.json",
-      "sbom_signature": "VFwIjgBn/A+wTDZoBc42jUaN9cNwzkqYLWVO4MfGkDKNjOeQyfYiR1/6VA586wZoRdiM8XlwcfNEg7PXPVysBw=="
-    }
-  ],
-  "prerelease_versions": [
-    {
-      "version": "2026.12.01-rc.1",
-      "build": "202612230607",
-      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-otrs-2026.12.01-rc.1.tar.gz",
-      "min_mcharbor": "2026.12.03-rc.1",
-      "signature": "503e0tMfdOohTpdNPpvU2/ZIcnH/1bZ3yTxPpvG0JE/scibyJ7TeHj79JBKGCnWb0ft1gmVcFnHsY7oP5TmPAQ==",
-      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-otrs-2026.12.01-rc.1.tar.gz.spdx.json",
-      "sbom_signature": "vVK4YQwNB3SDVxcPpI1QPtrrxbQ/tAeioNollBkUXuYFKNAbzW+YusRqUlmqCf64JOSl7Qi+YpMn/SkqcaO8AQ=="
+      "version": "2026.12.01",
+      "build": "202612231446",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-otrs-2026.12.01.tar.gz",
+      "min_mcharbor": "2026.12.03",
+      "signature": "luNBqfoSugRUP3BgS5iOrrX+1MdoaQPkLx+Vhoknuvj5VAs7hJMYkRT7Bh4GuVZeHdzm2hBuoTw7DHI/jPpPAg==",
+      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-otrs-2026.12.01.tar.gz.spdx.json",
+      "sbom_signature": "mk5SVA1TO2YRnejddpSZxRI/94vkRVPQrzEKDysiudJfhH6foIJte5TAS46XQxCYQi4HwQqiM61LNeII/vJZDQ=="
     }
   ]
 }

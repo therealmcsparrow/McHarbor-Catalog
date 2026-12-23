@@ -9,24 +9,13 @@
   "icon": "plugin.svg",
   "versions": [
     {
-      "version": "2026.12.01",
-      "build": "202612050950",
-      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-jira-service-management-2026.12.01.tar.gz",
-      "min_mcharbor": "2026.12.01",
-      "signature": "/yZUqTNsQpjYNEhdxbFmOq31ard4QcuOG52xnc49qvzIpttXdwPPolxKJI23BEb2bfucopRntOouErlXkw8lBA==",
-      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-jira-service-management-2026.12.01.tar.gz.spdx.json",
-      "sbom_signature": "NrWjyB/afYkBWos25JnnPqLIBjwSD54ktGEzlLfOL7ZABpThpp0qlFtS46dzeVZM5kqY9zBqlwqP70Y1xXnPDA=="
-    }
-  ],
-  "prerelease_versions": [
-    {
-      "version": "2026.12.02-rc.1",
-      "build": "202612230605",
-      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-jira-service-management-2026.12.02-rc.1.tar.gz",
-      "min_mcharbor": "2026.12.03-rc.1",
-      "signature": "s18EY99SfniB0FGh0OkMYHE3b5kyvq8rQTX/5iQnudZcUjdxZKZ6lAU9kO0/R/5RHVQPc5c1q/y4N+ga0jtzDA==",
-      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-jira-service-management-2026.12.02-rc.1.tar.gz.spdx.json",
-      "sbom_signature": "duhb9vs2KoU9wc0a/A4sO6jESRI3LjPWbe9vOIkqfoBmtdmf2gZ0RqsAn9WCxF2rPiUT7LPnE5guelNqBqUUDA=="
+      "version": "2026.12.02",
+      "build": "202612231459",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-jira-service-management-2026.12.02.tar.gz",
+      "min_mcharbor": "2026.12.03",
+      "signature": "PTwR3qdYGfFEuqe+SdDDyODIUX4yaM4TDA7DxtBhUYU3GCshAGVpnr1EuF7OE7uTJ4dJq9Ax8ke4ZFMt3qzQAw==",
+      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-jira-service-management-2026.12.02.tar.gz.spdx.json",
+      "sbom_signature": "+Dh3OISrCRhpQtAajvF2qwBTk3LmtK/3bEutGBsug0YnBLmzuMc65IgL4FQpl+wHaFeSvWlFjgOd9rrsWYsHDA=="
     }
   ]
 }

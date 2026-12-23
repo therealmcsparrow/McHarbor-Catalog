@@ -9,24 +9,13 @@
   "icon": "plugin.svg",
   "versions": [
     {
-      "version": "2026.11.01",
-      "build": "202612050944",
-      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/snapshot-truenas-2026.11.01.tar.gz",
-      "min_mcharbor": "2026.12.01",
-      "signature": "rhFAqP1YHQguOAUGfVJ40X4CdnNw/bq+Fl6ph3Z9G77cAagsOSZnxdbhGcNtIYMXiK0mvT7nNT2MeEK3cD4EDA==",
-      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/snapshot-truenas-2026.11.01.tar.gz.spdx.json",
-      "sbom_signature": "a/0zVfXZGTgQP/LO6owBEZ3jya7GLbCYZsHmRt9Z2i/oGUXQWhWXad6GIVOEgC20U835JZPZptJ8tXTjWlJiDA=="
-    }
-  ],
-  "prerelease_versions": [
-    {
-      "version": "2026.12.01-rc.1",
-      "build": "202612230625",
-      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/snapshot-truenas-2026.12.01-rc.1.tar.gz",
-      "min_mcharbor": "2026.12.03-rc.1",
-      "signature": "1i6/2vxS+jTcGVYQnbOSqLB715YS3NOnvo3Fo0S57rcKI2Eyf799tPv/Z0Tc8RWe2uEABSLT1qbVL2PXiXzeBg==",
-      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/snapshot-truenas-2026.12.01-rc.1.tar.gz.spdx.json",
-      "sbom_signature": "y8XuD6DuYQd03rQZ0u1dWo7AYOLIi0N/3HjQUC/QRWYvIdBCXThRsp9rvtHDIMFb5ftEt96fQFfizmD3jvifCw=="
+      "version": "2026.12.01",
+      "build": "202612231454",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/snapshot-truenas-2026.12.01.tar.gz",
+      "min_mcharbor": "2026.12.03",
+      "signature": "NXiFee+iIPmS7F5xq3ZRvhN5QGCfqiZcAim2f+OJjaiFrZMzSHWl3l3ZA3X9TNkR84rUNFwQhhyEepu7x0nfDA==",
+      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/snapshot-truenas-2026.12.01.tar.gz.spdx.json",
+      "sbom_signature": "m6vLIp4QKfaUUtBl2TAFXlJ8Zsc9n09VFcuKzIzVsevr+PikZrR9tk/3BMzlPXa339o0TOe9YMyoM6GKl0brAA=="
     }
   ]
 }

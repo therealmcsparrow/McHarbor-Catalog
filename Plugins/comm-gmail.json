@@ -9,24 +9,13 @@
   "icon": "plugin.svg",
   "versions": [
     {
-      "version": "2026.11.01",
-      "build": "202612050934",
-      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-gmail-2026.11.01.tar.gz",
-      "min_mcharbor": "2026.12.01",
-      "signature": "ebD8LJz/Dz/BSKlsG80cG8DXWiuW9yk+hpAxYlr7UXVe1VCir25EtT4eXhIus1eNrdP4TGo0aMK0B00Pi9ZnCw==",
-      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-gmail-2026.11.01.tar.gz.spdx.json",
-      "sbom_signature": "RNga2LwTO1skKDHKtHklx3/FF2TXFvXtcJpZqZlZ6tqj36xyjjbpFjXujPU2fLHHiPJx24RnTnUu2f+BTEGLDw=="
-    }
-  ],
-  "prerelease_versions": [
-    {
-      "version": "2026.12.01-rc.1",
-      "build": "202612230604",
-      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-gmail-2026.12.01-rc.1.tar.gz",
-      "min_mcharbor": "2026.12.03-rc.1",
-      "signature": "8zcGBNGyPqr2T/sm/uk4faj+lmp1NPlPFhNYReO59rMRs0LhTRiw+LLmhFNFMTYrRmBf/5+sBBI1qBjIKSxxAQ==",
-      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-gmail-2026.12.01-rc.1.tar.gz.spdx.json",
-      "sbom_signature": "TB9p3TZ4RAkK1gCWj6AMJbqbjDRM7X625d18vFfy7kq+YqeSdwz6QGFhDda4Z8xiTCXHGwf8awi1yRiOvMQ2DQ=="
+      "version": "2026.12.01",
+      "build": "202612231443",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-gmail-2026.12.01.tar.gz",
+      "min_mcharbor": "2026.12.03",
+      "signature": "gL9JGRgDxzAR/mQbshKtAIUFPCbGNBFeiVIvRBavvqG7RBx/E4OKQwIYUchYPas6y/p85wG7y+Ti6uJE9UZUBg==",
+      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-gmail-2026.12.01.tar.gz.spdx.json",
+      "sbom_signature": "UerZ0LYot3ttvON4amCowBSujWnRQRHG/mTb6jBBAaXTxFNa97V5XAQahMKOuEOrJDatg0PjA6Tb19MFH4SVDA=="
     }
   ]
 }

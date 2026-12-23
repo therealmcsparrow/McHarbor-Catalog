@@ -9,24 +9,13 @@
   "icon": "plugin.svg",
   "versions": [
     {
-      "version": "2026.11.01",
-      "build": "202612050931",
-      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-lmstudio-2026.11.01.tar.gz",
-      "min_mcharbor": "2026.12.01",
-      "signature": "o/q9IDRXkOPFssdpa+XMdt5f6hmtlcRWUa2H4SDI7RTKxQwEpSHTgDNSmHWVXxTZn0B4aORZiWsrx9MHfE/1AA==",
-      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-lmstudio-2026.11.01.tar.gz.spdx.json",
-      "sbom_signature": "ZJtQMobkZUuMO9nF788ZBqVGH/G/YwurccNIfrf9cuJgkuu1CdUQUwBF+PZ8lUO0nh0frZcqqtL2rMdjTHpKDw=="
-    }
-  ],
-  "prerelease_versions": [
-    {
-      "version": "2026.12.01-rc.1",
-      "build": "202612230554",
-      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-lmstudio-2026.12.01-rc.1.tar.gz",
-      "min_mcharbor": "2026.12.03-rc.1",
-      "signature": "R21itH5VfU3+sEJhXCMfxlAKPNY2LozZ/FWzajNplz2G0j4bogaET5eVuzDfNPke46OxEF7AoNFu7GvRJ61OCA==",
-      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-lmstudio-2026.12.01-rc.1.tar.gz.spdx.json",
-      "sbom_signature": "MPiIp298tmtrIQqWr87fdpf74KpH0uFyp/ybk4zVcwpQUFujoJrQllEPC6YkGUK+om/en0NWl3bW8fr7t2BOBg=="
+      "version": "2026.12.01",
+      "build": "202612231439",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-lmstudio-2026.12.01.tar.gz",
+      "min_mcharbor": "2026.12.03",
+      "signature": "LAXFzlPS2yAT3KDj9JROJOC12MkHSBjZMT2I5d1WF20FrQ2eOir2sufyYAw+e2A+Xg4IGCiGLHqIjE3cxhjiAA==",
+      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-lmstudio-2026.12.01.tar.gz.spdx.json",
+      "sbom_signature": "Lo3IJmbow1WeL2tnZQqIfsigNiMvc1ytP48COBu2Ksv4O/vSxQF5EoRQD3KOQWN20yd1jZdZa5LTkXUgfnjmBQ=="
     }
   ]
 }

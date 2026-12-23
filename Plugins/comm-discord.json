@@ -9,24 +9,13 @@
   "icon": "plugin.svg",
   "versions": [
     {
-      "version": "2026.11.01",
-      "build": "202612050934",
-      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-discord-2026.11.01.tar.gz",
-      "min_mcharbor": "2026.12.01",
-      "signature": "neCMFUwa3Wch+qHqKmx3QXOoP6wmEm6GwvxcqLeCbL4N4Kt7PN8LeGgEDjN7oQolyKjQWxC/lJxRrhH1uKI7BA==",
-      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-discord-2026.11.01.tar.gz.spdx.json",
-      "sbom_signature": "YpuBZ16Eup+chKRaqO8vKeo4CjPxZeYZPO6R3ld08nQrvbsWoQN7P6Z9PCpP+JiL0gEWH2ybzaP7T3Ne8FmxDA=="
-    }
-  ],
-  "prerelease_versions": [
-    {
-      "version": "2026.12.01-rc.1",
-      "build": "202612230601",
-      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-discord-2026.12.01-rc.1.tar.gz",
-      "min_mcharbor": "2026.12.03-rc.1",
-      "signature": "E/TeM+VpaRHg2Mh/qbm8LaSgdYov5gVIsQb1B/TxVPpuafFgY7iuMCBByI1WM3Dx5ZjzpIRrlFxKzNhLuh2DDw==",
-      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-discord-2026.12.01-rc.1.tar.gz.spdx.json",
-      "sbom_signature": "6yY9AdS9/mWagrNRHtrsB3a9NXwBx4DFhWfB2AfXXsUDkjvI3nIxW/RaD4GrRl515Ju43Nf11eMmrr1KmJhqCA=="
+      "version": "2026.12.01",
+      "build": "202612231442",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-discord-2026.12.01.tar.gz",
+      "min_mcharbor": "2026.12.03",
+      "signature": "pHLJrWoOV0k47kCmzANvD4QXJ+bEVGUtsaQYZXEkiuq1EgM938LmtyHYxL6A4C8UUWr+T9u1BaZnt8PEtTnEAg==",
+      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-discord-2026.12.01.tar.gz.spdx.json",
+      "sbom_signature": "HLOOyOyqzP4QZl75Z0F3OggjPxI4+iX4fc3X0U8JKtdmBRyjh/2imYw7G9apR7b3vX/X271tB3o22zLpso36AA=="
     }
   ]
 }

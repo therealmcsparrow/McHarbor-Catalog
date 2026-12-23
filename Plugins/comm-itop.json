@@ -9,24 +9,13 @@
   "icon": "plugin.svg",
   "versions": [
     {
-      "version": "2026.11.01",
-      "build": "202612050938",
-      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-itop-2026.11.01.tar.gz",
-      "min_mcharbor": "2026.12.01",
-      "signature": "7N1cR01KvWmwl9nfaezm4nzm35Q7Mt3R+VOicd4PRZpEtafYXHpi2jbMqKSFnV/SAlMuMSrYEYLYSbT+E7McCg==",
-      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-itop-2026.11.01.tar.gz.spdx.json",
-      "sbom_signature": "Js5vbThAkla4bMCJqj9/SA7ECaXlxIQThxTYMCuVI1EbwNqTkPApM2gLCzCdDZKWzFPG/ouFp7JQ4evZs2pnDA=="
-    }
-  ],
-  "prerelease_versions": [
-    {
-      "version": "2026.12.01-rc.1",
-      "build": "202612230605",
-      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-itop-2026.12.01-rc.1.tar.gz",
-      "min_mcharbor": "2026.12.03-rc.1",
-      "signature": "lNfyPxoElkMBi7KyDSQ8cLmZKnkGzH2hK6Pj69hBKyg2U9F98n+uwJ9Yxd+zJY6dh48KFgIVLCdYu5xQgVmLAw==",
-      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-itop-2026.12.01-rc.1.tar.gz.spdx.json",
-      "sbom_signature": "kdeN3RMSeGDcRtzWssWM+bDFQmylb9v2URRzK1KPSs8SY9SvQqzZT3AVdtbbaR/hWvcwV5EANJQSZtH5M7mDCQ=="
+      "version": "2026.12.01",
+      "build": "202612231446",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-itop-2026.12.01.tar.gz",
+      "min_mcharbor": "2026.12.03",
+      "signature": "QNCtZpUiqxtjdVI1cNuzhxVHNfzaSwudTItBH3AtDbhNpIgwU3Lwn4wwduidwVRl6JUcew55GUaXcAnMJN1sBA==",
+      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-itop-2026.12.01.tar.gz.spdx.json",
+      "sbom_signature": "5jc2f7Umsh2RN6qv6BwPddG9VwsFCvKLhn36lvzM3HW3s7sLJYKN8Q+OzuuW9eAfqQdnYr01lFB+xG2HILURAQ=="
     }
   ]
 }
