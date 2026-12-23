@@ -17,5 +17,16 @@
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-ollama-2026.11.01.tar.gz.spdx.json",
       "sbom_signature": "iQMzlF9T/V+xR4r7Hw1vPa8f/+xWB3AkUGIdl8ERjeQw05XBxMMsJdrhxVQyXptO9nwH5N848R3zikSSdkyIBg=="
     }
+  ],
+  "prerelease_versions": [
+    {
+      "version": "2026.12.01-rc.1",
+      "build": "202612230557",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-ollama-2026.12.01-rc.1.tar.gz",
+      "min_mcharbor": "2026.12.03-rc.1",
+      "signature": "YljQCvX5t+rQzi1cHw4d43kSuAid1t+5DoGlzF0IvR3DgxeW3xbsR3y2Vc5M2Aj1NVm/HXz6NNxYpfJIg2j6CA==",
+      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-ollama-2026.12.01-rc.1.tar.gz.spdx.json",
+      "sbom_signature": "DJoQ2EZU2heRnE9+oRnVN0Qc7AyiC0oi5/qpjZkATTc+R2wtQEU5aBUsnwCGX+JSS9gsJCyVqfaALjRhrZMdCw=="
+    }
   ]
 }

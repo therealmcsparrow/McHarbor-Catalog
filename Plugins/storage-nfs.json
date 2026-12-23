@@ -17,5 +17,16 @@
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-nfs-2026.11.01.tar.gz.spdx.json",
       "sbom_signature": "cA+1VGGTkkpu3mJbfaL+hIuz2izqUJHkJRccnS29aN9dQ4BMM6h0giN42qkXVzYE1iSXinrwsl+jP43Eu5y9Cw=="
     }
+  ],
+  "prerelease_versions": [
+    {
+      "version": "2026.12.01-rc.1",
+      "build": "202612230629",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-nfs-2026.12.01-rc.1.tar.gz",
+      "min_mcharbor": "2026.12.03-rc.1",
+      "signature": "051ghNgQ8Vc/XSBqRjH85UQ1uvgunDiB7UKQqB0Dok0F7J70KEMwTNJ0SV36vF/WDIM7fhyNRwujCKDsPIlUDw==",
+      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-nfs-2026.12.01-rc.1.tar.gz.spdx.json",
+      "sbom_signature": "EHckpaHAZ2n8S9D75kPqAdZyDaSiLr1ORZdWjApHoPEYyk0QExJzJ/AcmxFZ0lbA5ddA6zEJpEm0j64PNHh5Dg=="
+    }
   ]
 }

@@ -17,5 +17,16 @@
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-dropbox-2026.11.01.tar.gz.spdx.json",
       "sbom_signature": "SrA0BeikxI9a2YOm6z50h0RSzOFlDqj/HhvPN5PdaRH0O0Mt2Pk1bZwrI7AJOnyufVzrBBS+Yb/1LSpr45AEDA=="
     }
+  ],
+  "prerelease_versions": [
+    {
+      "version": "2026.12.01-rc.1",
+      "build": "202612230627",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-dropbox-2026.12.01-rc.1.tar.gz",
+      "min_mcharbor": "2026.12.03-rc.1",
+      "signature": "Y3mzRrFBIvbK8LwseRdv0gz+GGfZxtwa1JwMzjoOv4MzEmJOOtEAKD58addGiBBNRR3JBzR2aGseQ7fE4XXzCA==",
+      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-dropbox-2026.12.01-rc.1.tar.gz.spdx.json",
+      "sbom_signature": "+ozx2/FWYtuzKfqUX+ltOc50LelbvG7joxtUuYmFGi1j6z7noEKGWv7hLgXqBqwUajxQa32lUu0xaxwGeQPPBw=="
+    }
   ]
 }

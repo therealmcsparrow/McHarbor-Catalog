@@ -17,5 +17,16 @@
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/identity-entra-id-2026.11.01.tar.gz.spdx.json",
       "sbom_signature": "ff6VlvNuPfUU0dSPEzF4frCrU3oV83MvWBlC20EKk3XmFLXfcKdzkPPLpvfZCe9H+SDhn71E+JKNoyJtov3rBQ=="
     }
+  ],
+  "prerelease_versions": [
+    {
+      "version": "2026.12.01-rc.1",
+      "build": "202612230614",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/identity-entra-id-2026.12.01-rc.1.tar.gz",
+      "min_mcharbor": "2026.12.03-rc.1",
+      "signature": "/OCxAbxszn/1mDJSWQ/aXxg96960MK8d6CXoFIgIjxZaBAw/I0foerpEqyN1TOQGiBsKJvDpSNZivDhIvtaaBA==",
+      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/identity-entra-id-2026.12.01-rc.1.tar.gz.spdx.json",
+      "sbom_signature": "9KXm3/s3OH1bTzKJOj2Gnx2UYWw9sVjUqlsjX9UyyzqJrTnccP/HmEPLi0Bwf3RGUeIM6dEyD84Z98CmhT8JAg=="
+    }
   ]
 }

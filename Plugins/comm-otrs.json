@@ -17,5 +17,16 @@
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-otrs-2026.11.01.tar.gz.spdx.json",
       "sbom_signature": "VFwIjgBn/A+wTDZoBc42jUaN9cNwzkqYLWVO4MfGkDKNjOeQyfYiR1/6VA586wZoRdiM8XlwcfNEg7PXPVysBw=="
     }
+  ],
+  "prerelease_versions": [
+    {
+      "version": "2026.12.01-rc.1",
+      "build": "202612230607",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-otrs-2026.12.01-rc.1.tar.gz",
+      "min_mcharbor": "2026.12.03-rc.1",
+      "signature": "503e0tMfdOohTpdNPpvU2/ZIcnH/1bZ3yTxPpvG0JE/scibyJ7TeHj79JBKGCnWb0ft1gmVcFnHsY7oP5TmPAQ==",
+      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-otrs-2026.12.01-rc.1.tar.gz.spdx.json",
+      "sbom_signature": "vVK4YQwNB3SDVxcPpI1QPtrrxbQ/tAeioNollBkUXuYFKNAbzW+YusRqUlmqCf64JOSl7Qi+YpMn/SkqcaO8AQ=="
+    }
   ]
 }

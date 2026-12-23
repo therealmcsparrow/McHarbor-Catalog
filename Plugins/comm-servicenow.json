@@ -17,5 +17,16 @@
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-servicenow-2026.12.01.tar.gz.spdx.json",
       "sbom_signature": "I/P2fMQXq3wiL0Z2esm7KP+6Y7U64nxMg7JwAplOhLw0BIgYBdKurh4M0ag4YQGoyxq8UCq5CMZd7wNOg/APBA=="
     }
+  ],
+  "prerelease_versions": [
+    {
+      "version": "2026.12.02-rc.1",
+      "build": "202612230609",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-servicenow-2026.12.02-rc.1.tar.gz",
+      "min_mcharbor": "2026.12.03-rc.1",
+      "signature": "T0wuiH1KIN1xYByLQwyl3CslpKpz+yZjO+TVprlZfX+deaqEMAH3yMupKju7juOOJmEnY5f8ZWJr6GaNcpRfBw==",
+      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-servicenow-2026.12.02-rc.1.tar.gz.spdx.json",
+      "sbom_signature": "0excUGnz5ZYdkDK+Vj73o/r/CC21fa5FB5jASJlAbBM9WxTIiNNZBSMpDO7EbMZtWRrtW+GRf54SQyfz5jOfBA=="
+    }
   ]
 }

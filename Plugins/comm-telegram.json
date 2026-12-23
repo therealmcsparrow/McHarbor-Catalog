@@ -17,5 +17,16 @@
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-telegram-2026.11.01.tar.gz.spdx.json",
       "sbom_signature": "lLk0x1XSp+vcfCkSq44JHMA/NlU+CG5EUd8xLdK0AWv6gV2E+ImawSJwGBGWT2kFBNww1Bm29WTq/EJhMPSKBw=="
     }
+  ],
+  "prerelease_versions": [
+    {
+      "version": "2026.12.01-rc.1",
+      "build": "202612230612",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-telegram-2026.12.01-rc.1.tar.gz",
+      "min_mcharbor": "2026.12.03-rc.1",
+      "signature": "ysWdVKHAeESDw62BFdQuAM7LMh7qdIjXxkczXuPiaZXUm7oyJj2lua+rXiwKDqRXsYLnM/l2pfPLXY4/1SwEDw==",
+      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-telegram-2026.12.01-rc.1.tar.gz.spdx.json",
+      "sbom_signature": "DPkdZesW0LMd+mNiDCLfui3UxObptzPoFA030rIA2x32GjrcAbaSyWW5gQtER3F70G5Xi3DIumKNzKjFA9FnCg=="
+    }
   ]
 }

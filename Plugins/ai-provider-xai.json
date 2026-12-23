@@ -17,5 +17,16 @@
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-xai-2026.11.01.tar.gz.spdx.json",
       "sbom_signature": "7YNc7OHyKxa6+ox/rC6BbA/dtbSy22QKTG8EM1NifIvavzBUVsSioQFNdzU2zwumCarq38AFfJz1l+xn8F1pBg=="
     }
+  ],
+  "prerelease_versions": [
+    {
+      "version": "2026.12.01-rc.1",
+      "build": "202612230600",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-xai-2026.12.01-rc.1.tar.gz",
+      "min_mcharbor": "2026.12.03-rc.1",
+      "signature": "mxnHnCkKwg5OucvDhZXxndWgfcF+qKLG02O8Dp+LAXx3HlOEFN/PppvGCO4zJgHr/ebzv1nm07n7cZLXGTi6BA==",
+      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-xai-2026.12.01-rc.1.tar.gz.spdx.json",
+      "sbom_signature": "bQTdb5K8ct9Byx+mMFy/XwfSJCfNOJ00BqXvuijv/F314EJuD6EN1zY9yoMBlsvI7V+e0mAqOQvMlaiKXP3+Dw=="
+    }
   ]
 }

@@ -17,5 +17,16 @@
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/scanner-clair-2026.11.01.tar.gz.spdx.json",
       "sbom_signature": "mTgQ4bc4VnUeQyBKYh5qNT2Lpl4+LU7hgN9ToU7/nvE+c36VDZqxYk3gUf3+vtZTTjsJJaYVC+nFp7hTJMp/AA=="
     }
+  ],
+  "prerelease_versions": [
+    {
+      "version": "2026.12.01-rc.1",
+      "build": "202612230620",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/scanner-clair-2026.12.01-rc.1.tar.gz",
+      "min_mcharbor": "2026.12.03-rc.1",
+      "signature": "T4E8ZzEvOMzMCrpaTo49OQQjyDi04E3xhdST2x3mEKk6+QWiCinZ62gfuRgMOv8bfa9IqlEqvLDSbhTZPPYBDA==",
+      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/scanner-clair-2026.12.01-rc.1.tar.gz.spdx.json",
+      "sbom_signature": "Hxmvd4cNifPTwpF78ei4oiF+lgzfqA+x8D/IA8eZSf96z0uF2OtQJtKCkyhq9e0QnlBh0rkqUH2E3RDzJ3w8Bw=="
+    }
   ]
 }

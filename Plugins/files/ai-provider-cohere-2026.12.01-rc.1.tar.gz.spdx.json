@@ -1,0 +1,175 @@
+{
+  "spdxVersion": "SPDX-2.3",
+  "dataLicense": "CC0-1.0",
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "name": "ai-provider-cohere-2026.12.01-rc.1.tar.gz",
+  "documentNamespace": "https://anchore.com/syft/dir/scan-6b615f5f-75d9-41a5-b7af-638f1211bf7a",
+  "creationInfo": {
+    "licenseListVersion": "3.29",
+    "creators": [
+      "Organization: Anchore, Inc",
+      "Tool: syft-1.57.2"
+    ],
+    "created": "2026-12-23T05:51:55Z"
+  },
+  "packages": [
+    {
+      "SPDXID": "SPDXRef-Package-ai-provider-cohere",
+      "name": "ai-provider-cohere",
+      "versionInfo": "2026.12.01-rc.1",
+      "packageFileName": "ai-provider-cohere-2026.12.01-rc.1.tar.gz",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "459788814c074b27267496e9eb0ddeec848de18957cb3b917f7832113c278c01"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "name": "github.com/therealmcsparrow/mcharbor",
+      "SPDXID": "SPDXRef-Package-go-module-github.com-therealmcsparrow-mcharbor-ba508bdcf9e69ee1",
+      "versionInfo": "UNKNOWN",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "sourceInfo": "acquired package info from go module information: /backend/ai-provider-cohere.so",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:therealmcsparrow:mcharbor:*:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/therealmcsparrow/mcharbor"
+        }
+      ]
+    },
+    {
+      "name": "stdlib",
+      "SPDXID": "SPDXRef-Package-go-module-stdlib-ef493066c751cc31",
+      "versionInfo": "go1.27.5",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "sourceInfo": "acquired package info from go module information: /backend/ai-provider-cohere.so",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:go:1.27.5:-:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/stdlib@1.27.5"
+        }
+      ]
+    },
+    {
+      "name": "/scan",
+      "SPDXID": "SPDXRef-DocumentRoot-Directory--scan",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": true,
+      "packageVerificationCode": {
+        "packageVerificationCodeValue": "7f084723aa6e5e0551134e148fc21d09a1f3487e"
+      },
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "primaryPackagePurpose": "FILE"
+    }
+  ],
+  "files": [
+    {
+      "fileName": "backend/ai-provider-cohere.so",
+      "SPDXID": "SPDXRef-File-backend-ai-provider-cohere.so-53bdf116babb994b",
+      "fileTypes": [
+        "APPLICATION",
+        "BINARY"
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "0ef4dcf849dea97de19a140e6e6042b6fa687ca6"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "a4634bb01a1405b8e59daf442c736a2c3da79de5766aeaf5ab21dd0fc148176d"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION"
+    }
+  ],
+  "relationships": [
+    {
+      "spdxElementId": "SPDXRef-DOCUMENT",
+      "relationshipType": "DESCRIBES",
+      "relatedSpdxElement": "SPDXRef-Package-ai-provider-cohere"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-go-module-stdlib-ef493066c751cc31",
+      "relatedSpdxElement": "SPDXRef-Package-go-module-github.com-therealmcsparrow-mcharbor-ba508bdcf9e69ee1",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-go-module-github.com-therealmcsparrow-mcharbor-ba508bdcf9e69ee1",
+      "relatedSpdxElement": "SPDXRef-File-backend-ai-provider-cohere.so-53bdf116babb994b",
+      "relationshipType": "OTHER",
+      "comment": "evident-by: indicates the package's existence is evident by the given file"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-go-module-stdlib-ef493066c751cc31",
+      "relatedSpdxElement": "SPDXRef-File-backend-ai-provider-cohere.so-53bdf116babb994b",
+      "relationshipType": "OTHER",
+      "comment": "evident-by: indicates the package's existence is evident by the given file"
+    },
+    {
+      "spdxElementId": "SPDXRef-DocumentRoot-Directory--scan",
+      "relatedSpdxElement": "SPDXRef-Package-go-module-github.com-therealmcsparrow-mcharbor-ba508bdcf9e69ee1",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-DocumentRoot-Directory--scan",
+      "relatedSpdxElement": "SPDXRef-Package-go-module-stdlib-ef493066c751cc31",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-DocumentRoot-Directory--scan",
+      "relatedSpdxElement": "SPDXRef-File-backend-ai-provider-cohere.so-53bdf116babb994b",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-ai-provider-cohere",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Package-go-module-github.com-therealmcsparrow-mcharbor-ba508bdcf9e69ee1"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-ai-provider-cohere",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Package-go-module-stdlib-ef493066c751cc31"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-ai-provider-cohere",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-DocumentRoot-Directory--scan"
+    }
+  ]
+}

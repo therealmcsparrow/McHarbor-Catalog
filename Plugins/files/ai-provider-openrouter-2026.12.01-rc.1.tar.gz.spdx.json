@@ -1,0 +1,175 @@
+{
+  "spdxVersion": "SPDX-2.3",
+  "dataLicense": "CC0-1.0",
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "name": "ai-provider-openrouter-2026.12.01-rc.1.tar.gz",
+  "documentNamespace": "https://anchore.com/syft/dir/scan-f1663bde-9854-40fe-892e-c53ee5c632fb",
+  "creationInfo": {
+    "licenseListVersion": "3.29",
+    "creators": [
+      "Organization: Anchore, Inc",
+      "Tool: syft-1.57.2"
+    ],
+    "created": "2026-12-23T05:58:51Z"
+  },
+  "packages": [
+    {
+      "SPDXID": "SPDXRef-Package-ai-provider-openrouter",
+      "name": "ai-provider-openrouter",
+      "versionInfo": "2026.12.01-rc.1",
+      "packageFileName": "ai-provider-openrouter-2026.12.01-rc.1.tar.gz",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "f93bef83bb270cb47c5befb1ae3da21ffe041c91ce80e80a623a3c25fd07c3be"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "name": "github.com/therealmcsparrow/mcharbor",
+      "SPDXID": "SPDXRef-Package-go-module-github.com-therealmcsparrow-mcharbor-7fb2e13774e112c7",
+      "versionInfo": "UNKNOWN",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "sourceInfo": "acquired package info from go module information: /backend/ai-provider-openrouter.so",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:therealmcsparrow:mcharbor:*:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/therealmcsparrow/mcharbor"
+        }
+      ]
+    },
+    {
+      "name": "stdlib",
+      "SPDXID": "SPDXRef-Package-go-module-stdlib-33fcb0c0e9ec759a",
+      "versionInfo": "go1.27.5",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "sourceInfo": "acquired package info from go module information: /backend/ai-provider-openrouter.so",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:go:1.27.5:-:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/stdlib@1.27.5"
+        }
+      ]
+    },
+    {
+      "name": "/scan",
+      "SPDXID": "SPDXRef-DocumentRoot-Directory--scan",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": true,
+      "packageVerificationCode": {
+        "packageVerificationCodeValue": "db591f06b142426b95873d9620636d0323526c4a"
+      },
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "primaryPackagePurpose": "FILE"
+    }
+  ],
+  "files": [
+    {
+      "fileName": "backend/ai-provider-openrouter.so",
+      "SPDXID": "SPDXRef-File-backend-ai-provider-openrouter.so-499c3fa43fd1da14",
+      "fileTypes": [
+        "APPLICATION",
+        "BINARY"
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "dcca07437685befd1afc0f1936f1ecbf8ecf9e5f"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "d3e7fb5f5d73b6c6afb06792195b1a1d3c9f0a0a56c832357896718545da5feb"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION"
+    }
+  ],
+  "relationships": [
+    {
+      "spdxElementId": "SPDXRef-DOCUMENT",
+      "relationshipType": "DESCRIBES",
+      "relatedSpdxElement": "SPDXRef-Package-ai-provider-openrouter"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-go-module-stdlib-33fcb0c0e9ec759a",
+      "relatedSpdxElement": "SPDXRef-Package-go-module-github.com-therealmcsparrow-mcharbor-7fb2e13774e112c7",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-go-module-stdlib-33fcb0c0e9ec759a",
+      "relatedSpdxElement": "SPDXRef-File-backend-ai-provider-openrouter.so-499c3fa43fd1da14",
+      "relationshipType": "OTHER",
+      "comment": "evident-by: indicates the package's existence is evident by the given file"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-go-module-github.com-therealmcsparrow-mcharbor-7fb2e13774e112c7",
+      "relatedSpdxElement": "SPDXRef-File-backend-ai-provider-openrouter.so-499c3fa43fd1da14",
+      "relationshipType": "OTHER",
+      "comment": "evident-by: indicates the package's existence is evident by the given file"
+    },
+    {
+      "spdxElementId": "SPDXRef-DocumentRoot-Directory--scan",
+      "relatedSpdxElement": "SPDXRef-Package-go-module-github.com-therealmcsparrow-mcharbor-7fb2e13774e112c7",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-DocumentRoot-Directory--scan",
+      "relatedSpdxElement": "SPDXRef-Package-go-module-stdlib-33fcb0c0e9ec759a",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-DocumentRoot-Directory--scan",
+      "relatedSpdxElement": "SPDXRef-File-backend-ai-provider-openrouter.so-499c3fa43fd1da14",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-ai-provider-openrouter",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Package-go-module-github.com-therealmcsparrow-mcharbor-7fb2e13774e112c7"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-ai-provider-openrouter",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Package-go-module-stdlib-33fcb0c0e9ec759a"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-ai-provider-openrouter",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-DocumentRoot-Directory--scan"
+    }
+  ]
+}

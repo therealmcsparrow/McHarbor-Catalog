@@ -17,5 +17,16 @@
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-onedrive-personal-2026.11.01.tar.gz.spdx.json",
       "sbom_signature": "lJoNcshNUIxPnMMNglz8yK+s9MxzV9iKH3csbDgI0Na+HCPWMLwUixLTPT11LVvNOyTgmQj+Tm/wx4Wj/nvcAQ=="
     }
+  ],
+  "prerelease_versions": [
+    {
+      "version": "2026.12.01-rc.1",
+      "build": "202612230630",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-onedrive-personal-2026.12.01-rc.1.tar.gz",
+      "min_mcharbor": "2026.12.03-rc.1",
+      "signature": "OgXvi4+Y8DTgNGWpzG9Qtwq1ToBGKFA98mGCMPEKpEDPHPzdGZOEehpsKMgsG/g6KdS8fJEVhlsmHN+xhqqNDQ==",
+      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-onedrive-personal-2026.12.01-rc.1.tar.gz.spdx.json",
+      "sbom_signature": "s0dTgTlR6QQPEaIsLUirS3jUPdcpTjQ7XzAszxDYM8IP9ErhxXQckAHxnESUJv8lxxTKilnAezY4wnfF8ohyBw=="
+    }
   ]
 }

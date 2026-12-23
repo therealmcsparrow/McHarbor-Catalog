@@ -17,5 +17,16 @@
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-pagerduty-2026.11.01.tar.gz.spdx.json",
       "sbom_signature": "rCVN2g6Njtjp2psFpQ3dKiF3nyxQ4PYJTseOqXLA/zo7CVHBbBRNB/KNm5FL4zn7L2oj2yYxyrI/zbcuLoPRBQ=="
     }
+  ],
+  "prerelease_versions": [
+    {
+      "version": "2026.12.01-rc.1",
+      "build": "202612230608",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-pagerduty-2026.12.01-rc.1.tar.gz",
+      "min_mcharbor": "2026.12.03-rc.1",
+      "signature": "hmbSretZMkNuGxh7n5u09z5oD43MhkRuPB6v/Tqdv7TUW6oFShDrB5ckB9UA4meUxne2Nu/629tAMNNQZIH4Bw==",
+      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-pagerduty-2026.12.01-rc.1.tar.gz.spdx.json",
+      "sbom_signature": "c05miIiOgXRxeJ9Ct9WA8c1XfUseFIp4ZYHuysArFPYM1AMY5pQyBP7IN7KwM81pRT2Z4zZW4h6t1MruuDG4DQ=="
+    }
   ]
 }

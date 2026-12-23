@@ -17,5 +17,16 @@
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/scanner-grype-2026.11.01.tar.gz.spdx.json",
       "sbom_signature": "vHp9a8SaXMsgCRfhO3yJVaZyi06Xgpd6UCBdmcuujuB2U0p7C5/+JpBVWMz+cqCq8IN/WxUxt5H5+379fw/gAQ=="
     }
+  ],
+  "prerelease_versions": [
+    {
+      "version": "2026.12.01-rc.1",
+      "build": "202612230620",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/scanner-grype-2026.12.01-rc.1.tar.gz",
+      "min_mcharbor": "2026.12.03-rc.1",
+      "signature": "BuZ6riN0wXKJ9e85gSJEbP4BRBgK5/HMFgethj/zwvezMIoA3JrvLvbDqBnc9g1iMxeKXDey1Vw1Pq0ulKTXDw==",
+      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/scanner-grype-2026.12.01-rc.1.tar.gz.spdx.json",
+      "sbom_signature": "9RPQ8jOwUjYOH0DIOpMLBY08PkVlrQUIYyob8stI0S9Fn5yZLPGX1yFno+fifrxaJePJ/HqOGuvKytSMeP+XAQ=="
+    }
   ]
 }

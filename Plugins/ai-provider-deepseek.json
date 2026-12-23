@@ -17,5 +17,16 @@
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-deepseek-2026.11.01.tar.gz.spdx.json",
       "sbom_signature": "v0VBiat7BuPNXylJzBZcF15eZIUQIO5YndlVt3WaodA+v+y9ftdkzlA7ynVtArQJN1fg7kGsJiQVyS8c1PdWBw=="
     }
+  ],
+  "prerelease_versions": [
+    {
+      "version": "2026.12.01-rc.1",
+      "build": "202612230551",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-deepseek-2026.12.01-rc.1.tar.gz",
+      "min_mcharbor": "2026.12.03-rc.1",
+      "signature": "qeTj7V5I0VxRTLERweNF089l9E81x7KF/NwZLgmo1QQLT0SXloJ9Z/owXwL7MnD41JCgyxjzXOQcmEG+DfzpBg==",
+      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-deepseek-2026.12.01-rc.1.tar.gz.spdx.json",
+      "sbom_signature": "PDTZEiS5nIn5wZGpimFqDeML8PeXLjP0vojoRC/cSJjhDp5ezjiugi3WRqDIAMTJ0CdpGlYdGH6jcCxsrnM9Bw=="
+    }
   ]
 }

@@ -17,5 +17,16 @@
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-exchange-2026.11.01.tar.gz.spdx.json",
       "sbom_signature": "bKn2XWXTWJC9hHOCAJu68xYxSHjrpxM7cR6e2EbNspgQeanWuYpCbJp56CsiVck8LtkvdCUpGpb/cEQYpCv5AQ=="
     }
+  ],
+  "prerelease_versions": [
+    {
+      "version": "2026.12.01-rc.1",
+      "build": "202612230602",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-exchange-2026.12.01-rc.1.tar.gz",
+      "min_mcharbor": "2026.12.03-rc.1",
+      "signature": "//9J1bnvI88JatXj4Xcv+tWNJUrIDIh3XnRz8/3i/N39EISwnN7rtBzrpz9bgwr7IcYYqqv+2TaaxHcBS738BA==",
+      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-exchange-2026.12.01-rc.1.tar.gz.spdx.json",
+      "sbom_signature": "pnlQQajRrQGlQBtwHpmrIFamOs+TV/tFYGw90tPgfFrqejT7BuvcvCEr/N77qEFGGEzQzQEYg6KGZPDa1doJDw=="
+    }
   ]
 }

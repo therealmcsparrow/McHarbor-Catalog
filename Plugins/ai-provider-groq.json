@@ -17,5 +17,16 @@
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-groq-2026.11.01.tar.gz.spdx.json",
       "sbom_signature": "AZ27k99zBDhgRmlK2pwOou8LF48dSnZzuDD5Ubn5A2TC7ywCifsUsKhNaIw1xIdFh7EGJZzaBiQhwZzpk54mDg=="
     }
+  ],
+  "prerelease_versions": [
+    {
+      "version": "2026.12.01-rc.1",
+      "build": "202612230553",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-groq-2026.12.01-rc.1.tar.gz",
+      "min_mcharbor": "2026.12.03-rc.1",
+      "signature": "S5TdSrsTwzUrm8nsgJqBC41LGRR3g2QdhhjIR+ym024DfbfGWILB5uGZwP373uVCuvDeJcmsc4kTIEZezjL+AQ==",
+      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-groq-2026.12.01-rc.1.tar.gz.spdx.json",
+      "sbom_signature": "AS8ysmbyiSFuD5k28ceDpDnAVL4LfVEhIT5yC7TIZYZVyH7AYqV6mGN5PUbfEXbAvlbEm+pmuvYvhVuaWzwsAA=="
+    }
   ]
 }

@@ -4,7 +4,7 @@
   "author": "McSparrow <support@mcsparrow.eu>",
   "license": "Apache-2.0",
   "homepage": "https://www.mcharbor.eu/docs/plugins",
-  "description": "Azure Blob Storage backup destination. Sign in with a storage account key, a SAS token or a Microsoft Entra ID service principal. Streams large backups in blocks and supports sovereign clouds and Azurite through an endpoint override.",
+  "description": "Azure Blob Storage backup destination. Sign in with a storage account key, a SAS token, a Microsoft Entra ID service principal, a managed identity (beta) or an AKS workload identity (beta). Streams large backups in blocks and supports sovereign clouds and Azurite through an endpoint override.",
   "category": "Storage destinations",
   "icon": "plugin.svg",
   "versions": [
@@ -16,6 +16,17 @@
       "signature": "opEm1jceQaYVGTBS1Q+hV6AnI50zZJdN7O9cJMl6wLZ2ylHKhStz0dFb/nvHMTwKJUB8B7QqNms3sI/wSCjzCA==",
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-azure-blob-2026.12.01.tar.gz.spdx.json",
       "sbom_signature": "z1HmGwRQNJyPjZU1uQnyH2CxKC8U4gsrTQL3IsTY+eM6iOmbergUGqkmYHee4qYvwBZusQADMhgwa5JahjIhCQ=="
+    }
+  ],
+  "prerelease_versions": [
+    {
+      "version": "2026.12.02-rc.1",
+      "build": "202612230626",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-azure-blob-2026.12.02-rc.1.tar.gz",
+      "min_mcharbor": "2026.12.03-rc.1",
+      "signature": "sUm9zw3I7MZ/PWN9kloFeWfk1drjohJzuXGKzX77+gMmOwpAxVkdHEp8SeGAcH4rW74SmoticipvQA+iPEPSCQ==",
+      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-azure-blob-2026.12.02-rc.1.tar.gz.spdx.json",
+      "sbom_signature": "VR8QT6eqxMRoVIKDgAMotTPbMD1UyKZXFzyFziZ8ODKLUwEkmCLylfIizwZ95Sw+T4OFpbI9HtsI6mFtZhw0Bw=="
     }
   ]
 }

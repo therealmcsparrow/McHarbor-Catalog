@@ -17,5 +17,16 @@
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-sftp-2026.11.01.tar.gz.spdx.json",
       "sbom_signature": "9XBSzi/mhr68OGIWa0gROzSGJUfDgGbHnURpjrDBj6qg/nG3IKNBgiH4eRFwyR0OgxRhmLw5jihJaVLSQwXQBA=="
     }
+  ],
+  "prerelease_versions": [
+    {
+      "version": "2026.12.01-rc.1",
+      "build": "202612230633",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-sftp-2026.12.01-rc.1.tar.gz",
+      "min_mcharbor": "2026.12.03-rc.1",
+      "signature": "Nnb82/cEpAEXXgR5C+q/MA1cqPasPCkDQU8y5XwxOA/LT1SeCD7QVEFQzVztj2dVE+j0Z2GyH0nVcsvKctmzBg==",
+      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-sftp-2026.12.01-rc.1.tar.gz.spdx.json",
+      "sbom_signature": "97QYNj77afD2sQ9EWJDoO2BDtT6qh319glNn2X0sjv2u3tcJeKM9I3GK7Ez65eFAMDGP44sYURXuuO4o44mVAA=="
+    }
   ]
 }

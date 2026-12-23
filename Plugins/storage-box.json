@@ -17,5 +17,16 @@
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-box-2026.11.01.tar.gz.spdx.json",
       "sbom_signature": "iRnrNJw0l6c0ICm9xX9ciDEXjkGA+ZLEsQNBcJHmCT54cJmS9qF10Y6isLmCgRQDYtGyECb9O2WYI4pvo849CA=="
     }
+  ],
+  "prerelease_versions": [
+    {
+      "version": "2026.12.01-rc.1",
+      "build": "202612230626",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-box-2026.12.01-rc.1.tar.gz",
+      "min_mcharbor": "2026.12.03-rc.1",
+      "signature": "VXdUnLLLyxZ5/vyqCIfJdXTeI6xgHyvedemRhfeMrei5TXMvq88i3yEpK1407LL8SS37Oxj4Xt1uWr88N515AQ==",
+      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-box-2026.12.01-rc.1.tar.gz.spdx.json",
+      "sbom_signature": "3cB+63lhWIZ39sRes0PSyLCq8bzMpupF4wbqzrSP9MJ+XyCX+hfBw8fSQnerBKDgGacomFhReKRyiUg7IvPDCA=="
+    }
   ]
 }

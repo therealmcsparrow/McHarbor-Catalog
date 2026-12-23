@@ -17,5 +17,16 @@
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-signal-2026.11.01.tar.gz.spdx.json",
       "sbom_signature": "qFW1qjyXrmdqh8YSniJpP1D4gPa+B5D/rPUA/3FKx78kCRlhb50cXl/RctXr+dO2qTXlZZThIFLxBnvG1G3tCg=="
     }
+  ],
+  "prerelease_versions": [
+    {
+      "version": "2026.12.01-rc.1",
+      "build": "202612230609",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-signal-2026.12.01-rc.1.tar.gz",
+      "min_mcharbor": "2026.12.03-rc.1",
+      "signature": "dpJ/yeZ3qZgszIJulooTV5umitfvZeRncojWoHiIZdHJlDVSqC7fUYtdtLIut/OYQvdY0x2bQrLU76LelDWkDQ==",
+      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-signal-2026.12.01-rc.1.tar.gz.spdx.json",
+      "sbom_signature": "Raeip+9vgdFOit6kY28DPN1DoCk8SROiWGdDr79a7uauL09sdLM21b67BeBqU5JfquNRw/7vxJ+j7+1HfwxbAA=="
+    }
   ]
 }

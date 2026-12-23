@@ -17,5 +17,16 @@
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-lxc-2026.11.01.tar.gz.spdx.json",
       "sbom_signature": "QaWY75WH8gNcGwvwIDQ2ceY4Pp6xOUfmste1Kdm09LjErWinEgxTTAJnmY39JEHg3n/98/sAlbflTa4f6pWUDg=="
     }
+  ],
+  "prerelease_versions": [
+    {
+      "version": "2026.12.01-rc.1",
+      "build": "202612230543",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-lxc-2026.12.01-rc.1.tar.gz",
+      "min_mcharbor": "2026.12.03-rc.1",
+      "signature": "KVoNELqljIlJo4esC2BgtKYMDgNjkOmyLdvBRNlH8sKvTZhi/GB7x9xYYeviuKLzqczof1Wu9CA4FdyHtoSFAQ==",
+      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-lxc-2026.12.01-rc.1.tar.gz.spdx.json",
+      "sbom_signature": "54tHPQFYXf08SpEgrhbmWX5P1JoTf/xPXUC8iRQpvJy8hTPI25RBt6QXYyFQTd26iszBLYBEi1kyVGyRIAamCQ=="
+    }
   ]
 }

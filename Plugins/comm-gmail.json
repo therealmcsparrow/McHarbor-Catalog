@@ -17,5 +17,16 @@
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-gmail-2026.11.01.tar.gz.spdx.json",
       "sbom_signature": "RNga2LwTO1skKDHKtHklx3/FF2TXFvXtcJpZqZlZ6tqj36xyjjbpFjXujPU2fLHHiPJx24RnTnUu2f+BTEGLDw=="
     }
+  ],
+  "prerelease_versions": [
+    {
+      "version": "2026.12.01-rc.1",
+      "build": "202612230604",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-gmail-2026.12.01-rc.1.tar.gz",
+      "min_mcharbor": "2026.12.03-rc.1",
+      "signature": "8zcGBNGyPqr2T/sm/uk4faj+lmp1NPlPFhNYReO59rMRs0LhTRiw+LLmhFNFMTYrRmBf/5+sBBI1qBjIKSxxAQ==",
+      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-gmail-2026.12.01-rc.1.tar.gz.spdx.json",
+      "sbom_signature": "TB9p3TZ4RAkK1gCWj6AMJbqbjDRM7X625d18vFfy7kq+YqeSdwz6QGFhDda4Z8xiTCXHGwf8awi1yRiOvMQ2DQ=="
+    }
   ]
 }

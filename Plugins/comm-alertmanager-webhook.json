@@ -17,5 +17,16 @@
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-alertmanager-webhook-2026.11.01.tar.gz.spdx.json",
       "sbom_signature": "COuAToXy13gDzNTpJbvPgR9iPX6SGHVWEONnimR+Tz/haXsyswJTVLXwH1Rx7OO1l1QctjRCvOZQnu4wEZsoAQ=="
     }
+  ],
+  "prerelease_versions": [
+    {
+      "version": "2026.12.01-rc.1",
+      "build": "202612230601",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-alertmanager-webhook-2026.12.01-rc.1.tar.gz",
+      "min_mcharbor": "2026.12.03-rc.1",
+      "signature": "lk5EFIlCDx+1+b1bta3KcpQF0eku+dC5UIu5ERCvQ2lawR4dqMMw1wi+7gZgmblnnnlqzFL1KFj4zH5Vqn1IBg==",
+      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-alertmanager-webhook-2026.12.01-rc.1.tar.gz.spdx.json",
+      "sbom_signature": "ZjCns0PHAbFKpre2X1u8W2R+qquq8Yg+8ruf5khYwLx0JDV/o67TgYxwyMcZfX4iVmYX+u2qdFroL1/Ty84OAA=="
+    }
   ]
 }

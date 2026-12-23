@@ -17,5 +17,16 @@
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-nextcloud-2026.11.01.tar.gz.spdx.json",
       "sbom_signature": "FeJWGpgCRJXHP0P7XU5OuRUidLqFN3G0QwNejBypP94Lm7hGiFfDTB/4XYVq6PojMNxwgUTInD9/ofd1LhDODQ=="
     }
+  ],
+  "prerelease_versions": [
+    {
+      "version": "2026.12.01-rc.1",
+      "build": "202612230629",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-nextcloud-2026.12.01-rc.1.tar.gz",
+      "min_mcharbor": "2026.12.03-rc.1",
+      "signature": "ByZaBLbzEW+t3pFtjvuzIXLBJ1TjqJ8jsqoCKTxi/WEbxR337Q0Rm3k/nx36AoYiujclpSlNDGWz9kV9vHOaAA==",
+      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-nextcloud-2026.12.01-rc.1.tar.gz.spdx.json",
+      "sbom_signature": "gWbyJOE3E7lBAz1STCTEHecsiBmI3G4yzGL6FwdFxOxrMF2AhlT3GGs9O/o9a/3XtxjvbQiAAyBLARXhDgu0Dg=="
+    }
   ]
 }

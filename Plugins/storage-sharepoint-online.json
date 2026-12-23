@@ -17,5 +17,16 @@
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-sharepoint-online-2026.11.01.tar.gz.spdx.json",
       "sbom_signature": "b9j9Bc/k2K8rRub2j+/9MI/7ewOoPepClqoqXe2sIMjZB80G4MTq330RiXGXTnEvuc1rW2m2R2DpBjThc+lDCg=="
     }
+  ],
+  "prerelease_versions": [
+    {
+      "version": "2026.12.01-rc.1",
+      "build": "202612230633",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-sharepoint-online-2026.12.01-rc.1.tar.gz",
+      "min_mcharbor": "2026.12.03-rc.1",
+      "signature": "djQFEOFfx1W6ehSKkCw1Eka9ffxwsw08X7SbI1iLp0iI4xGFGNSb4I1LfHDlKWWlBmPT12wRYQ5+dSYQmQ5+AQ==",
+      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-sharepoint-online-2026.12.01-rc.1.tar.gz.spdx.json",
+      "sbom_signature": "C0xLGz8xy/hwvuTcq34MWLa5DkvYy6+4q6ukUsAIZoyLR5HRBc6JkWiITfF0EPWvmijwElRhxo7i4AuWjfDUBQ=="
+    }
   ]
 }

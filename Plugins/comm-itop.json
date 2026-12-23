@@ -17,5 +17,16 @@
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-itop-2026.11.01.tar.gz.spdx.json",
       "sbom_signature": "Js5vbThAkla4bMCJqj9/SA7ECaXlxIQThxTYMCuVI1EbwNqTkPApM2gLCzCdDZKWzFPG/ouFp7JQ4evZs2pnDA=="
     }
+  ],
+  "prerelease_versions": [
+    {
+      "version": "2026.12.01-rc.1",
+      "build": "202612230605",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-itop-2026.12.01-rc.1.tar.gz",
+      "min_mcharbor": "2026.12.03-rc.1",
+      "signature": "lNfyPxoElkMBi7KyDSQ8cLmZKnkGzH2hK6Pj69hBKyg2U9F98n+uwJ9Yxd+zJY6dh48KFgIVLCdYu5xQgVmLAw==",
+      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-itop-2026.12.01-rc.1.tar.gz.spdx.json",
+      "sbom_signature": "kdeN3RMSeGDcRtzWssWM+bDFQmylb9v2URRzK1KPSs8SY9SvQqzZT3AVdtbbaR/hWvcwV5EANJQSZtH5M7mDCQ=="
+    }
   ]
 }

@@ -17,5 +17,16 @@
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/identity-google-2026.11.01.tar.gz.spdx.json",
       "sbom_signature": "m6UDBiBtospxozVMTj/JP2rBfZdn9CGArZWWAJUoATfUDeuuf+piRASrpsySpBb+9tABIcme/cCqMluiBREsAA=="
     }
+  ],
+  "prerelease_versions": [
+    {
+      "version": "2026.12.01-rc.1",
+      "build": "202612230615",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/identity-google-2026.12.01-rc.1.tar.gz",
+      "min_mcharbor": "2026.12.03-rc.1",
+      "signature": "/oJ0kgFOQakG4URJcvXWDHroTSeI9zcJF1KViQGc2zS0AYWeZhS8ZF8G62xs0hh+gZR/WvdKVr1ytCbeivQ9Dg==",
+      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/identity-google-2026.12.01-rc.1.tar.gz.spdx.json",
+      "sbom_signature": "7Bv+EpwMcuK6A90OGzao8fnPAiUXSTOJQVUkJAjI3Sw2gcNmFPe9lwpC9Ao+hwu3yN2JbZKWPgAm7QILxzR3BQ=="
+    }
   ]
 }

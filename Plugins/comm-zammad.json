@@ -17,5 +17,16 @@
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-zammad-2026.11.01.tar.gz.spdx.json",
       "sbom_signature": "VyggRFzPWFO1QY+jBW8SmZBjGKB9Z+3Qf8SzYzNzu3+lOONOjcatbbkVnsKrZhWNsfHIUnhAlw5Ekgd+jZ/BAA=="
     }
+  ],
+  "prerelease_versions": [
+    {
+      "version": "2026.12.01-rc.1",
+      "build": "202612230613",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-zammad-2026.12.01-rc.1.tar.gz",
+      "min_mcharbor": "2026.12.03-rc.1",
+      "signature": "vbBTXNJOQh2K3B/eha722BHt+FdgQKlZJXg8SupfRZiz7bUBpYfl0zY6rKdad3LCPQeSkHUHNCW+st6R9JisBA==",
+      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-zammad-2026.12.01-rc.1.tar.gz.spdx.json",
+      "sbom_signature": "ui0aiKeMYSvI1fstzjVwinqLW6EwXKZDmpHwxP2Qce2bOfFYNNudNjL6JgQoxjY8JPv1qO91LBXyVWsfBOl0BA=="
+    }
   ]
 }

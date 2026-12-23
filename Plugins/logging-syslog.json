@@ -17,5 +17,16 @@
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/logging-syslog-2026.11.01.tar.gz.spdx.json",
       "sbom_signature": "x9gG6xl4+eRX5kR4mgDTng5VC+otzBcYon3UTXGf6TgmKzeYBLHBILAxWgWWXF2Dttquh7uHye2PKoszPcGeBg=="
     }
+  ],
+  "prerelease_versions": [
+    {
+      "version": "2026.12.01-rc.1",
+      "build": "202612230619",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/logging-syslog-2026.12.01-rc.1.tar.gz",
+      "min_mcharbor": "2026.12.03-rc.1",
+      "signature": "tDjEtZg2YWeGTImmI7FnM0W0NW2y8Rj7wXQxHWUO29sEzi3SoOWr2KjNtGhvxgrsLI1KEBMlvW9p/ttWK+piAQ==",
+      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/logging-syslog-2026.12.01-rc.1.tar.gz.spdx.json",
+      "sbom_signature": "ZcvgW/HBuEbv2OVVynDd/3y2RCzlSEY2ShqdtVNOaQ/MUbdbaUl3h8VJ05/wgVSWRyFAG5gM/kHJ0DWzsAzJDQ=="
+    }
   ]
 }

@@ -17,5 +17,16 @@
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/snapshot-synology-2026.11.01.tar.gz.spdx.json",
       "sbom_signature": "vGehGyrL1JbLdEIAzy39V7ZnMtc5YYMW69VMiB5Nxc6y43cDbVB0LtfKCIzqL9xTDG1SofQR8MLeaO4aU6RzCg=="
     }
+  ],
+  "prerelease_versions": [
+    {
+      "version": "2026.12.01-rc.1",
+      "build": "202612230625",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/snapshot-synology-2026.12.01-rc.1.tar.gz",
+      "min_mcharbor": "2026.12.03-rc.1",
+      "signature": "3p1ZqEG6LYDBWi+G4+cKZLHOq31ttTBBhPIErP6AK80eoL9TkZuj0raNJBRM8HJL3RzaZtQux45ibATxH/prCA==",
+      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/snapshot-synology-2026.12.01-rc.1.tar.gz.spdx.json",
+      "sbom_signature": "x8fzMO300AcSBlxJiytKTe/rE/JW6o/OIyHZ4niKnGnu0Z0cm44Tf8L5WV0a+YMy4zyC6eMY6Ydiy6YXqRQmCw=="
+    }
   ]
 }

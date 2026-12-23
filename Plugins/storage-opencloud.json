@@ -17,5 +17,16 @@
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-opencloud-2026.11.01.tar.gz.spdx.json",
       "sbom_signature": "1cGhgk/FcfqByPLfHREw4r1GZMgtH4XabRFzZBl+SxUcLFUDxP/LJ/Z7gq3Ic+y9OcdOm6e4fctfPL8PCW6NAA=="
     }
+  ],
+  "prerelease_versions": [
+    {
+      "version": "2026.12.01-rc.1",
+      "build": "202612230631",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-opencloud-2026.12.01-rc.1.tar.gz",
+      "min_mcharbor": "2026.12.03-rc.1",
+      "signature": "vVO2ZhyN63E5ZNO0+/B4TwLzjff99sLYddiaRsmC16Pi13t8Vk/Xjop4osenrRt7GSZ29bu2Fuvqck4e/2OMCw==",
+      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-opencloud-2026.12.01-rc.1.tar.gz.spdx.json",
+      "sbom_signature": "0o/Ky5BoJoBqtyigAtyRr7Lj/clp2BkL6K3XdRkGC2VFQZSCfP9aJvNcTjh2+pSFvumFLDi8OS5gz6A5kDEGCw=="
+    }
   ]
 }

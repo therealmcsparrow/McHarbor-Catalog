@@ -17,5 +17,16 @@
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-fireworks-2026.11.01.tar.gz.spdx.json",
       "sbom_signature": "Re1pRrPsCBqShMuqHvayHcTi2cvCItnvy5OwVa7lnl4hfYEgfjN0Gmmh4vqa82Tf4oi47Uz7wCKp7Rvscff6BQ=="
     }
+  ],
+  "prerelease_versions": [
+    {
+      "version": "2026.12.01-rc.1",
+      "build": "202612230552",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-fireworks-2026.12.01-rc.1.tar.gz",
+      "min_mcharbor": "2026.12.03-rc.1",
+      "signature": "6INjQ/zsOXM6zGfwIZBZlZqCL8LYxmzCZ/FGWG5L42IRpQDFVRYtQebmRoW3LkezJha0JtamgBXIhGd8KR4sDA==",
+      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-fireworks-2026.12.01-rc.1.tar.gz.spdx.json",
+      "sbom_signature": "TK0WseXDLgYpc1g3BDQn+fno56zTCNOQt4Szl69xd6Kfce3w4hNPVL0Z1APxY+XQJ4CIEQuclV4xV5kppvYUBQ=="
+    }
   ]
 }

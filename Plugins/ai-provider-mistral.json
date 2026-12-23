@@ -17,5 +17,16 @@
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-mistral-2026.11.01.tar.gz.spdx.json",
       "sbom_signature": "4XdJwjB/GL3CR09VwNZuXSzYpU/FHrGKviE/QJY7AkXGELcwQnLZxxxmcwqJMuE/AACPgi7Zu7yj23zYtIlEDQ=="
     }
+  ],
+  "prerelease_versions": [
+    {
+      "version": "2026.12.01-rc.1",
+      "build": "202612230556",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-mistral-2026.12.01-rc.1.tar.gz",
+      "min_mcharbor": "2026.12.03-rc.1",
+      "signature": "qABKrVE/4ZOad9i2e8erwr0voZMSOmHJbBHE13aeRB6LEE4YZChmscufgIjEjZrAzsXUuTiqv+QNLCab285mBQ==",
+      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-mistral-2026.12.01-rc.1.tar.gz.spdx.json",
+      "sbom_signature": "S+3Rl8ADU2YGY6g5m0NVPV9A1MivDFrPjDrrQcZAGiG73djv8XIQwsGqGYsoMNpnUG1hqjgvXFUfudOj+npwDg=="
+    }
   ]
 }

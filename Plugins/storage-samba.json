@@ -17,5 +17,16 @@
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-samba-2026.11.01.tar.gz.spdx.json",
       "sbom_signature": "mrCAcwIp8NH0Nprmkw7lxCMFp97P/IR7gRkgYLVa3p0noqMQGdXZCuBoGQL9D05JrtcntfvEGOjqE2C69NTxCg=="
     }
+  ],
+  "prerelease_versions": [
+    {
+      "version": "2026.12.01-rc.1",
+      "build": "202612230632",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-samba-2026.12.01-rc.1.tar.gz",
+      "min_mcharbor": "2026.12.03-rc.1",
+      "signature": "d/HsuBrdQnA5MraErJbIiPXeh90rG/jxgwPO5dIrLFKSU9J2QiszXL4VWETz/QENPvjqYZT/lYmuN6A5+azKDw==",
+      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-samba-2026.12.01-rc.1.tar.gz.spdx.json",
+      "sbom_signature": "84bs/ILX/K44HkPEhJGHQzXNP5br7T3+9i4Kz5jCj1EtosYfIh55hj9RHQ9u3MaJtESCFLLo/FOjQcAe35iYCg=="
+    }
   ]
 }

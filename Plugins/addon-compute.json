@@ -17,5 +17,16 @@
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-compute-2026.12.03.tar.gz.spdx.json",
       "sbom_signature": "gCkbvbmqP01xZPtezujAzwAqzJ2PDS3AR1hIeOd9TBI96PvBVck1k3l37ufEx9bQurrXi2s2AUvuKWQYwfbtBQ=="
     }
+  ],
+  "prerelease_versions": [
+    {
+      "version": "2026.12.05-rc.1",
+      "build": "202612230536",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-compute-2026.12.05-rc.1.tar.gz",
+      "min_mcharbor": "2026.12.03-rc.1",
+      "signature": "bNtbkJHUVGwx0tIjrhuGy+8hwTeCykF1j5kz79FIz7Ku67tL0BgMFB94q+bxrK+dJ4qKke7HLJC6+zQpDAX8Dg==",
+      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-compute-2026.12.05-rc.1.tar.gz.spdx.json",
+      "sbom_signature": "nCIsOrJ4lXYO3nA16706S5Gz0ViWSNBFRIofnw5c3w/tl1yjRrBiOC7uzkORHe1mh6l9zZQ5LUiEhPc86MByCw=="
+    }
   ]
 }

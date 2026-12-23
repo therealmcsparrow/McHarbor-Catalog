@@ -17,5 +17,16 @@
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-teams-2026.11.01.tar.gz.spdx.json",
       "sbom_signature": "R/g5yvk+oGcpFGN5Q/wLHj9PUx6xouuuGOc6OY/++sL9RyDMxjOHkKTjFt5w8zdsST1jySF4YLXYIY6YA5ZWCQ=="
     }
+  ],
+  "prerelease_versions": [
+    {
+      "version": "2026.12.01-rc.1",
+      "build": "202612230611",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-teams-2026.12.01-rc.1.tar.gz",
+      "min_mcharbor": "2026.12.03-rc.1",
+      "signature": "bP8NAGxy/Ry7ZOfyK2K7vNlicJbMPKb/FrtFcHcjP/OQGyE3+FlNLtm1xUHCfmX8NuUAIJ8bzcYdVvZ4A5NDBg==",
+      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-teams-2026.12.01-rc.1.tar.gz.spdx.json",
+      "sbom_signature": "0v1bOITUyZvrv/GU0DNc9SfwYEp4MqiHyse3yoHD+PexQN4w9+lzpxNQMWHVggaFMGRMz87vUMaZ9dunWM7aBg=="
+    }
   ]
 }

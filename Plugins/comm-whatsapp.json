@@ -17,5 +17,16 @@
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-whatsapp-2026.11.01.tar.gz.spdx.json",
       "sbom_signature": "aGJq6Mtw0lamlxINtpjcT+K3GaOTohIez6jCKjMmiPZsI5197ZW+3Irb1RbvEJEAPy/7SeZIGzcuE2J3kosXAw=="
     }
+  ],
+  "prerelease_versions": [
+    {
+      "version": "2026.12.01-rc.1",
+      "build": "202612230613",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-whatsapp-2026.12.01-rc.1.tar.gz",
+      "min_mcharbor": "2026.12.03-rc.1",
+      "signature": "CIECtOH4z2nEk2IduB9O8mrOTyuxIzqeGRUNh3vPEfH3/B/cZoJd3pzSh7jT/8E6Z+pjxvd6Wi6gfx8aTSQOCw==",
+      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-whatsapp-2026.12.01-rc.1.tar.gz.spdx.json",
+      "sbom_signature": "1LFyUYZ6QULppFQhRzDg+TIUftZ2oJ15dMlfgYxLgF8jtCunQCHfR9OfBlSeBtyMs9FAcIbHUQNkIFJdOjDBAg=="
+    }
   ]
 }
