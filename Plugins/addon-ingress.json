@@ -8,12 +8,22 @@
   "versions": [
     {
       "version": "2026.12.05",
-      "build": "202612231430",
+      "build": "202612240604",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-ingress-2026.12.05.tar.gz",
       "min_mcharbor": "2026.12.03",
-      "signature": "xSWrUO1JjXdH67h3QqBg/KkWtkNOiQQe4ymYuQ87BIuFi/a6u75OmeAVVMlNVJLdY0z4T87zMpAiEvb9hyEOAg==",
+      "signature": "Cm0F6Xbvp1VvFhygOk/JJbSQgT7W2N5lEBbxOILViBa6IeRBb792hLosaaE02OruvQcMXyrFp8migReHTvPJDw==",
+      "platform": "linux/amd64",
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-ingress-2026.12.05.tar.gz.spdx.json",
-      "sbom_signature": "cTfYhlO4lqFY6f9/v9U1IODSj2IvF4KlY9UJuGwJEFoG+mvBqXqaTDw+VUODTyPh0sT5EETm7mwYZEEIYdSFBQ=="
+      "sbom_signature": "CDPrGOkMy0LV1RtF+OQHGoBLbsOpoj0bSALdXzQqh5Tr2eVNB5XULY3RO5m0ITJltPL1TG7ogsWIfbZSf33OBA==",
+      "platforms": {
+        "linux/arm64": {
+          "build": "202612240600",
+          "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-ingress-2026.12.05-linux-arm64.tar.gz",
+          "signature": "CWDpFz9b2zkAvxCXRGIyEIZJkvuQgHvBK+2AQROdug41qmEvbhgrKpy21NOnvIxWfqXlQGjFY+xT42oGqhQQAQ==",
+          "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-ingress-2026.12.05-linux-arm64.tar.gz.spdx.json",
+          "sbom_signature": "l8ERf6YFV24GpZnYq1NeMMzVx92E/ukAKItkJk5rGB66iPWaPZYnfzsC4nlW6ooH0D/yDgXgqr5dJZcOBEuOAw=="
+        }
+      }
     }
   ]
 }

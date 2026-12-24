@@ -10,12 +10,22 @@
   "versions": [
     {
       "version": "2026.12.01",
-      "build": "202612231449",
+      "build": "202612240608",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/identity-entra-id-2026.12.01.tar.gz",
       "min_mcharbor": "2026.12.03",
-      "signature": "gaRrP5p1vlhJMnXl+b7bHLA38qc7MFzbwDD3R+cp0N+ozPYR64UAhNjwZzfsbK023SFAFZnPGGLu9VrqNHO5AQ==",
+      "signature": "blr1ouU73384v34JfWn6XvhQgIVAyr1bYz1FFSlOT0R5w3eMKBTKmbPnLKS6j61IMWBILuyxBWOX5ZAg3/53Ag==",
+      "platform": "linux/amd64",
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/identity-entra-id-2026.12.01.tar.gz.spdx.json",
-      "sbom_signature": "HgqN6LqFrH8g6HbJ5FBRN9rmjFBiE/ZsY12wPtSzQkXSHF7gYCi0Qa52LEove++YF79Jd2BMw7f6gf092NVPBg=="
+      "sbom_signature": "qogVd6M29STtrdZj9EG9FIuqvfSxlHVIRZYNqIUaRD+c95nQjqMJhN/huKfQ0sFDR2Ka+ujRWNJnBntJfnBQDA==",
+      "platforms": {
+        "linux/arm64": {
+          "build": "202612240604",
+          "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/identity-entra-id-2026.12.01-linux-arm64.tar.gz",
+          "signature": "ZjtcBjwSgDpLyPfw3iE3vI+ARPnRHccMWLkpsNmP6BwkcXc6e/SdUqNcz6fDj/AaGPSVS45d13+y9UjU1cIXBg==",
+          "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/identity-entra-id-2026.12.01-linux-arm64.tar.gz.spdx.json",
+          "sbom_signature": "UisIlvX3swU56Hdw8FpTRtUHhGx3NfYFHvT8TVK7IfexZT+GUT/rL/atlYgHK2ugI50RmkIKaYVzOeyp98TLCQ=="
+        }
+      }
     }
   ]
 }

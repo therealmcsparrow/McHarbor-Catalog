@@ -10,12 +10,22 @@
   "versions": [
     {
       "version": "2026.12.01",
-      "build": "202612231437",
+      "build": "202612240605",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-anthropic-2026.12.01.tar.gz",
       "min_mcharbor": "2026.12.03",
-      "signature": "2OYc4ImwXIisogBAlWeLSW6vriXiCTQHsH6euD4fRHd8BNzEIixhtIFSFfjhBjsyHBzFOROsm4oF3Kr7OfkJBQ==",
+      "signature": "/mTRHHQXSbvqRL/KRbYSZ4L9HEkMR1slzFMPWl0NMbzLbDrtoi/jWxudha2HzQXBB15hjklj6oZC8xEkdU5MCQ==",
+      "platform": "linux/amd64",
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-anthropic-2026.12.01.tar.gz.spdx.json",
-      "sbom_signature": "sJkXNhznbISoRRDuLRcAD3eUrbDjpt4p56dpx5sdgs7cki9sX1BSGTtwLIVrNJD0M0k0B8a0K3IPFETHRgTJAw=="
+      "sbom_signature": "9vpUrdkg+DJxyjsym5ETQKH0AM6tIxYu1FkALYxJuHdKt0yDQgTnVo4mfC05uHJGM0D42nwoxPbjKmKyLMOqAg==",
+      "platforms": {
+        "linux/arm64": {
+          "build": "202612240602",
+          "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-anthropic-2026.12.01-linux-arm64.tar.gz",
+          "signature": "HLNl0e1YL8JQwW8cVFGX34oBe3b8cNx+l1um/3rmOOVi5jMgdUvy0vBVBFmveX4i83OMyxmY/UuVlkBUi7NADw==",
+          "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-anthropic-2026.12.01-linux-arm64.tar.gz.spdx.json",
+          "sbom_signature": "EUvHKoRBZf1QtQxq5Qq1hC/d6/MMoUJZORsLzKxBe0rs0ByZkAc26AeDahj0FxDZP0G5qDbA+84JEUjlowT5Aw=="
+        }
+      }
     }
   ]
 }

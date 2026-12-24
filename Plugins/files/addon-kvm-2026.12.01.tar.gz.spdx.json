@@ -3,14 +3,14 @@
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
   "name": "addon-kvm-2026.12.01.tar.gz",
-  "documentNamespace": "https://anchore.com/syft/dir/scan-5671ccb3-4abb-4ad3-8eb2-73aea685efbb",
+  "documentNamespace": "https://anchore.com/syft/dir/scan-4a8ee570-9817-46f1-8392-4ea803790c5c",
   "creationInfo": {
     "licenseListVersion": "3.29",
     "creators": [
       "Organization: Anchore, Inc",
       "Tool: syft-1.57.2"
     ],
-    "created": "2026-12-23T14:33:20Z"
+    "created": "2026-12-24T06:04:27Z"
   },
   "packages": [
     {
@@ -23,7 +23,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "46920b159ac5e04bb425b0dd9396b1a0dab3616b4f190f77cc94e93041e33c78"
+          "checksumValue": "ef33fbfc3275623a8565691504d42af15f8464b81a8c96ce8f0654689bec3e9d"
         }
       ],
       "licenseConcluded": "NOASSERTION",

@@ -3,14 +3,14 @@
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
   "name": "addon-swarm-2026.12.04.tar.gz",
-  "documentNamespace": "https://anchore.com/syft/dir/scan-90737544-ea9b-45b0-8d2c-c3ac0cdec387",
+  "documentNamespace": "https://anchore.com/syft/dir/scan-cfa9b06a-1edd-49f4-afed-7a97505aad9b",
   "creationInfo": {
     "licenseListVersion": "3.29",
     "creators": [
       "Organization: Anchore, Inc",
       "Tool: syft-1.57.2"
     ],
-    "created": "2026-12-23T14:37:56Z"
+    "created": "2026-12-24T06:04:44Z"
   },
   "packages": [
     {
@@ -23,7 +23,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "0d62c3ead29066b817104c9d7de1c06af729e59ec98c0c636fc4740aee4f83e9"
+          "checksumValue": "995755dbdda5a9a8bd5d2403445094290fdb4bd063372a97f7869d4409353e07"
         }
       ],
       "licenseConcluded": "NOASSERTION",

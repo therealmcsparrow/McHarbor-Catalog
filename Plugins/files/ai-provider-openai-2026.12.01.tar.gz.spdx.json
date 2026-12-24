@@ -3,14 +3,14 @@
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
   "name": "ai-provider-openai-2026.12.01.tar.gz",
-  "documentNamespace": "https://anchore.com/syft/dir/scan-23a1f60c-d6af-4386-ab22-bfa53cefdb9b",
+  "documentNamespace": "https://anchore.com/syft/dir/scan-8f7d2fc8-f282-4b46-bda2-4899c0dd4b63",
   "creationInfo": {
     "licenseListVersion": "3.29",
     "creators": [
       "Organization: Anchore, Inc",
       "Tool: syft-1.57.2"
     ],
-    "created": "2026-12-23T14:41:27Z"
+    "created": "2026-12-24T06:06:51Z"
   },
   "packages": [
     {
@@ -23,7 +23,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "333eace991d00fc0f72d23355b11cf341430b7ed2c212371158822115a521ffb"
+          "checksumValue": "ef7a3e98af9c6ad1d429a1f996937a86d771dc6c0f4d7812a2a3eee46e545b4a"
         }
       ],
       "licenseConcluded": "NOASSERTION",

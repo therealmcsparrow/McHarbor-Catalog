@@ -10,12 +10,22 @@
   "versions": [
     {
       "version": "2026.12.01",
-      "build": "202612231456",
+      "build": "202612240609",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-google-drive-2026.12.01.tar.gz",
       "min_mcharbor": "2026.12.03",
-      "signature": "2dLnFagLEymm4akBp2awwDA5P1JD0LjpSJWMTpwn/FCA69v8/I9U9x6pbXdeWMn0pnDjXlpMPASUMmJe6C23Bg==",
+      "signature": "fgzpqvKfgbdAB64GAXWlJ/QQoySZnYv7BUG2sbiH/NLUZgvVsR7r3jy7S8TrqCp6J9rdJniuu8zVbQpC4g6KBA==",
+      "platform": "linux/amd64",
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-google-drive-2026.12.01.tar.gz.spdx.json",
-      "sbom_signature": "vSSu6iELQiNAt0NJZS5WDv14iXV/7DAQsfMqjNuVRjaJfD1NlBu1yg4OZ+IGw22Z+Vo4WQ/NDT0I1Y2OCYARCQ=="
+      "sbom_signature": "s35uzJI1R/exawEsxrw6VNEkntPH/UQX08ckt4WBXOd2XL2CQpStdlUfi3/UX9RakgtA7vvtaioBptQFNVnQAg==",
+      "platforms": {
+        "linux/arm64": {
+          "build": "202612240605",
+          "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-google-drive-2026.12.01-linux-arm64.tar.gz",
+          "signature": "HTXDpguazP12YwgzMxD7Tk30tINRFSOMOFOe3MphexCIhIS/h97eJy61nlDnwpuPj+DFtAIGtkwYX7cPe8tSBA==",
+          "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-google-drive-2026.12.01-linux-arm64.tar.gz.spdx.json",
+          "sbom_signature": "+opFJXStHvCHDibibUU4uW9b+jDieYFdEDearDeKPejBvuR2XSCxqnFnuLe5os15QJWxqdfEfeR5vreQ5LLHAA=="
+        }
+      }
     }
   ]
 }

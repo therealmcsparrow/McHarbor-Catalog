@@ -10,12 +10,22 @@
   "versions": [
     {
       "version": "2026.12.01",
-      "build": "202612231459",
+      "build": "202612240611",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-sharepoint-online-2026.12.01.tar.gz",
       "min_mcharbor": "2026.12.03",
-      "signature": "idtgwHOf9rkgj5WB4PslWf6nirY3cUd8ZjjM9zxWNBYP5cqSO/hSirj82KJsF/9e+yL2qjCdfnXQmqsGXMraDQ==",
+      "signature": "mAJHNvd3SsPqpRn5mac7t4lbcwUEK10V6DCkFqAGqdFZwAzIbZ2HEfEjR0Yox4JBxmThQBa0EJg01DZLlHt1Dw==",
+      "platform": "linux/amd64",
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-sharepoint-online-2026.12.01.tar.gz.spdx.json",
-      "sbom_signature": "Xjkk25b5z9PPCjfvaTBYj9KSU/Ne1xxxg1uhBrG3AaJQ9krj+VxNXYvWZor4Ih9UPzyfq/ogmojYDatHPqMSDQ=="
+      "sbom_signature": "MajGYnL5z7FlsiSD5c+mKtSBAAflniXfaJDwGLytaajuWUvZ8s/fIRBI82t9xVF/kZi9fIfeC8oJ9moFpMbRCw==",
+      "platforms": {
+        "linux/arm64": {
+          "build": "202612240605",
+          "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-sharepoint-online-2026.12.01-linux-arm64.tar.gz",
+          "signature": "/MCTWZHOMcHI58J/xYIMu/ek932xR7t56Kywk78UV3JoVPrOjqzZFtyyuOGzburWfElx2MY12rfmkD4pr8B+BQ==",
+          "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-sharepoint-online-2026.12.01-linux-arm64.tar.gz.spdx.json",
+          "sbom_signature": "rbMA1aBMOXrf/H4t8tg+IZ5rTX+MaJB5zVl7Ha4WjZAo2p4IybgsrDl8P32XHZkRO89Vo8tZUVNlTXLBfsYBBg=="
+        }
+      }
     }
   ]
 }

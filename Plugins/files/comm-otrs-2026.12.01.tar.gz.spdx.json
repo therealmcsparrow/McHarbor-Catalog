@@ -3,14 +3,14 @@
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
   "name": "comm-otrs-2026.12.01.tar.gz",
-  "documentNamespace": "https://anchore.com/syft/dir/scan-15895524-f62a-4866-8bd4-f4160f43b16d",
+  "documentNamespace": "https://anchore.com/syft/dir/scan-aa2c1b7b-a1d7-4515-bf78-98ab7eea5e58",
   "creationInfo": {
     "licenseListVersion": "3.29",
     "creators": [
       "Organization: Anchore, Inc",
       "Tool: syft-1.57.2"
     ],
-    "created": "2026-12-23T14:47:32Z"
+    "created": "2026-12-24T06:08:36Z"
   },
   "packages": [
     {
@@ -23,7 +23,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "74a4365af881fc448888e59bae0235e3179c358c3d34e080a2f1c0bdc06a40de"
+          "checksumValue": "5babef1c0af5855cd19fe8a6314a35e75b04bccc672a2f4b3e0d826719d004de"
         }
       ],
       "licenseConcluded": "NOASSERTION",

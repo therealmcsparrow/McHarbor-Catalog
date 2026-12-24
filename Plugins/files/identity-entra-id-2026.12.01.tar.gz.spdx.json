@@ -3,14 +3,14 @@
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
   "name": "identity-entra-id-2026.12.01.tar.gz",
-  "documentNamespace": "https://anchore.com/syft/dir/scan-e8ff0b70-e545-47ff-83ea-740fb24e9210",
+  "documentNamespace": "https://anchore.com/syft/dir/scan-437edab4-91ea-4f91-8449-cec171ca0c8d",
   "creationInfo": {
     "licenseListVersion": "3.29",
     "creators": [
       "Organization: Anchore, Inc",
       "Tool: syft-1.57.2"
     ],
-    "created": "2026-12-23T14:49:59Z"
+    "created": "2026-12-24T06:08:50Z"
   },
   "packages": [
     {
@@ -23,7 +23,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "a041fd115d904b7c65bf7be61db3f58967ca177e5566796eb7c63e8deec9553a"
+          "checksumValue": "84ff3181ed5e1b3681f9e4d91f587db82baeb5a1d4083b9504b6fddc4c9f747f"
         }
       ],
       "licenseConcluded": "NOASSERTION",
@@ -669,7 +669,7 @@
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": true,
       "packageVerificationCode": {
-        "packageVerificationCodeValue": "496189aff8c14cd15592d2442ec2966532d4db0f"
+        "packageVerificationCodeValue": "5fcc52e6be2e29895f0c053dc09f46d378944e70"
       },
       "licenseConcluded": "NOASSERTION",
       "licenseDeclared": "NOASSERTION",
@@ -688,11 +688,11 @@
       "checksums": [
         {
           "algorithm": "SHA1",
-          "checksumValue": "675cc361c74c4718886e41cde339531ea1bef19a"
+          "checksumValue": "822cc8e532fa964d1e91e1279527f33606d5fca1"
         },
         {
           "algorithm": "SHA256",
-          "checksumValue": "08bc7c8aad93eed31b6657b7c2be42b1f5835134bf7fe08214e1c7ab1bcaffaa"
+          "checksumValue": "35c31097cfa9ca62c153467a79a7a580a2ad1ea20ae8f8f1bcb69cd57ba6e65f"
         }
       ],
       "licenseConcluded": "NOASSERTION",

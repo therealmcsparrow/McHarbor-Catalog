@@ -3,14 +3,14 @@
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
   "name": "addon-kubernetes-2026.12.03.tar.gz",
-  "documentNamespace": "https://anchore.com/syft/dir/scan-e1863dcc-5318-41d4-8e4b-9362e5fe7036",
+  "documentNamespace": "https://anchore.com/syft/dir/scan-d9ee785c-80e9-435e-a2eb-d636b2ff976f",
   "creationInfo": {
     "licenseListVersion": "3.29",
     "creators": [
       "Organization: Anchore, Inc",
       "Tool: syft-1.57.2"
     ],
-    "created": "2026-12-23T14:34:36Z"
+    "created": "2026-12-24T06:04:44Z"
   },
   "packages": [
     {
@@ -23,7 +23,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "236c2d606d3ca7e798312ef44ed8bd33648884b6e86267f9b9e7fee4469488a3"
+          "checksumValue": "d32da9adebe5f7cd91763f0302841fc7ce3e39cdf02e4db04cacbfe405070abb"
         }
       ],
       "licenseConcluded": "NOASSERTION",

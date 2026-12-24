@@ -10,12 +10,22 @@
   "versions": [
     {
       "version": "2026.12.01",
-      "build": "202612231451",
+      "build": "202612240608",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/scanner-clair-2026.12.01.tar.gz",
       "min_mcharbor": "2026.12.03",
-      "signature": "mBTvCUUwX3V6EVbHUhfAezBoLNmC92qScmgw7qaQNiwzA8kJNA4Bh+Hn+ZTb/6+aHt3oKr1hJ3Sph1diY2zhDw==",
+      "signature": "NVsVttyvdV5UgRskfmPrQSVpBNaIbNUEDla8hnH23YEvaf2j0htB//6AQdme5FqA6fcSKdmTfud+ScfMAlEXAw==",
+      "platform": "linux/amd64",
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/scanner-clair-2026.12.01.tar.gz.spdx.json",
-      "sbom_signature": "Tmc7xESaI7MFwusiTKDAbpw2Fqe8pRgdTqPtbOc3eV6PwYJN4Sn7tWOvEor8vWl424oogqFMacN2rnJ7cSZYAA=="
+      "sbom_signature": "NZyvTb606F+RjmMe3KPKf2oMjqlV4g0lp+77vhFJKZrs4kqs8yWlw9Ec/CsSJBfmtae/v9AjSsO3Q1mprF7kDw==",
+      "platforms": {
+        "linux/arm64": {
+          "build": "202612240605",
+          "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/scanner-clair-2026.12.01-linux-arm64.tar.gz",
+          "signature": "NFLsUalGsuOIG8SUYantIDHcoKO0FVWR59Cij+ZHmfTT7If11iD6RIRicaYpdMYSohUK+tiAjz2L52+DWYGRCQ==",
+          "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/scanner-clair-2026.12.01-linux-arm64.tar.gz.spdx.json",
+          "sbom_signature": "XSDmiLrtcfvxfF+lOm8rhl5nKQ4gQ/CfE5HcZvwhpZBRRQcOGLOjPQl1WOeOvdE9HtLJV2Gj5h1o7lulEiBzAg=="
+        }
+      }
     }
   ]
 }

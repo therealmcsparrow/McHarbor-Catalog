@@ -10,12 +10,22 @@
   "versions": [
     {
       "version": "2026.12.01",
-      "build": "202612231441",
+      "build": "202612240605",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-openrouter-2026.12.01.tar.gz",
       "min_mcharbor": "2026.12.03",
-      "signature": "ofxw37Xb98jahB1DisVL6V+TSX0LqfTm5I3ZfL8ciX1eHeCQCnyYdG7fl3/F1mlfcNk6dkZxGjOctWvSY4I0Bw==",
+      "signature": "ktI7irtdhJvpYvnidv56Ywue3ebKoJATDiFHJYFjyJT4SKXGQXUzDt5CKKpjLjrd7/nkyF9WZANnknt5g3K/DQ==",
+      "platform": "linux/amd64",
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-openrouter-2026.12.01.tar.gz.spdx.json",
-      "sbom_signature": "/kFSt1Ff2q/PbVk+p9dR8y5kJ9khRNRhZ3e3Jt0xy7+7jludPr5TgZzy6UjICSFhKtm5+4MXQwb/HXFPZeJsAg=="
+      "sbom_signature": "n9/OMjyK016cAPzsJ0F3je+V1EL2ILWS9Bp3ZLQkM6mOdFTDVw4Cj4auQseOr5qMlYh1FV5F8pCDc86vxaB5Dg==",
+      "platforms": {
+        "linux/arm64": {
+          "build": "202612240602",
+          "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-openrouter-2026.12.01-linux-arm64.tar.gz",
+          "signature": "cFM3e2nM74LBKUdQQYrsqjkndtB2af+XUB8wxaUfwpbmijXcL6FpruhZg6D6UXEJBGBst2t80nV2Fx4MPFFsDw==",
+          "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-openrouter-2026.12.01-linux-arm64.tar.gz.spdx.json",
+          "sbom_signature": "y0BkMal5m1IUwFQrwxdDc/rNt7ozGr+lao0oTtduHHh0oSWti7HPCuVYAPZ1Ts2d0d3uegqk/e5OyGhh75BDDg=="
+        }
+      }
     }
   ]
 }

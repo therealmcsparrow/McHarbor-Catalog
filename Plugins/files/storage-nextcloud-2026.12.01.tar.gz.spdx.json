@@ -3,14 +3,14 @@
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
   "name": "storage-nextcloud-2026.12.01.tar.gz",
-  "documentNamespace": "https://anchore.com/syft/dir/scan-33ff1d61-c446-4f22-9477-710c6c9f44dd",
+  "documentNamespace": "https://anchore.com/syft/dir/scan-8f4fa22e-6bdf-4722-bb81-d6867ae2a4ed",
   "creationInfo": {
     "licenseListVersion": "3.29",
     "creators": [
       "Organization: Anchore, Inc",
       "Tool: syft-1.57.2"
     ],
-    "created": "2026-12-23T14:57:24Z"
+    "created": "2026-12-24T06:11:13Z"
   },
   "packages": [
     {
@@ -23,7 +23,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "62ec80bb359d0a449a20878f4bad598100a83babf5c54daf97e6318dff075c8a"
+          "checksumValue": "e14018bf17f1c5e667aa11cd764f7215d264a63103515bc8dc4e645d42750913"
         }
       ],
       "licenseConcluded": "NOASSERTION",

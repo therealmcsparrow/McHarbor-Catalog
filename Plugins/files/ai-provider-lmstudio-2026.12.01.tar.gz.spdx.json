@@ -3,14 +3,14 @@
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
   "name": "ai-provider-lmstudio-2026.12.01.tar.gz",
-  "documentNamespace": "https://anchore.com/syft/dir/scan-af896d21-1e96-4747-8e5b-25304e413dbd",
+  "documentNamespace": "https://anchore.com/syft/dir/scan-61683588-e4c9-4ad9-a732-4f4ac462f69f",
   "creationInfo": {
     "licenseListVersion": "3.29",
     "creators": [
       "Organization: Anchore, Inc",
       "Tool: syft-1.57.2"
     ],
-    "created": "2026-12-23T14:40:14Z"
+    "created": "2026-12-24T06:05:44Z"
   },
   "packages": [
     {
@@ -23,7 +23,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "4b59f47e1849801b68ee77637ea1f7b2712d2dd7ed4ad8cc228d32abb7c43520"
+          "checksumValue": "c09cd3c9d905fdbf72f7903576193b520a4e1e5100633bf759a78a4659c765dc"
         }
       ],
       "licenseConcluded": "NOASSERTION",

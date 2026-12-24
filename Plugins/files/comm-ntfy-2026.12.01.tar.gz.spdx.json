@@ -3,14 +3,14 @@
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
   "name": "comm-ntfy-2026.12.01.tar.gz",
-  "documentNamespace": "https://anchore.com/syft/dir/scan-30e8db09-28c3-4f00-8911-9c531e44b7d2",
+  "documentNamespace": "https://anchore.com/syft/dir/scan-1803e13f-7518-4a4f-8d7e-9bd3c6e7e76c",
   "creationInfo": {
     "licenseListVersion": "3.29",
     "creators": [
       "Organization: Anchore, Inc",
       "Tool: syft-1.57.2"
     ],
-    "created": "2026-12-23T14:44:34Z"
+    "created": "2026-12-24T06:07:08Z"
   },
   "packages": [
     {
@@ -23,7 +23,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "f675f2945fbd06eb086bd603817fd8faec41b4fe449591fafb9870b206d16845"
+          "checksumValue": "5d57537d770c743da85e9f6a24d201bbc2dea2a3611c7495a87476d29605b4ac"
         }
       ],
       "licenseConcluded": "NOASSERTION",

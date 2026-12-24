@@ -1,0 +1,973 @@
+{
+  "spdxVersion": "SPDX-2.3",
+  "dataLicense": "CC0-1.0",
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "name": "storage-ftp-2026.12.01-linux-arm64.tar.gz",
+  "documentNamespace": "https://anchore.com/syft/dir/scan-6a5ead16-3a74-4bca-935d-070eb0001e3f",
+  "creationInfo": {
+    "licenseListVersion": "3.29",
+    "creators": [
+      "Organization: Anchore, Inc",
+      "Tool: syft-1.57.2"
+    ],
+    "created": "2026-12-24T06:07:45Z"
+  },
+  "packages": [
+    {
+      "SPDXID": "SPDXRef-Package-storage-ftp",
+      "name": "storage-ftp",
+      "versionInfo": "2026.12.01",
+      "packageFileName": "storage-ftp-2026.12.01-linux-arm64.tar.gz",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "6feb09dfebf1a826ff3c2f687b2e78ca4cfac28e3b0c77b88de0a170e762d3b2"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "name": "@babel/runtime",
+      "SPDXID": "SPDXRef-Package-npm--babel-runtime-79620ef974368c6e",
+      "versionInfo": "7.29.7",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@babel/runtime/-/runtime-7.29.7.tgz",
+      "filesAnalyzed": false,
+      "sourceInfo": "acquired package info from installed node module manifest file: /package-lock.json",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:\\@babel\\/runtime:\\@babel\\/runtime:7.29.7:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40babel/runtime@7.29.7"
+        }
+      ]
+    },
+    {
+      "name": "@tabler/icons",
+      "SPDXID": "SPDXRef-Package-npm--tabler-icons-c091a6e81a6a612f",
+      "versionInfo": "3.46.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@tabler/icons/-/icons-3.46.0.tgz",
+      "filesAnalyzed": false,
+      "sourceInfo": "acquired package info from installed node module manifest file: /package-lock.json",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:\\@tabler\\/icons:\\@tabler\\/icons:3.46.0:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40tabler/icons@3.46.0"
+        }
+      ]
+    },
+    {
+      "name": "@tabler/icons-react",
+      "SPDXID": "SPDXRef-Package-npm--tabler-icons-react-955eafc53dbb0256",
+      "versionInfo": "3.46.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@tabler/icons-react/-/icons-react-3.46.0.tgz",
+      "filesAnalyzed": false,
+      "sourceInfo": "acquired package info from installed node module manifest file: /package-lock.json",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:\\@tabler\\/icons-react:\\@tabler\\/icons-react:3.46.0:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:\\@tabler\\/icons-react:\\@tabler\\/icons_react:3.46.0:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:\\@tabler\\/icons_react:\\@tabler\\/icons-react:3.46.0:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:\\@tabler\\/icons_react:\\@tabler\\/icons_react:3.46.0:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:\\@tabler\\/icons:\\@tabler\\/icons-react:3.46.0:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:\\@tabler\\/icons:\\@tabler\\/icons_react:3.46.0:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40tabler/icons-react@3.46.0"
+        }
+      ]
+    },
+    {
+      "name": "github.com/jlaffaye/ftp",
+      "SPDXID": "SPDXRef-Package-go-module-github.com-jlaffaye-ftp-82d33f5966f6aa13",
+      "versionInfo": "v0.2.4",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "26a23ce437647d98fc9ed68793c5bd536482de335f88f514ef4fb0b485a695f1"
+        }
+      ],
+      "sourceInfo": "acquired package info from go module information: /backend/storage-ftp.so",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:jlaffaye:ftp:v0.2.4:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/jlaffaye/ftp@v0.2.4"
+        }
+      ]
+    },
+    {
+      "name": "github.com/therealmcsparrow/mcharbor",
+      "SPDXID": "SPDXRef-Package-go-module-github.com-therealmcsparrow-mcharbor-e04ae9391c1bbfaf",
+      "versionInfo": "UNKNOWN",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "sourceInfo": "acquired package info from go module information: /backend/storage-ftp.so",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:therealmcsparrow:mcharbor:*:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/therealmcsparrow/mcharbor"
+        }
+      ]
+    },
+    {
+      "name": "html-parse-stringify",
+      "SPDXID": "SPDXRef-Package-npm-html-parse-stringify-7954120ff224cffd",
+      "versionInfo": "3.1.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/html-parse-stringify/-/html-parse-stringify-3.1.0.tgz",
+      "filesAnalyzed": false,
+      "sourceInfo": "acquired package info from installed node module manifest file: /package-lock.json",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:html-parse-stringify:html-parse-stringify:3.1.0:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:html-parse-stringify:html_parse_stringify:3.1.0:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:html_parse_stringify:html-parse-stringify:3.1.0:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:html_parse_stringify:html_parse_stringify:3.1.0:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:html-parse:html-parse-stringify:3.1.0:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:html-parse:html_parse_stringify:3.1.0:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:html_parse:html-parse-stringify:3.1.0:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:html_parse:html_parse_stringify:3.1.0:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:html:html-parse-stringify:3.1.0:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:html:html_parse_stringify:3.1.0:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/html-parse-stringify@3.1.0"
+        }
+      ]
+    },
+    {
+      "name": "i18next",
+      "SPDXID": "SPDXRef-Package-npm-i18next-1ee326d47527680f",
+      "versionInfo": "26.7.2",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/i18next/-/i18next-26.7.2.tgz",
+      "filesAnalyzed": false,
+      "sourceInfo": "acquired package info from installed node module manifest file: /package-lock.json",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:i18next:i18next:26.7.2:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/i18next@26.7.2"
+        }
+      ]
+    },
+    {
+      "name": "mcharbor-plugin-storage-ftp-frontend",
+      "SPDXID": "SPDXRef-Package-npm-mcharbor-plugin-storage-ftp-frontend-d51e7cf3329c473e",
+      "versionInfo": "1.0.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "sourceInfo": "acquired package info from installed node module manifest file: /package-lock.json",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:mcharbor-plugin-storage-ftp-frontend:mcharbor-plugin-storage-ftp-frontend:1.0.0:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:mcharbor-plugin-storage-ftp-frontend:mcharbor_plugin_storage_ftp_frontend:1.0.0:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:mcharbor_plugin_storage_ftp_frontend:mcharbor-plugin-storage-ftp-frontend:1.0.0:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:mcharbor_plugin_storage_ftp_frontend:mcharbor_plugin_storage_ftp_frontend:1.0.0:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:mcharbor-plugin-storage-ftp:mcharbor-plugin-storage-ftp-frontend:1.0.0:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:mcharbor-plugin-storage-ftp:mcharbor_plugin_storage_ftp_frontend:1.0.0:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:mcharbor_plugin_storage_ftp:mcharbor-plugin-storage-ftp-frontend:1.0.0:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:mcharbor_plugin_storage_ftp:mcharbor_plugin_storage_ftp_frontend:1.0.0:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:mcharbor-plugin-storage:mcharbor-plugin-storage-ftp-frontend:1.0.0:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:mcharbor-plugin-storage:mcharbor_plugin_storage_ftp_frontend:1.0.0:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:mcharbor_plugin_storage:mcharbor-plugin-storage-ftp-frontend:1.0.0:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:mcharbor_plugin_storage:mcharbor_plugin_storage_ftp_frontend:1.0.0:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:mcharbor-plugin:mcharbor-plugin-storage-ftp-frontend:1.0.0:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:mcharbor-plugin:mcharbor_plugin_storage_ftp_frontend:1.0.0:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:mcharbor_plugin:mcharbor-plugin-storage-ftp-frontend:1.0.0:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:mcharbor_plugin:mcharbor_plugin_storage_ftp_frontend:1.0.0:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:mcharbor:mcharbor-plugin-storage-ftp-frontend:1.0.0:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:mcharbor:mcharbor_plugin_storage_ftp_frontend:1.0.0:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/mcharbor-plugin-storage-ftp-frontend@1.0.0"
+        }
+      ]
+    },
+    {
+      "name": "react",
+      "SPDXID": "SPDXRef-Package-npm-react-bdfc801125b4efde",
+      "versionInfo": "19.2.8",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/react/-/react-19.2.8.tgz",
+      "filesAnalyzed": false,
+      "sourceInfo": "acquired package info from installed node module manifest file: /package-lock.json",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:react:react:19.2.8:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/react@19.2.8"
+        }
+      ]
+    },
+    {
+      "name": "react-dom",
+      "SPDXID": "SPDXRef-Package-npm-react-dom-cf59ea016fd681c4",
+      "versionInfo": "19.2.8",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/react-dom/-/react-dom-19.2.8.tgz",
+      "filesAnalyzed": false,
+      "sourceInfo": "acquired package info from installed node module manifest file: /package-lock.json",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:react-dom:react-dom:19.2.8:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:react-dom:react_dom:19.2.8:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:react_dom:react-dom:19.2.8:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:react_dom:react_dom:19.2.8:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:react:react-dom:19.2.8:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:react:react_dom:19.2.8:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/react-dom@19.2.8"
+        }
+      ]
+    },
+    {
+      "name": "react-i18next",
+      "SPDXID": "SPDXRef-Package-npm-react-i18next-50e57942afc7a4c0",
+      "versionInfo": "15.7.4",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/react-i18next/-/react-i18next-15.7.4.tgz",
+      "filesAnalyzed": false,
+      "sourceInfo": "acquired package info from installed node module manifest file: /package-lock.json",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:react-i18next:react-i18next:15.7.4:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:react-i18next:react_i18next:15.7.4:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:react_i18next:react-i18next:15.7.4:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:react_i18next:react_i18next:15.7.4:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:react:react-i18next:15.7.4:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:react:react_i18next:15.7.4:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/react-i18next@15.7.4"
+        }
+      ]
+    },
+    {
+      "name": "scheduler",
+      "SPDXID": "SPDXRef-Package-npm-scheduler-1de82ca85bf9fd7b",
+      "versionInfo": "0.27.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/scheduler/-/scheduler-0.27.0.tgz",
+      "filesAnalyzed": false,
+      "sourceInfo": "acquired package info from installed node module manifest file: /package-lock.json",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:scheduler:scheduler:0.27.0:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/scheduler@0.27.0"
+        }
+      ]
+    },
+    {
+      "name": "stdlib",
+      "SPDXID": "SPDXRef-Package-go-module-stdlib-4460bf31c40b5568",
+      "versionInfo": "go1.27.5",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "sourceInfo": "acquired package info from go module information: /backend/storage-ftp.so",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:golang:go:1.27.5:-:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/stdlib@1.27.5"
+        }
+      ]
+    },
+    {
+      "name": "void-elements",
+      "SPDXID": "SPDXRef-Package-npm-void-elements-67215c2ec86fd69c",
+      "versionInfo": "3.1.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/void-elements/-/void-elements-3.1.0.tgz",
+      "filesAnalyzed": false,
+      "sourceInfo": "acquired package info from installed node module manifest file: /package-lock.json",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:void-elements:void-elements:3.1.0:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:void-elements:void_elements:3.1.0:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:void_elements:void-elements:3.1.0:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:void_elements:void_elements:3.1.0:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:void:void-elements:3.1.0:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:void:void_elements:3.1.0:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/void-elements@3.1.0"
+        }
+      ]
+    },
+    {
+      "name": "/scan",
+      "SPDXID": "SPDXRef-DocumentRoot-Directory--scan",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": true,
+      "packageVerificationCode": {
+        "packageVerificationCodeValue": "fdc1eb84a13c78adaf6061e38c764cfd7f35bfe2"
+      },
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "primaryPackagePurpose": "FILE"
+    }
+  ],
+  "files": [
+    {
+      "fileName": "backend/storage-ftp.so",
+      "SPDXID": "SPDXRef-File-backend-storage-ftp.so-9a2f41a6cd50618f",
+      "fileTypes": [
+        "APPLICATION",
+        "BINARY"
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "c941934b1e311e26f314f1838262da3b8099469f"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "eff61fdd22706830b50e02a2ee4c5e5005fa395526a5aa4cff3a9f7e98446cb5"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "fileName": "package-lock.json",
+      "SPDXID": "SPDXRef-File-package-lock.json-fd71c2238fc07657",
+      "fileTypes": [
+        "APPLICATION"
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "33d754a44c0578f09320a65148bed88ac37b2b1b"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "2651e9e5b12ee154bb4533df1aebf65d10a3ba2eb8353027c6506ccf4e12b186"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": [
+        "NOASSERTION"
+      ],
+      "copyrightText": "NOASSERTION"
+    }
+  ],
+  "relationships": [
+    {
+      "spdxElementId": "SPDXRef-DOCUMENT",
+      "relationshipType": "DESCRIBES",
+      "relatedSpdxElement": "SPDXRef-Package-storage-ftp"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-npm-scheduler-1de82ca85bf9fd7b",
+      "relatedSpdxElement": "SPDXRef-Package-npm-react-dom-cf59ea016fd681c4",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-npm-i18next-1ee326d47527680f",
+      "relatedSpdxElement": "SPDXRef-Package-npm-mcharbor-plugin-storage-ftp-frontend-d51e7cf3329c473e",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-go-module-stdlib-4460bf31c40b5568",
+      "relatedSpdxElement": "SPDXRef-Package-go-module-github.com-therealmcsparrow-mcharbor-e04ae9391c1bbfaf",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-npm-react-i18next-50e57942afc7a4c0",
+      "relatedSpdxElement": "SPDXRef-Package-npm-mcharbor-plugin-storage-ftp-frontend-d51e7cf3329c473e",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-npm-void-elements-67215c2ec86fd69c",
+      "relatedSpdxElement": "SPDXRef-Package-npm-html-parse-stringify-7954120ff224cffd",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-npm-html-parse-stringify-7954120ff224cffd",
+      "relatedSpdxElement": "SPDXRef-Package-npm-react-i18next-50e57942afc7a4c0",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-npm--babel-runtime-79620ef974368c6e",
+      "relatedSpdxElement": "SPDXRef-Package-npm-react-i18next-50e57942afc7a4c0",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-go-module-github.com-jlaffaye-ftp-82d33f5966f6aa13",
+      "relatedSpdxElement": "SPDXRef-Package-go-module-github.com-therealmcsparrow-mcharbor-e04ae9391c1bbfaf",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-npm--tabler-icons-react-955eafc53dbb0256",
+      "relatedSpdxElement": "SPDXRef-Package-npm-mcharbor-plugin-storage-ftp-frontend-d51e7cf3329c473e",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-npm-react-bdfc801125b4efde",
+      "relatedSpdxElement": "SPDXRef-Package-npm-mcharbor-plugin-storage-ftp-frontend-d51e7cf3329c473e",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-npm--tabler-icons-c091a6e81a6a612f",
+      "relatedSpdxElement": "SPDXRef-Package-npm--tabler-icons-react-955eafc53dbb0256",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-npm-react-dom-cf59ea016fd681c4",
+      "relatedSpdxElement": "SPDXRef-Package-npm-mcharbor-plugin-storage-ftp-frontend-d51e7cf3329c473e",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-npm-scheduler-1de82ca85bf9fd7b",
+      "relatedSpdxElement": "SPDXRef-File-package-lock.json-fd71c2238fc07657",
+      "relationshipType": "OTHER",
+      "comment": "evident-by: indicates the package's existence is evident by the given file"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-npm-i18next-1ee326d47527680f",
+      "relatedSpdxElement": "SPDXRef-File-package-lock.json-fd71c2238fc07657",
+      "relationshipType": "OTHER",
+      "comment": "evident-by: indicates the package's existence is evident by the given file"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-go-module-stdlib-4460bf31c40b5568",
+      "relatedSpdxElement": "SPDXRef-File-backend-storage-ftp.so-9a2f41a6cd50618f",
+      "relationshipType": "OTHER",
+      "comment": "evident-by: indicates the package's existence is evident by the given file"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-npm-react-i18next-50e57942afc7a4c0",
+      "relatedSpdxElement": "SPDXRef-File-package-lock.json-fd71c2238fc07657",
+      "relationshipType": "OTHER",
+      "comment": "evident-by: indicates the package's existence is evident by the given file"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-npm-void-elements-67215c2ec86fd69c",
+      "relatedSpdxElement": "SPDXRef-File-package-lock.json-fd71c2238fc07657",
+      "relationshipType": "OTHER",
+      "comment": "evident-by: indicates the package's existence is evident by the given file"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-npm-html-parse-stringify-7954120ff224cffd",
+      "relatedSpdxElement": "SPDXRef-File-package-lock.json-fd71c2238fc07657",
+      "relationshipType": "OTHER",
+      "comment": "evident-by: indicates the package's existence is evident by the given file"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-npm--babel-runtime-79620ef974368c6e",
+      "relatedSpdxElement": "SPDXRef-File-package-lock.json-fd71c2238fc07657",
+      "relationshipType": "OTHER",
+      "comment": "evident-by: indicates the package's existence is evident by the given file"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-go-module-github.com-jlaffaye-ftp-82d33f5966f6aa13",
+      "relatedSpdxElement": "SPDXRef-File-backend-storage-ftp.so-9a2f41a6cd50618f",
+      "relationshipType": "OTHER",
+      "comment": "evident-by: indicates the package's existence is evident by the given file"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-npm--tabler-icons-react-955eafc53dbb0256",
+      "relatedSpdxElement": "SPDXRef-File-package-lock.json-fd71c2238fc07657",
+      "relationshipType": "OTHER",
+      "comment": "evident-by: indicates the package's existence is evident by the given file"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-npm-react-bdfc801125b4efde",
+      "relatedSpdxElement": "SPDXRef-File-package-lock.json-fd71c2238fc07657",
+      "relationshipType": "OTHER",
+      "comment": "evident-by: indicates the package's existence is evident by the given file"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-npm--tabler-icons-c091a6e81a6a612f",
+      "relatedSpdxElement": "SPDXRef-File-package-lock.json-fd71c2238fc07657",
+      "relationshipType": "OTHER",
+      "comment": "evident-by: indicates the package's existence is evident by the given file"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-npm-react-dom-cf59ea016fd681c4",
+      "relatedSpdxElement": "SPDXRef-File-package-lock.json-fd71c2238fc07657",
+      "relationshipType": "OTHER",
+      "comment": "evident-by: indicates the package's existence is evident by the given file"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-npm-mcharbor-plugin-storage-ftp-frontend-d51e7cf3329c473e",
+      "relatedSpdxElement": "SPDXRef-File-package-lock.json-fd71c2238fc07657",
+      "relationshipType": "OTHER",
+      "comment": "evident-by: indicates the package's existence is evident by the given file"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-go-module-github.com-therealmcsparrow-mcharbor-e04ae9391c1bbfaf",
+      "relatedSpdxElement": "SPDXRef-File-backend-storage-ftp.so-9a2f41a6cd50618f",
+      "relationshipType": "OTHER",
+      "comment": "evident-by: indicates the package's existence is evident by the given file"
+    },
+    {
+      "spdxElementId": "SPDXRef-DocumentRoot-Directory--scan",
+      "relatedSpdxElement": "SPDXRef-Package-npm--babel-runtime-79620ef974368c6e",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-DocumentRoot-Directory--scan",
+      "relatedSpdxElement": "SPDXRef-Package-npm--tabler-icons-c091a6e81a6a612f",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-DocumentRoot-Directory--scan",
+      "relatedSpdxElement": "SPDXRef-Package-npm--tabler-icons-react-955eafc53dbb0256",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-DocumentRoot-Directory--scan",
+      "relatedSpdxElement": "SPDXRef-Package-go-module-github.com-jlaffaye-ftp-82d33f5966f6aa13",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-DocumentRoot-Directory--scan",
+      "relatedSpdxElement": "SPDXRef-Package-go-module-github.com-therealmcsparrow-mcharbor-e04ae9391c1bbfaf",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-DocumentRoot-Directory--scan",
+      "relatedSpdxElement": "SPDXRef-Package-npm-html-parse-stringify-7954120ff224cffd",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-DocumentRoot-Directory--scan",
+      "relatedSpdxElement": "SPDXRef-Package-npm-i18next-1ee326d47527680f",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-DocumentRoot-Directory--scan",
+      "relatedSpdxElement": "SPDXRef-Package-npm-mcharbor-plugin-storage-ftp-frontend-d51e7cf3329c473e",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-DocumentRoot-Directory--scan",
+      "relatedSpdxElement": "SPDXRef-Package-npm-react-bdfc801125b4efde",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-DocumentRoot-Directory--scan",
+      "relatedSpdxElement": "SPDXRef-Package-npm-react-dom-cf59ea016fd681c4",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-DocumentRoot-Directory--scan",
+      "relatedSpdxElement": "SPDXRef-Package-npm-react-i18next-50e57942afc7a4c0",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-DocumentRoot-Directory--scan",
+      "relatedSpdxElement": "SPDXRef-Package-npm-scheduler-1de82ca85bf9fd7b",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-DocumentRoot-Directory--scan",
+      "relatedSpdxElement": "SPDXRef-Package-go-module-stdlib-4460bf31c40b5568",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-DocumentRoot-Directory--scan",
+      "relatedSpdxElement": "SPDXRef-Package-npm-void-elements-67215c2ec86fd69c",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-DocumentRoot-Directory--scan",
+      "relatedSpdxElement": "SPDXRef-File-backend-storage-ftp.so-9a2f41a6cd50618f",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-DocumentRoot-Directory--scan",
+      "relatedSpdxElement": "SPDXRef-File-package-lock.json-fd71c2238fc07657",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-storage-ftp",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Package-npm--babel-runtime-79620ef974368c6e"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-storage-ftp",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Package-npm--tabler-icons-c091a6e81a6a612f"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-storage-ftp",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Package-npm--tabler-icons-react-955eafc53dbb0256"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-storage-ftp",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Package-go-module-github.com-jlaffaye-ftp-82d33f5966f6aa13"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-storage-ftp",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Package-go-module-github.com-therealmcsparrow-mcharbor-e04ae9391c1bbfaf"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-storage-ftp",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Package-npm-html-parse-stringify-7954120ff224cffd"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-storage-ftp",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Package-npm-i18next-1ee326d47527680f"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-storage-ftp",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Package-npm-mcharbor-plugin-storage-ftp-frontend-d51e7cf3329c473e"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-storage-ftp",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Package-npm-react-bdfc801125b4efde"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-storage-ftp",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Package-npm-react-dom-cf59ea016fd681c4"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-storage-ftp",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Package-npm-react-i18next-50e57942afc7a4c0"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-storage-ftp",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Package-npm-scheduler-1de82ca85bf9fd7b"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-storage-ftp",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Package-go-module-stdlib-4460bf31c40b5568"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-storage-ftp",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Package-npm-void-elements-67215c2ec86fd69c"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-storage-ftp",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-DocumentRoot-Directory--scan"
+    }
+  ]
+}

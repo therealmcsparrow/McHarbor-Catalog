@@ -3,14 +3,14 @@
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
   "name": "storage-samba-2026.12.01.tar.gz",
-  "documentNamespace": "https://anchore.com/syft/dir/scan-5a29b56b-31a2-448b-8945-a4d1810039a7",
+  "documentNamespace": "https://anchore.com/syft/dir/scan-7d925f74-aff5-47b1-b308-863305789c72",
   "creationInfo": {
     "licenseListVersion": "3.29",
     "creators": [
       "Organization: Anchore, Inc",
       "Tool: syft-1.57.2"
     ],
-    "created": "2026-12-23T14:59:14Z"
+    "created": "2026-12-24T06:11:32Z"
   },
   "packages": [
     {
@@ -23,7 +23,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "275a0d406ba2b15e809c4be1a45c0e0ca58d1e2957de8a0d0d2312d4887ce393"
+          "checksumValue": "ee4a7145947dcc5f9cc96cfcbae7b661e13416cd94f86786a32f002823ef39a0"
         }
       ],
       "licenseConcluded": "NOASSERTION",

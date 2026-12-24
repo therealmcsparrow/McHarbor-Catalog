@@ -3,14 +3,14 @@
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
   "name": "comm-opentext-sm-2026.12.02.tar.gz",
-  "documentNamespace": "https://anchore.com/syft/dir/scan-44875bc4-532f-47ce-a538-3bcc2c3363e9",
+  "documentNamespace": "https://anchore.com/syft/dir/scan-c7240004-e0cf-401f-a2d2-0a183c4c9973",
   "creationInfo": {
     "licenseListVersion": "3.29",
     "creators": [
       "Organization: Anchore, Inc",
       "Tool: syft-1.57.2"
     ],
-    "created": "2026-12-23T14:49:22Z"
+    "created": "2026-12-24T06:08:46Z"
   },
   "packages": [
     {
@@ -23,7 +23,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "c99dc457a0dd591007e792bab8490006e02dbf34fb1c0c49cd648cd2fa3ccd29"
+          "checksumValue": "a0e6381a2a4905d91e41b938efe193bbc7a6b6fa7a3b333caa229ca2d1fdd128"
         }
       ],
       "licenseConcluded": "NOASSERTION",

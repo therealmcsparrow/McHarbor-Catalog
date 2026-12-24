@@ -3,14 +3,14 @@
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
   "name": "comm-smtp-2026.12.01.tar.gz",
-  "documentNamespace": "https://anchore.com/syft/dir/scan-9044e378-2690-4fb2-a90b-5fa22ca6dc09",
+  "documentNamespace": "https://anchore.com/syft/dir/scan-38551367-c4c4-42bb-ad19-3fe6bba7af1f",
   "creationInfo": {
     "licenseListVersion": "3.29",
     "creators": [
       "Organization: Anchore, Inc",
       "Tool: syft-1.57.2"
     ],
-    "created": "2026-12-23T14:45:45Z"
+    "created": "2026-12-24T06:07:02Z"
   },
   "packages": [
     {
@@ -23,7 +23,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "af93ec05c509ac179b2c73f6a46acf4164f494a8fd2d136ca56254e463bd3946"
+          "checksumValue": "0e8a23d9ef7aa406af5af05fbcff968eb5a1c6acd819230b3a65b63b6c8a88eb"
         }
       ],
       "licenseConcluded": "NOASSERTION",

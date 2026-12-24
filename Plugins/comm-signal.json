@@ -10,12 +10,22 @@
   "versions": [
     {
       "version": "2026.12.01",
-      "build": "202612231444",
+      "build": "202612240606",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-signal-2026.12.01.tar.gz",
       "min_mcharbor": "2026.12.03",
-      "signature": "hf8E9tbu+kGFGIH8J1YyJ7Xm3WB5sCyxyd0ETJrmbaVGqr9Wzhq20yb0jgzMSoWiz27NXq3M9ilXJf7HfUUKCg==",
+      "signature": "ZN48PnrGLSNGEsJxVqfmDDOETqBrlfRPbfEc0b1WT225m/VrV66vs1QTVBNUEKVhENEaj/dzVM9PX4WgEPHuAg==",
+      "platform": "linux/amd64",
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-signal-2026.12.01.tar.gz.spdx.json",
-      "sbom_signature": "+ty/BYk07ILlf01BJBGk91bXQNI6rV8YkDy99MTyg8JnW41tr5hIw+RA1X7MWH88WxExxcs/xeg0zVGozIMFAA=="
+      "sbom_signature": "2VPjZuAf87y2NvtRMkwmssJhfqgA1piTI5dRlGxb6LdKHS5hd8U4QU4t8mxnpypveYKyJAGai6RFB+g708EnAw==",
+      "platforms": {
+        "linux/arm64": {
+          "build": "202612240603",
+          "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-signal-2026.12.01-linux-arm64.tar.gz",
+          "signature": "+W77NwisS6ThEa2rQ/ZHDxhh8DYjZG45JIyX2Ov3akCtX6tyhFTssl7BVd5Fw+ttSikmDkajczm4JUevsmhpBA==",
+          "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-signal-2026.12.01-linux-arm64.tar.gz.spdx.json",
+          "sbom_signature": "F4ZNQUq673F01RXDu8631bXoyk9mE6j07a5zLMPXyzUf8nMSa6lO5vcxq1g3kyFQznz7Rlj/iGxpCE2Fjj3CAQ=="
+        }
+      }
     }
   ]
 }

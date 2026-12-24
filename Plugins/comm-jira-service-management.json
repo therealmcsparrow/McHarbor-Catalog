@@ -10,12 +10,22 @@
   "versions": [
     {
       "version": "2026.12.02",
-      "build": "202612231459",
+      "build": "202612240611",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-jira-service-management-2026.12.02.tar.gz",
       "min_mcharbor": "2026.12.03",
-      "signature": "PTwR3qdYGfFEuqe+SdDDyODIUX4yaM4TDA7DxtBhUYU3GCshAGVpnr1EuF7OE7uTJ4dJq9Ax8ke4ZFMt3qzQAw==",
+      "signature": "BKrHwnw3gv3EbK4L0lBVhWmyW+RVyRliBc7pE9V8tM3H+2yab6XmC/5SrH2Fe8oCTqBujQ9SF6RAKYcGRDCvBw==",
+      "platform": "linux/amd64",
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-jira-service-management-2026.12.02.tar.gz.spdx.json",
-      "sbom_signature": "+Dh3OISrCRhpQtAajvF2qwBTk3LmtK/3bEutGBsug0YnBLmzuMc65IgL4FQpl+wHaFeSvWlFjgOd9rrsWYsHDA=="
+      "sbom_signature": "/EeE8kL9qSjh2fMK7vzEBbbyE6aE8sPtgDmtKXlWiXz91AhBivBbG+O6zaTjrqCF0RNhHIcgWIVnSyVkDKDqDg==",
+      "platforms": {
+        "linux/arm64": {
+          "build": "202612240607",
+          "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-jira-service-management-2026.12.02-linux-arm64.tar.gz",
+          "signature": "+Hog/Qg8C4jd4WlCl1Gra2iXEV3bUaykS4duB7kYVVNe9flkdicEgqH9+IxYLt2pNpylFeQOAW5dLQuaIY5gBg==",
+          "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-jira-service-management-2026.12.02-linux-arm64.tar.gz.spdx.json",
+          "sbom_signature": "5aweo+pIc85y0YrZq37tblW5fs9o4ye9b4bK6bL/0JsAn6jRohub1V42IZgfkBTqH7WZ81FFJuxTA6kMw1D/Aw=="
+        }
+      }
     }
   ]
 }

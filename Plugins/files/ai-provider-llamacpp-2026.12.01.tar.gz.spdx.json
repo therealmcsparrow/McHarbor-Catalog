@@ -3,14 +3,14 @@
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
   "name": "ai-provider-llamacpp-2026.12.01.tar.gz",
-  "documentNamespace": "https://anchore.com/syft/dir/scan-2c51c9f6-bd19-4c0c-a0db-02285ecd64fa",
+  "documentNamespace": "https://anchore.com/syft/dir/scan-551d0af7-a8ff-4914-9f0a-d1d556288e48",
   "creationInfo": {
     "licenseListVersion": "3.29",
     "creators": [
       "Organization: Anchore, Inc",
       "Tool: syft-1.57.2"
     ],
-    "created": "2026-12-23T14:39:38Z"
+    "created": "2026-12-24T06:05:33Z"
   },
   "packages": [
     {
@@ -23,7 +23,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "ee3cf59e0137f4f11dbb7ee54eb6716aa465e8892ff868e87487944e3ff4aff9"
+          "checksumValue": "2f09675bfe848010ae1e3a409890fc90bff51f3c0302f8e9032b048a16295d38"
         }
       ],
       "licenseConcluded": "NOASSERTION",

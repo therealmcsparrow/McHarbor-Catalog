@@ -3,14 +3,14 @@
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
   "name": "scanner-grype-2026.12.02.tar.gz",
-  "documentNamespace": "https://anchore.com/syft/dir/scan-f896e104-51d3-48be-a054-189357df311d",
+  "documentNamespace": "https://anchore.com/syft/dir/scan-0e1ada62-fb3d-4ffd-b910-900d8913c27e",
   "creationInfo": {
     "licenseListVersion": "3.29",
     "creators": [
       "Organization: Anchore, Inc",
       "Tool: syft-1.57.2"
     ],
-    "created": "2026-12-23T20:43:25Z"
+    "created": "2026-12-24T06:09:47Z"
   },
   "packages": [
     {
@@ -23,7 +23,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "bffaf502544e7df377a0eaf095468ec7da4c46d082e64dc331286d7b4745bdfa"
+          "checksumValue": "c51892d441e1aed6faa9f38c1014f1b4c9f5aa1bec9e6f4938df50f1f8324a8c"
         }
       ],
       "licenseConcluded": "NOASSERTION",
@@ -85,7 +85,7 @@
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": true,
       "packageVerificationCode": {
-        "packageVerificationCodeValue": "e6ba748332a8e3c0284590d2d7257c67b694c9fc"
+        "packageVerificationCodeValue": "08e1470c20dabccb5b63aca667a306e3e18363ce"
       },
       "licenseConcluded": "NOASSERTION",
       "licenseDeclared": "NOASSERTION",
@@ -104,11 +104,11 @@
       "checksums": [
         {
           "algorithm": "SHA1",
-          "checksumValue": "bf3fccbf7b883a2a0e887c6a9e2d9ba8f66414df"
+          "checksumValue": "1578bc3bdc65fd4d3a51cdcca4d7888bc1909471"
         },
         {
           "algorithm": "SHA256",
-          "checksumValue": "1bcca56ed2bfaa2c8d4456a50d6fd0593df61e557a733a815ac4fcf9d2b983ef"
+          "checksumValue": "901b2d3042c51a90d02348a225faa137306ec5a5c4d43d2c13c522971ee1cf4f"
         }
       ],
       "licenseConcluded": "NOASSERTION",

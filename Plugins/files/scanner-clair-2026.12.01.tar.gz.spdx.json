@@ -3,14 +3,14 @@
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
   "name": "scanner-clair-2026.12.01.tar.gz",
-  "documentNamespace": "https://anchore.com/syft/dir/scan-2138af1a-5c8d-44fc-858a-e89c4afcd8b5",
+  "documentNamespace": "https://anchore.com/syft/dir/scan-2659cf82-08c3-4058-b506-f93625dbce3c",
   "creationInfo": {
     "licenseListVersion": "3.29",
     "creators": [
       "Organization: Anchore, Inc",
       "Tool: syft-1.57.2"
     ],
-    "created": "2026-12-23T14:52:31Z"
+    "created": "2026-12-24T06:09:34Z"
   },
   "packages": [
     {
@@ -23,7 +23,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "765d8a97f38d8aaf7b960ae2bcadbae9ce6e706372966c68f2400e558be23052"
+          "checksumValue": "3e56be9597c6cf3976033e556545a3c15208f05529ea45ef70a9b81587264fb4"
         }
       ],
       "licenseConcluded": "NOASSERTION",

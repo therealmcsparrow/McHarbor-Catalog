@@ -10,12 +10,22 @@
   "versions": [
     {
       "version": "2026.12.01",
-      "build": "202612231457",
+      "build": "202612240610",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-onedrive-business-2026.12.01.tar.gz",
       "min_mcharbor": "2026.12.03",
-      "signature": "qZiKrd2hcJRKh6dZI0USwRlONaWOpUB0l4MR3rjCcl4MsxsacV4Xi5f/yVAFxnmhpsCfcSrcLLPkeNSLF8/vCA==",
+      "signature": "L9DZiugL1mlPZLq9x+OsJI6lLeiSdOgqog+lfN8Tblu4mZxhBrGeKLZD/76SMFd+sFWZ0T4yp0EWG/Qp/1xjDQ==",
+      "platform": "linux/amd64",
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-onedrive-business-2026.12.01.tar.gz.spdx.json",
-      "sbom_signature": "sVeg+ZcYm7ZqOuJ8n4sAca5qwPQ4QD2y24m+NstNF2lct1u3xsUEqiVMI96RqUSo3EFtoDV4SJPmEzSY0j8ZBg=="
+      "sbom_signature": "opz1mQLmSAhpHrCcKtUW2mtkBKdXNnnxvAkGYsShcyX1l25L5tQl2DOolMj4ggnXe7B0pjs5bQ9y8oHQSQwNAA==",
+      "platforms": {
+        "linux/arm64": {
+          "build": "202612240607",
+          "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-onedrive-business-2026.12.01-linux-arm64.tar.gz",
+          "signature": "XlNWBWmM78b7SJ4VYfIVqayYBMtwJsBsmZcP8nkje9zyuTBujtIhMbfKqaNPnIZfHDc58MyJYX2vlXKu5votAA==",
+          "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-onedrive-business-2026.12.01-linux-arm64.tar.gz.spdx.json",
+          "sbom_signature": "O80mA0OlN2auEnDX1A5/c/1WsweL1YZjlCgSjD/3nQ+DrWd6n7ah+Rle2jBAS+vpDmpPckOCW3tQrpRgig5gDA=="
+        }
+      }
     }
   ]
 }

@@ -10,12 +10,22 @@
   "versions": [
     {
       "version": "2026.12.01",
-      "build": "202612231458",
+      "build": "202612240611",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-owncloud-2026.12.01.tar.gz",
       "min_mcharbor": "2026.12.03",
-      "signature": "n43gWrZ38WzWkkTm9BrJ63CPxZPccLidveIrEOv31diLwicQz/mESJhnfu0MaJLLQcSOlkZWQqhwiZj5McXDAA==",
+      "signature": "wyjtxrKf4srwB975T8I5fkh4jlnki7I0jOavJn01ZOeh3IUIgRf8GNZLb9mf0RevjeUWng7EL1v+SDwWfzAiDw==",
+      "platform": "linux/amd64",
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-owncloud-2026.12.01.tar.gz.spdx.json",
-      "sbom_signature": "LUeVxEXwg7ohxbDaOW7uMWMkrxZCT5alTbzMNS1BoxhtaoIURr6mGYtHC0xTtJrtzJceiW0OPKTOFlerjGbrBA=="
+      "sbom_signature": "BsC0FWKfbMIQNH8jfKjOZxENmUr4Id0T3mGOQXpulpjZ7hGPCzePqjXT5wB8dTQ4uZ2x3PDSz+f8YjQXd7r0Dw==",
+      "platforms": {
+        "linux/arm64": {
+          "build": "202612240607",
+          "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-owncloud-2026.12.01-linux-arm64.tar.gz",
+          "signature": "TDzqyvuKwnOyg1U3pw0lud0JbjZ4MBQf6wAAwpDoB/d7gH1eUH5etsXn428KpgTXUqtxqzOm23O+fnzJUdzpBg==",
+          "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-owncloud-2026.12.01-linux-arm64.tar.gz.spdx.json",
+          "sbom_signature": "MriG++ME3M9jnsFYNq/RoJNQB/iLWpBfqlQL87ECz1+VLAGAn9UyiYGYZgpUZUJIVlqQiUCVVCOc7wlUm73GAQ=="
+        }
+      }
     }
   ]
 }

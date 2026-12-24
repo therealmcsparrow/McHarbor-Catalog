@@ -3,14 +3,14 @@
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
   "name": "storage-sharepoint-online-2026.12.01.tar.gz",
-  "documentNamespace": "https://anchore.com/syft/dir/scan-0c009c9a-5d27-463c-ab73-d864482d504c",
+  "documentNamespace": "https://anchore.com/syft/dir/scan-1a2852dc-8958-4da8-95ec-58760b2bf7a3",
   "creationInfo": {
     "licenseListVersion": "3.29",
     "creators": [
       "Organization: Anchore, Inc",
       "Tool: syft-1.57.2"
     ],
-    "created": "2026-12-23T14:59:52Z"
+    "created": "2026-12-24T06:12:04Z"
   },
   "packages": [
     {
@@ -23,7 +23,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "4883729dace26f4ad062592ac7b0b25927fed5838f58bc101a1fe54e5b339e71"
+          "checksumValue": "b50d9298ac46fe8c7cb131be2f858e3f6ddda03c871651d8603f0944905ecd0f"
         }
       ],
       "licenseConcluded": "NOASSERTION",

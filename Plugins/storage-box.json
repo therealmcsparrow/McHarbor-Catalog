@@ -10,12 +10,22 @@
   "versions": [
     {
       "version": "2026.12.01",
-      "build": "202612231455",
+      "build": "202612240610",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-box-2026.12.01.tar.gz",
       "min_mcharbor": "2026.12.03",
-      "signature": "W8ZAgrF87YAAolukOnX0tvx9nc+LnlwsaaYEw45h/m44OtAhox+FsQuff8SJiU36kECIYaRlkVe0JQ3CtMnSAw==",
+      "signature": "Ph6EDiQYos/R7d8xHcJD5Ei/OYQqoIU20BnNJBxW5Zo8sZaCggYGuQ5L1ASuJ6BIU7OTeoYYXCupMpo2IJ75Bw==",
+      "platform": "linux/amd64",
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-box-2026.12.01.tar.gz.spdx.json",
-      "sbom_signature": "W2HXvXqnxIDygI45CtYzKjFjSLPMHIUK+Bjt5Fy0q5XouJ581KyQOL0ocPtajTOxejY3YRSsHGwF7gH7XFrDDg=="
+      "sbom_signature": "w5pLBW71SFNeiZda0kzQX98IGqiiYUo6abcCDara8XJSiYwvwH4gKufKhXySyiz/YdLxTG/OVjXjcB4ItAM6Ag==",
+      "platforms": {
+        "linux/arm64": {
+          "build": "202612240605",
+          "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-box-2026.12.01-linux-arm64.tar.gz",
+          "signature": "B5oDOO24wjxbTDb44Eqbla6yqkMDtXW1M3zi38uzCEyzBFMJx5dVsV72zoE/YUsuRCBLnJt5lb9WbF5IC9YRAQ==",
+          "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-box-2026.12.01-linux-arm64.tar.gz.spdx.json",
+          "sbom_signature": "Vla4zm5mV38lzNVcIqzApleE/NbUcUfpSNqFltQUCDYx0/jACtPGf17R0usHPwA47j8dmCKo/IlUbV/Jy4uFBg=="
+        }
+      }
     }
   ]
 }

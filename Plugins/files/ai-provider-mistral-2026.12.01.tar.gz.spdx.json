@@ -3,14 +3,14 @@
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
   "name": "ai-provider-mistral-2026.12.01.tar.gz",
-  "documentNamespace": "https://anchore.com/syft/dir/scan-e7b58807-ef9b-402c-b58e-3225ffe9cf49",
+  "documentNamespace": "https://anchore.com/syft/dir/scan-1b2b765a-5143-41ca-b0c4-19b415d58970",
   "creationInfo": {
     "licenseListVersion": "3.29",
     "creators": [
       "Organization: Anchore, Inc",
       "Tool: syft-1.57.2"
     ],
-    "created": "2026-12-23T14:40:51Z"
+    "created": "2026-12-24T06:06:00Z"
   },
   "packages": [
     {
@@ -23,7 +23,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "f7b5a0da0e8c31e8b65c27bb48eb50c566c96d690522f3bd0bf33c97aabf1415"
+          "checksumValue": "59a26e9209bd1d4dcc2e85df0717f3462bd7bf3fe7c5bab4756bc99dc7f89403"
         }
       ],
       "licenseConcluded": "NOASSERTION",

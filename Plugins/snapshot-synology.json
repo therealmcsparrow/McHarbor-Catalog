@@ -10,12 +10,22 @@
   "versions": [
     {
       "version": "2026.12.01",
-      "build": "202612231454",
+      "build": "202612240609",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/snapshot-synology-2026.12.01.tar.gz",
       "min_mcharbor": "2026.12.03",
-      "signature": "uNk8qXM+fZ0XJl4kdn5Bja1wYnInt/9haBvkQlr+XdFHpTme7AAzqhgV7inqiXjPy30NF1iUghHWwy/h4mc7CA==",
+      "signature": "AznVDvD75yTQuBGYNu6DgK4gsKhqblr0EsqM7eQqUp1eIFoWXlfLxNXB5euGy2UDPQoioVww5BhiyHrovPGGBw==",
+      "platform": "linux/amd64",
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/snapshot-synology-2026.12.01.tar.gz.spdx.json",
-      "sbom_signature": "5hBL3H4u5hkTYAzBcLoeqydOuUHTZKKIbZENk2p4ggCCvjqv4De1ZQHQs6oK+wn9BPTg4+K9Q/bmTZep7++GDA=="
+      "sbom_signature": "et7ArDY8KBY0W9W5YB/oF5M5+bfWA5SqEsoKaOGPAZW5w7X8efKqG0qNUHiByDTVPgl7WQRg53KATc/UhAI4Dw==",
+      "platforms": {
+        "linux/arm64": {
+          "build": "202612240606",
+          "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/snapshot-synology-2026.12.01-linux-arm64.tar.gz",
+          "signature": "RaO50yT6iA2sviTA9Rm8N84QdmdUMoJEFBEMsI1zRuF12Jep+fSllo9od3x+8geniLwlgkOLwSi7LkHYUWobBg==",
+          "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/snapshot-synology-2026.12.01-linux-arm64.tar.gz.spdx.json",
+          "sbom_signature": "ludGzNvVuF4T/5UmgX+XajUCfRI7RYDfWQxRIHfcI2b8CMvht6t2ypxRVC/R1ywNL0KMQnmX8wzcOxX0Gd1XAQ=="
+        }
+      }
     }
   ]
 }

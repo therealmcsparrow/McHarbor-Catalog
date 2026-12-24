@@ -10,12 +10,22 @@
   "versions": [
     {
       "version": "2026.12.01",
-      "build": "202612231458",
+      "build": "202612240610",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-samba-2026.12.01.tar.gz",
       "min_mcharbor": "2026.12.03",
-      "signature": "N2XMcwJv6Y/J8+FETyJxrPppufEer5HYrn7crsHpRXNpeH0JgA5TCxYgtqSao61QwcrACJzTiV2mXGkBmqiGDg==",
+      "signature": "ybfcQdMDoDXs01bf0z2TIg9WsKSSdJjXeYeRYXeGW3DXSR3aoftpgP/vY3j40/DDB/qZuwzTO+1IbtXNFtTOBQ==",
+      "platform": "linux/amd64",
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-samba-2026.12.01.tar.gz.spdx.json",
-      "sbom_signature": "UhnqZKHja0SFwC5ozK26+JZuB76nSKFP9GW2tjtFQgCuzVIhPI0JFVpbMR4aPYuPCEyLC31KDLg+aEn475xcBw=="
+      "sbom_signature": "aLW77dyGmhV88DzT6CgdfaVRSkekOLYdaXh85SYDoP8REHQq2Th5MmUr2MG9puZn5tAAODK5azcrfQ0qQLhoAg==",
+      "platforms": {
+        "linux/arm64": {
+          "build": "202612240607",
+          "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-samba-2026.12.01-linux-arm64.tar.gz",
+          "signature": "/cv92KkrsJTAq8kLJNoW1WZWUe99bzSo1fCaoDIlduN2+GzZbLEJdPGXCA0DfgiNaWCUdnw1Hx0+yJV8t9fiBg==",
+          "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-samba-2026.12.01-linux-arm64.tar.gz.spdx.json",
+          "sbom_signature": "CAXp119zBEA1y1jHygyPBcaUIzCwCezdO5nIgHZs7Q+SCITFTVJN3+aL/ddR8w9EKzIlIpnFdxfFJ6hp8NygDQ=="
+        }
+      }
     }
   ]
 }

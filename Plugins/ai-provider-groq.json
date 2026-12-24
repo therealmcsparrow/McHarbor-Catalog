@@ -10,12 +10,22 @@
   "versions": [
     {
       "version": "2026.12.01",
-      "build": "202612231439",
+      "build": "202612240604",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-groq-2026.12.01.tar.gz",
       "min_mcharbor": "2026.12.03",
-      "signature": "aFCkEXmwg1mu6M2OGt2ReCjIv2fr+1Xddx8foHr1aYK+WL0ZP/64QQN8xhx3BbYPfrz4SjrlEdwVSg/SDG9aAQ==",
+      "signature": "ffLXM5RdpfdXAGAFZveko3vEjQjImWiY28ooINicxDDtVlDK4TTrD3VSCmijnHfC69BbxWly9Fze6GYqBc5CBw==",
+      "platform": "linux/amd64",
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-groq-2026.12.01.tar.gz.spdx.json",
-      "sbom_signature": "mDTizzb48Ygdb+Khx0n2fwGH7h8a2y+fV1j9zhM+tnL6n6QyvzYrGOyNh3fZZZaIdkZbhSNr9T4AWPn9ZxhuAw=="
+      "sbom_signature": "GxhbV9K9zjqhXxsRtTUelSQeQAjVy2/4IL4IKoZ4wrWhEDXOeNLvjHr6sS0aJVoZF5tVK71Erq+yodi9+2IjBw==",
+      "platforms": {
+        "linux/arm64": {
+          "build": "202612240602",
+          "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-groq-2026.12.01-linux-arm64.tar.gz",
+          "signature": "h14DjVOAENcLgq7xZekuxjQwwTRVj2vqgrQypxdWvRSFI7IEEkd3yADTxPxVYtec1YjT43cGXShdGXDU+wpgDA==",
+          "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-groq-2026.12.01-linux-arm64.tar.gz.spdx.json",
+          "sbom_signature": "hmYBwimjWpxMFenB21Fbg9KSTbboSr+mN38pFazdvWGFqhmjmnGZAbPRQfWKSJJP5Fl7eXe45XPC7cdjI6ejAA=="
+        }
+      }
     }
   ]
 }

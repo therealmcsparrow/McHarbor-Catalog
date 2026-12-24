@@ -10,12 +10,22 @@
   "versions": [
     {
       "version": "2026.12.01",
-      "build": "202612231445",
+      "build": "202612240607",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-telegram-2026.12.01.tar.gz",
       "min_mcharbor": "2026.12.03",
-      "signature": "ChsIPolJ7lpKj0MkWHiGZ3IvgXBrt1/mQwkfaYL15Rq4H8+LH7oO8MPsY+3apUuNSVbzPekZlN6qGvzUOtUwDA==",
+      "signature": "hdQLI89qcW6YqV5Z7Ecxxp3AkgkfzZdgp+1pd8JXAInBdKs20Khr8xzmpyxxLDcLVTRjGKLW3sx67AKKkOM1Bg==",
+      "platform": "linux/amd64",
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-telegram-2026.12.01.tar.gz.spdx.json",
-      "sbom_signature": "JYdcOjbZ2NBgyD4RnPUFZHBC4mxtfVl9mzi2qECE9KnladyLuOg+lxMwQ/tFCuuRWhJlVOSlva2C70/OQQfbDw=="
+      "sbom_signature": "zBK7jJphrw6nVr9pk7gS5QIf6YzgDJfZVddAT9m21AbBdxr2hfZRVWG8EWSnaWEVtB2PazY9AD0gH9niZ8qnBw==",
+      "platforms": {
+        "linux/arm64": {
+          "build": "202612240604",
+          "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-telegram-2026.12.01-linux-arm64.tar.gz",
+          "signature": "khgtU0Z9QI09oeCbJL4yH6qSx5HooHVYDsCkK7VBYEzCpywNsxwJlUQaOesTXsfon59xRHLQNSHPZQm5kv2SBw==",
+          "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-telegram-2026.12.01-linux-arm64.tar.gz.spdx.json",
+          "sbom_signature": "cbe7XOIC6TNmcrkiOoVUfBmkbwmCIABiQ75Z1a7yoCCjSd/cCTIhVlz9GK1P9OehujVB9Y3mEz6ztddZ3yZJCg=="
+        }
+      }
     }
   ]
 }

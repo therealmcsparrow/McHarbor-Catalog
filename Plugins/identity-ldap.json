@@ -10,12 +10,22 @@
   "versions": [
     {
       "version": "2026.12.01",
-      "build": "202612231449",
+      "build": "202612240608",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/identity-ldap-2026.12.01.tar.gz",
       "min_mcharbor": "2026.12.03",
-      "signature": "0ftkR4w6hlbYfFUTZ5ceSsPBn065mgx/B+zxDWpcx+XUd4wFk5Nm54+Tvbn6DphlKIlHxRlHOQtm+TL7vI+KBA==",
+      "signature": "Wd7FWEm1JcRUva996/c8yjbbq1L1rR9lHP11Ig2SuFIZUCg9wDn/0H2MIUhTv7ku7T82tXGWZGaRENERo1ryAA==",
+      "platform": "linux/amd64",
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/identity-ldap-2026.12.01.tar.gz.spdx.json",
-      "sbom_signature": "8EFxBYUN+kM+dCXTShC13Gq50cGa5wDD1xlN7J2b3rv9cKY8h1vVtw2hptRNEnSmSuj9r3xPZ9NMB3Msfb/RCA=="
+      "sbom_signature": "cAvPASp2K3AyiEWoyAtr+CoNGMQiXOITea53M92MlUkRjiPOI14mIeX361g2Y9e54Gq6CjnG0HTDSlqeM9aJDA==",
+      "platforms": {
+        "linux/arm64": {
+          "build": "202612240604",
+          "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/identity-ldap-2026.12.01-linux-arm64.tar.gz",
+          "signature": "2q4wel55L12dP3/fH7gK0l3IaSKAjwQleYlnSYnl4Ob0IvAyFOPKSCGY7Ncur9JjW+Yrr8+g0vZs6MuN2YpMBA==",
+          "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/identity-ldap-2026.12.01-linux-arm64.tar.gz.spdx.json",
+          "sbom_signature": "1JuHLRbIJDj4PHMIaidGgCqciqnDzA7uU76Hy6nIT9ikhJksEkD/Uczp8zWfyHDihC6DVt+7WMnEGwgswnjbBA=="
+        }
+      }
     }
   ]
 }

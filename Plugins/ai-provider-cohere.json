@@ -10,12 +10,22 @@
   "versions": [
     {
       "version": "2026.12.01",
-      "build": "202612231437",
+      "build": "202612240603",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-cohere-2026.12.01.tar.gz",
       "min_mcharbor": "2026.12.03",
-      "signature": "VPMqheYGNzmk3bWlEqe1htHxY2c9xcCfiIR12OMxf3n81TvR25qQ2Q9AI1oJ7UG3yWGgz1hax9gdYk4sbr65Ag==",
+      "signature": "d0bUWpU8LlK5CaP22Av3sbs50u11Y6H+bDfAJdPRvHHGYNpQkyIrsdvwPw0fXq6cPFmAKXqwxQyPCuxeiTgFAg==",
+      "platform": "linux/amd64",
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-cohere-2026.12.01.tar.gz.spdx.json",
-      "sbom_signature": "YFC/Zsmw9yxr8G1TTvXVFf27c9HpJMZoQrypEP2hoZmfIM124b8hXEUkg9KO9nMH8ijZelodkOt5FY4McqGSAQ=="
+      "sbom_signature": "u8DRMIOtquLQyYYD9/uN4WXwrFXkrxN+ScFCgbNpdwbgaiZKE15crsWX+bkzbzY/WIWjIxa8ZhzNqHZCZuIwCA==",
+      "platforms": {
+        "linux/arm64": {
+          "build": "202612240601",
+          "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-cohere-2026.12.01-linux-arm64.tar.gz",
+          "signature": "vwKVfQNMZHk0tg792RFM1HXD+dmNYwgNmB79052SIzrTL0qrbc8GQ8SVo+hdJFZml9j9+GXwKeyo+4U7+pSQBw==",
+          "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-cohere-2026.12.01-linux-arm64.tar.gz.spdx.json",
+          "sbom_signature": "ZLPq1d3LAbrhAtjrTBzP6Mp+sp0hYtNENsakg+BrNpyN2o8g0CFYgavxo8ALbStU5sUqdz83YOANThTc+ag6Cg=="
+        }
+      }
     }
   ]
 }

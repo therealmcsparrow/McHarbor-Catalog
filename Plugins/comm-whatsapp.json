@@ -10,12 +10,22 @@
   "versions": [
     {
       "version": "2026.12.01",
-      "build": "202612231445",
+      "build": "202612240607",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-whatsapp-2026.12.01.tar.gz",
       "min_mcharbor": "2026.12.03",
-      "signature": "9rgnQrdwMxDSPhM8jOnwUzbqA5kLtMX9JSbQndPSW+HVcX2etfYBKm2jribW9VxbamIAzN4zlxPA2zy6sE6LCQ==",
+      "signature": "fJZOwHzRS2ch7BJSj6t6h6XD+R6kJikGJHrUgWyzmlXm0LJ2POTf/GlFQytob8JdsqaZaNaYVgwaOQG7sRlZAg==",
+      "platform": "linux/amd64",
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-whatsapp-2026.12.01.tar.gz.spdx.json",
-      "sbom_signature": "Yk7sXyUGwpn7bWx8wEgBBYUSwMFuIqxGaUiGuw2rO11d7nHuRYxGiXX4h/OF0pEgrNntmXmGBVB9jkOOMjI6Cg=="
+      "sbom_signature": "czA6dF4t1wgHj11QUfNE2fp7nAWLyPP9S+29Lo7kf7/Rt+FjGmSoisMhARUbXU//6d8oxLB5/j64yj66/x/DBQ==",
+      "platforms": {
+        "linux/arm64": {
+          "build": "202612240604",
+          "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-whatsapp-2026.12.01-linux-arm64.tar.gz",
+          "signature": "dcx8MqgiM97rj6UOpheeGFEuG9RUgxFkTcbiGO29OSfwwJHwga6bMeyrgowA5+u/+k5flLfsQdVYj2p/r8sVAw==",
+          "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-whatsapp-2026.12.01-linux-arm64.tar.gz.spdx.json",
+          "sbom_signature": "Yufb8rbAw0gd3k0hZtkzfNZLln/o9+3woLjrVSjBvgWkdvw+4ZbCQbNoPYllVVO68CkO1pYMAqcLwyX/igNXAg=="
+        }
+      }
     }
   ]
 }

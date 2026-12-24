@@ -8,12 +8,22 @@
   "versions": [
     {
       "version": "2026.12.05",
-      "build": "202612231450",
+      "build": "202612240608",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/logging-loki-2026.12.05.tar.gz",
       "min_mcharbor": "2026.12.03",
-      "signature": "lMTggryVg1+Cj2HtCbkMLG1T5jG0VWDU8orthp9seftYrG/o9KILQxY343RTZYIuCp8ZUQ2WGSs3t3GRnA9tDA==",
+      "signature": "ZcSzGLj9lwVmL+zOwUP+mV1tTatWP/+JUTFr2fhh+y1RbGDLbvQrONzh+s5bHOk1Y1vwzu0H2IiO3Jn/cRp8DQ==",
+      "platform": "linux/amd64",
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/logging-loki-2026.12.05.tar.gz.spdx.json",
-      "sbom_signature": "lUZq7dJi0DAjg8Vv5528I+DuTE/tUI43e/nNjFIqN6beapjs4w9/1Ah3dKTK/vk8PzSbSIXJMxS/rdmb9UNFBQ=="
+      "sbom_signature": "aE6OX0YSkvJW3MeTwR2hvjBoc9VtvqCCM2AyhzTu/vFEwpQwIF1LajnBg07eYML/liaLIZu7PcNr62OUNSm9Cw==",
+      "platforms": {
+        "linux/arm64": {
+          "build": "202612240605",
+          "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/logging-loki-2026.12.05-linux-arm64.tar.gz",
+          "signature": "babznxfCGg6t5oq5aUOTuCZwDIj6Ps8Z0dyQ7u7w775J/0Mm0SNqyQWvMhNBYapbYgyf98TBC/hKTWHHR5z5DA==",
+          "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/logging-loki-2026.12.05-linux-arm64.tar.gz.spdx.json",
+          "sbom_signature": "boAYyoPDRKMjIX+m2xp4gjFeBbtt2xCbefk5wuo8cuU8DYGugDpseZHkfifG/68JNaUQxq5ZwKnbrctL0P7NBQ=="
+        }
+      }
     }
   ]
 }

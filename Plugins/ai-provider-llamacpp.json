@@ -10,12 +10,22 @@
   "versions": [
     {
       "version": "2026.12.01",
-      "build": "202612231439",
+      "build": "202612240604",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-llamacpp-2026.12.01.tar.gz",
       "min_mcharbor": "2026.12.03",
-      "signature": "y8lxmzWlQB7NXUx5kjoPbKP6qxOjWqnaBxfBqeK56VgjNsZK2tSOC/cUD4vSc4u/EnUXpPneh3WaHjwrtZ7yDg==",
+      "signature": "MxTDT3SeD5kbOG1WlY5LwipYjdfUlpIzWX4Qe0oy1HpBIYcXdvWOYrCqvfHXAilYJ2jtVYkVk1s8s+Wfe3iYCg==",
+      "platform": "linux/amd64",
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-llamacpp-2026.12.01.tar.gz.spdx.json",
-      "sbom_signature": "cfOhVMPeePiiqqawwxWNDvNivUH5L7ayB5JcrJ96FmOBu6BVyAelVy3uTFwvaY60t0mJxEwYAc4Ei5taTOrmAw=="
+      "sbom_signature": "Zfk+6ajrsBAa3dUky60kyU4qiYYqE4/o52W3f0AqcZkw03GiEFTx9WcpTbGOTF3idNP4io30iYjeKHoG3AVuBg==",
+      "platforms": {
+        "linux/arm64": {
+          "build": "202612240602",
+          "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-llamacpp-2026.12.01-linux-arm64.tar.gz",
+          "signature": "Q9nF93/GT8YLiCalnv9KMHw7F8VYZVmtlPC3uVgrH9aFZN4rT/RNsPCNCtJ85o+OxZplJp01kvYPJO0JIUBCCA==",
+          "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-llamacpp-2026.12.01-linux-arm64.tar.gz.spdx.json",
+          "sbom_signature": "OujWJwgQ+O8M0qQDUHqPoUxcGqNDt8f3FxTaQMCT7VfDEfqijqNBlkQQyPL4hRa3dFUxxGAH9xdj9cSpQtNXBA=="
+        }
+      }
     }
   ]
 }

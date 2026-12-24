@@ -3,14 +3,14 @@
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
   "name": "logging-loki-2026.12.05.tar.gz",
-  "documentNamespace": "https://anchore.com/syft/dir/scan-71ae2fdf-10d6-48b4-8f24-da7b68fba6ee",
+  "documentNamespace": "https://anchore.com/syft/dir/scan-3e2345ef-cc16-4919-a657-c9d68f847f37",
   "creationInfo": {
     "licenseListVersion": "3.29",
     "creators": [
       "Organization: Anchore, Inc",
       "Tool: syft-1.57.2"
     ],
-    "created": "2026-12-23T14:51:58Z"
+    "created": "2026-12-24T06:10:01Z"
   },
   "packages": [
     {
@@ -23,7 +23,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "d989aabd3c49fba476d65d368b7c56b4b4be3748f8a4ee15bf7140f1c6ff3922"
+          "checksumValue": "d159272a12b2f3328b981ca27210114132c7e02b0baf678c5f00486c5691c8f5"
         }
       ],
       "licenseConcluded": "NOASSERTION",

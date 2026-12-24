@@ -10,12 +10,22 @@
   "versions": [
     {
       "version": "2026.12.01",
-      "build": "202612231440",
+      "build": "202612240605",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-ollama-2026.12.01.tar.gz",
       "min_mcharbor": "2026.12.03",
-      "signature": "RyWWienLq5Ft8/oWg3Yta91ZloNgvLOVPdzkZRc+GwqNbaR4/agyDJrPpwrnAHty/ULdxURn3BJCc2P4G0KTBw==",
+      "signature": "kVgvkm+GqreeykfidzbOGF7vE9unrIQUYC5PnjQQNTHf1PcilNGWc62XQVowwN/EDNFD6qBkecI9qooxE5gFAQ==",
+      "platform": "linux/amd64",
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-ollama-2026.12.01.tar.gz.spdx.json",
-      "sbom_signature": "ip+W+dkX9c5T5AZYJT43tNxp5gI+sRzFDpYsQbEi/0Vsbwz4N6AJojZFGKJpO2n1AgeZri4OcR2dCwruINd+CQ=="
+      "sbom_signature": "2gC0m05EMPQfKt8r1UJn3DLY59UNrAQJi9Cc0afoybibkZA9nlrQEhP4cJXiuoW3XuvD1rukdraf/E5I8ARhDQ==",
+      "platforms": {
+        "linux/arm64": {
+          "build": "202612240603",
+          "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-ollama-2026.12.01-linux-arm64.tar.gz",
+          "signature": "JFHXboxesUWeFLJknbcuHdmOXz+hYL71xBWXbhTtvM4O3BLUC7/7IzmeFzcyUSFo0UZ0qQbhVhryvehswWOsAQ==",
+          "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-ollama-2026.12.01-linux-arm64.tar.gz.spdx.json",
+          "sbom_signature": "AdG2eQN3qdc3EjGQLgZ1x57NqAF/okfN83pW59oQp0eLeiiSwgTzhsNZf8nm7Mi4WR4sPpyctS359TzhD6l4Bg=="
+        }
+      }
     }
   ]
 }

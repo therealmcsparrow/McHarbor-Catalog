@@ -10,12 +10,22 @@
   "versions": [
     {
       "version": "2026.12.01",
-      "build": "202612231441",
+      "build": "202612240605",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-perplexity-2026.12.01.tar.gz",
       "min_mcharbor": "2026.12.03",
-      "signature": "GQxiW0utLrynsKrr3NdQ/iK2SSN83pnK/BnfNU9xlZuFRPLV4gebir5xK0vQ4s6/d9sAsVr/gI077dWRgtskAw==",
+      "signature": "KWNFEPxdwEe6mE6BJzU1x6Fjl6fZssluDOxwZc1AFvGMhJz2iuNCXppR/lfXIh8aJr6MsxdpeQS9dwX/EHtFCw==",
+      "platform": "linux/amd64",
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-perplexity-2026.12.01.tar.gz.spdx.json",
-      "sbom_signature": "7RZwiX7eceGCWHjOv8/7fr8GBUn9g2H4yptUu+BCYGIu4hgb5IC5L1/vgFlGH6LFTFSGxfjgxN5SomWY/hzxDA=="
+      "sbom_signature": "T3ulmAN8oQzxVc2h0luZ/JMChIeKvHECp1FIEt4oTphjqZjN3uhbdMFAqJZR0YIfLcjBdxxVlFIJeVOrpIoiDg==",
+      "platforms": {
+        "linux/arm64": {
+          "build": "202612240602",
+          "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-perplexity-2026.12.01-linux-arm64.tar.gz",
+          "signature": "JgQU78nLq5bZEmGDo8UvNHRKADQ4rpJ7PAmj7PDoOqiFYFLrUS82qlfW1tWgdBV0NCRxMQFmHgJB/PGFrhUCDQ==",
+          "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-perplexity-2026.12.01-linux-arm64.tar.gz.spdx.json",
+          "sbom_signature": "G8gc5gCqRrpr95OH8G+OBYg8u1no8TuWGQyqiwGia8LTGVAlOtGgHxoMZ6ulpIptfLAn/ZDkD3/5OpWsrijmDg=="
+        }
+      }
     }
   ]
 }

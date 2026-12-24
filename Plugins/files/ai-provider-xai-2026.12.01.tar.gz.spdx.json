@@ -3,14 +3,14 @@
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
   "name": "ai-provider-xai-2026.12.01.tar.gz",
-  "documentNamespace": "https://anchore.com/syft/dir/scan-583acf6c-25fe-455a-bff2-bb068346464b",
+  "documentNamespace": "https://anchore.com/syft/dir/scan-772a0728-f7be-4cd8-bcf8-e08502362ece",
   "creationInfo": {
     "licenseListVersion": "3.29",
     "creators": [
       "Organization: Anchore, Inc",
       "Tool: syft-1.57.2"
     ],
-    "created": "2026-12-23T14:43:20Z"
+    "created": "2026-12-24T06:06:17Z"
   },
   "packages": [
     {
@@ -23,7 +23,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "d6a5c39d8da09f57acc04b6073060e04d081399b024c9a2871e6fc1f3cc50038"
+          "checksumValue": "682d3d08bfbafd06fa4eb0a95d886c16a186ee67579d2a631fa11655dd9ad666"
         }
       ],
       "licenseConcluded": "NOASSERTION",

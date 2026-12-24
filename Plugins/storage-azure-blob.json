@@ -10,12 +10,22 @@
   "versions": [
     {
       "version": "2026.12.02",
-      "build": "202612231455",
+      "build": "202612240609",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-azure-blob-2026.12.02.tar.gz",
       "min_mcharbor": "2026.12.03",
-      "signature": "Rou0yXPiNllU6dcJKM7JNtV4pYvXsc++9uXogdB/17psJflfQvcwWgr5fKVdBuBIlwSJYrQ8i1i/kzpUJgDTBw==",
+      "signature": "nyn89ZD/pMrPUy8D5RA3ri40hTJYjApdJy5452fHQf0cKuMep5NlvqdTSdLwJFObO+0TnvWx4e5LA/our1HpAQ==",
+      "platform": "linux/amd64",
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-azure-blob-2026.12.02.tar.gz.spdx.json",
-      "sbom_signature": "HYasCDetA+C1V5oRMiuYh3XFJi/DN82H1uJLV/ICc6t/+/FT3ns3B7Y7epsN1wGyBZHvxEVV8vdnAswhVDL0Ag=="
+      "sbom_signature": "hDIVko1CkaoF05wb+vIMgMh9Y3zPddVBfF6FFq76kXzNk4ZLILtNiwYuiUsR61o2O5HTKQcl2Je6WTS08E9UDA==",
+      "platforms": {
+        "linux/arm64": {
+          "build": "202612240604",
+          "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-azure-blob-2026.12.02-linux-arm64.tar.gz",
+          "signature": "oWmJu25dDeMr8Q+RM0Z+OwjS1mZgfdAhTZx3ito6OFkl9prm+VCLRAYqn8zqwJC9IjykcZN3Z7noUUSm26dPDQ==",
+          "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-azure-blob-2026.12.02-linux-arm64.tar.gz.spdx.json",
+          "sbom_signature": "nmB/+V9GMUBApiFhn0YQcTBKNc4MdOsa0ftEkBYCyZIOzVIHxKgZxQUNvXcpEDMJa2+5t8mRyJJfLyWJdv++DA=="
+        }
+      }
     }
   ]
 }

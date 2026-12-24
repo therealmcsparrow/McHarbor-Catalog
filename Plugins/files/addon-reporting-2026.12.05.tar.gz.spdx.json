@@ -3,14 +3,14 @@
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
   "name": "addon-reporting-2026.12.05.tar.gz",
-  "documentNamespace": "https://anchore.com/syft/dir/scan-6f7fcf93-e991-4bda-b16c-e2f1b74a46e2",
+  "documentNamespace": "https://anchore.com/syft/dir/scan-3495ab95-6468-4d89-ba20-03abf380b5e6",
   "creationInfo": {
     "licenseListVersion": "3.29",
     "creators": [
       "Organization: Anchore, Inc",
       "Tool: syft-1.57.2"
     ],
-    "created": "2026-12-23T14:35:55Z"
+    "created": "2026-12-24T06:03:34Z"
   },
   "packages": [
     {
@@ -23,7 +23,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "21a6691be02cad6d86f06e5a75a68450e7987925382ff332520fff0fb206b9b3"
+          "checksumValue": "167fd554388b5fe45c1fd0b7164573d86c12156884cac4ad34128322f12113a4"
         }
       ],
       "licenseConcluded": "NOASSERTION",

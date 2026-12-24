@@ -10,12 +10,22 @@
   "versions": [
     {
       "version": "2026.12.01",
-      "build": "202612231446",
+      "build": "202612240607",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-itop-2026.12.01.tar.gz",
       "min_mcharbor": "2026.12.03",
-      "signature": "QNCtZpUiqxtjdVI1cNuzhxVHNfzaSwudTItBH3AtDbhNpIgwU3Lwn4wwduidwVRl6JUcew55GUaXcAnMJN1sBA==",
+      "signature": "5Ea0vBMZCq6v2JNZWMSTkNoWhIGgFpffHqKp2xvM/1i47qzLgMS3CfMgUIt8/I6UP3qFWYKdaeGM2UsJycE/BQ==",
+      "platform": "linux/amd64",
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-itop-2026.12.01.tar.gz.spdx.json",
-      "sbom_signature": "5jc2f7Umsh2RN6qv6BwPddG9VwsFCvKLhn36lvzM3HW3s7sLJYKN8Q+OzuuW9eAfqQdnYr01lFB+xG2HILURAQ=="
+      "sbom_signature": "HiFr4MyzUP6c6vhWiBoJ/008MLAMA8ZPY6cq7Kmp5tZbZ7Fls+iN0/NQaxMym7whOPoIDhmafrjhyj2tKuRzCA==",
+      "platforms": {
+        "linux/arm64": {
+          "build": "202612240604",
+          "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-itop-2026.12.01-linux-arm64.tar.gz",
+          "signature": "pyMizIiBVgDxbCjKRa5/bpVWZEvjzDwm9QV0zDmhvQhhHmJ+8S8KfD8j7f5fMZJ9t0uctT8GI3TiurDSusNHBQ==",
+          "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-itop-2026.12.01-linux-arm64.tar.gz.spdx.json",
+          "sbom_signature": "QosiiBmm4wGNsPxDB5KRUNec/U6EvB1l4vbxt799z/A0hktdJ48Ho4/w3XEISA8HBrRmgDbpeFr+02yx3goJDw=="
+        }
+      }
     }
   ]
 }

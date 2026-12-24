@@ -10,12 +10,22 @@
   "versions": [
     {
       "version": "2026.12.01",
-      "build": "202612231456",
+      "build": "202612240610",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-dropbox-2026.12.01.tar.gz",
       "min_mcharbor": "2026.12.03",
-      "signature": "Bj8nim5HEOHVxmpN9ZNdE0txiam8RdIjmWfv2IMen4mTNx36acgl1jJoLQi2xFJsWTgkr/cJ90KuJJnEUWcRBQ==",
+      "signature": "yOPKCOdx7ri31S8xFlLP4hZg0J7Iq91va1lKzYLJlWMHevyXcmr/qQfr6nILCIZsx5vqW8SzoZBlkzjQHvc4CQ==",
+      "platform": "linux/amd64",
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-dropbox-2026.12.01.tar.gz.spdx.json",
-      "sbom_signature": "cVObAT9fQRdV+b2VNdjdWr7lJxZt3PkxNh9RIC4jlGzmDaWvx4jCry+nLMgv8NOcZLwnB549ItlsHYOLqjz8Ag=="
+      "sbom_signature": "WfMlDyG4Bh3Zpsez7ft8HMuRT1S/nxYel+YPJLzE80uXwGctY3KOPAurakqyINJbbMoNWBhmX6oWoYOmh6q3CA==",
+      "platforms": {
+        "linux/arm64": {
+          "build": "202612240606",
+          "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-dropbox-2026.12.01-linux-arm64.tar.gz",
+          "signature": "HU7/5ROYbpdTwbuR2aeQYCir7mR7orziHyxDNRxEJvU9G1Je/YWY2HDWgZaLl7fOCG6wvb6Blj6MQynapD2JCw==",
+          "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-dropbox-2026.12.01-linux-arm64.tar.gz.spdx.json",
+          "sbom_signature": "owel2uwlcHxAaN4JQgTtNCT3RQrivsJKQH2d+I7HAPk5u/ds7SvIZkic96TPMajoK0O8P3hey9aYArolq+FCDQ=="
+        }
+      }
     }
   ]
 }

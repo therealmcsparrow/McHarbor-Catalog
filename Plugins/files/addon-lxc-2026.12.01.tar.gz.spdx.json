@@ -3,14 +3,14 @@
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
   "name": "addon-lxc-2026.12.01.tar.gz",
-  "documentNamespace": "https://anchore.com/syft/dir/scan-d37ed5b2-ef78-46df-9511-77df9a910be6",
+  "documentNamespace": "https://anchore.com/syft/dir/scan-16299c8b-b48a-4116-bff2-2a98ba6e218e",
   "creationInfo": {
     "licenseListVersion": "3.29",
     "creators": [
       "Organization: Anchore, Inc",
       "Tool: syft-1.57.2"
     ],
-    "created": "2026-12-23T14:34:41Z"
+    "created": "2026-12-24T06:04:13Z"
   },
   "packages": [
     {
@@ -23,7 +23,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "7a96ed5df3d33147a1678a4a0f0bd699cde49bf3aa127aaa11e3ec5ec5559325"
+          "checksumValue": "d2f140bd62d6ee48e5f9ebaf9181a3849d62169f8c7b7d966cfa8b17c5a2dd05"
         }
       ],
       "licenseConcluded": "NOASSERTION",

@@ -10,12 +10,22 @@
   "versions": [
     {
       "version": "2026.12.01",
-      "build": "202612231449",
+      "build": "202612240607",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/identity-google-2026.12.01.tar.gz",
       "min_mcharbor": "2026.12.03",
-      "signature": "lrUclHR5Cnk3OSdZLtK8CdsA9OS0GK/uxWytXwU7mxAztiFiYb9n6byWDFd/2wRG+L9zZOllTXYd4Ssdj4X7DQ==",
+      "signature": "tTHL7QmyzkwZetO9PiGvvin36hQNxKuMWaRBetJZKmD8OagA9mdnhlq1xi2IW9E3cXgy0c5JHd+6EcaULh5xDA==",
+      "platform": "linux/amd64",
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/identity-google-2026.12.01.tar.gz.spdx.json",
-      "sbom_signature": "ZQjobxdLfoi73pAWH2+gf2u2Ycz1Nz/q5y6/zI/V1IAyxGkWhaSdFIfL69U0S19wlmghK+05DFsFs0dcaUlBCQ=="
+      "sbom_signature": "MQ+qVke+MudZ6fDDvgEBdrBS8zlm/rnze3V9crhoG2h0hMLSgU766+df/Zmp2IlRLiUuzcSA/SnpexIxI9XmCA==",
+      "platforms": {
+        "linux/arm64": {
+          "build": "202612240604",
+          "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/identity-google-2026.12.01-linux-arm64.tar.gz",
+          "signature": "Pij8e564fZpXM3dhZM8hJhMcH93t35jAW6oTNb03UVbKdKz5CbTbpC87KZ4OwQxlP9POMlYyf4sUeEa+YT6rAg==",
+          "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/identity-google-2026.12.01-linux-arm64.tar.gz.spdx.json",
+          "sbom_signature": "Q+ri2MlpIjLG9Jekjn86+qc2V8ujxK48vQkxGQsZL3Mjiqo1tRUwzvNKl2LQKlpGHy/6YmW77ZqGn2b1gCV6CQ=="
+        }
+      }
     }
   ]
 }

@@ -10,12 +10,22 @@
   "versions": [
     {
       "version": "2026.12.01",
-      "build": "202612231437",
+      "build": "202612240604",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-deepseek-2026.12.01.tar.gz",
       "min_mcharbor": "2026.12.03",
-      "signature": "OEw/bvAd9xigFudHPhlYiXCTRIwKPMGqCkc8lcTwRwgEnALrQbsxzfFG13clbs8tVlClIUJqhi4JFO6tmy9qAQ==",
+      "signature": "ZG1ZeFcA1M9op0dp8wEcIsUos5zcnoUW52aulux+Hv0Ke3SlTCURX9PyFrWl+UKoVBxr56yw912APWcQUwoDBQ==",
+      "platform": "linux/amd64",
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-deepseek-2026.12.01.tar.gz.spdx.json",
-      "sbom_signature": "LcwUcK1ZgXrCa8eKtfiI01mFD8bUry+ARbRgc4FrHoJDz5fE99tSI1a/fnN/sUi63qpZ5YdSgKNsFrxmbmMDAw=="
+      "sbom_signature": "yZnMgMLNEI1nG7KGSe5nqc3KZHPqPJ+lplXVUlL1h+LjyOaalSRu+4KoGUFtsYW1RdkyzAf0ok+UC6J8gosgAw==",
+      "platforms": {
+        "linux/arm64": {
+          "build": "202612240601",
+          "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-deepseek-2026.12.01-linux-arm64.tar.gz",
+          "signature": "8+LfMPgCL0pQBcG7dlx/zNj/oAqu7fDBktO25inE6T7t1bQVMr8AR9d9F0GAFlAll7Rz3Mm4XBXfwU2OhmLwAw==",
+          "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/ai-provider-deepseek-2026.12.01-linux-arm64.tar.gz.spdx.json",
+          "sbom_signature": "VUzswjAmSP3Ybyt9jwgX3BKJ7IFjEwXGV91UA17sCteqzi5tlZzTU+LZvLw2RtVdTWv9zZO12aBreyVCwuFmDQ=="
+        }
+      }
     }
   ]
 }
