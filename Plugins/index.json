@@ -2139,27 +2139,27 @@
     "icon": "plugin.svg",
     "versions": [
       {
-        "version": "1.0.0",
-        "build": "202612240609",
-        "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/secrets-1password-1.0.0.tar.gz",
+        "version": "2026.12.01",
+        "build": "202612261055",
+        "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/secrets-1password-2026.12.01.tar.gz",
         "min_mcharbor": "2026.12.03",
-        "signature": "pl3oU+k8ajwffmGjHUelJrzMJkoXgb71n8Cy7qcnTPdH+DmzKdXfBznPWeK6r3iAL8zFhEjjZkEhnsxTfMslAg==",
+        "signature": "VRuOzOnf7CUf2JQygMtkrn8R7gLvbh7ELgDJWpowTi2z9ZvAO7elC0tw2azR+aCAoDiXLBBLtG+ZrsksVs1vDw==",
         "platform": "linux/amd64",
-        "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/secrets-1password-1.0.0.tar.gz.spdx.json",
-        "sbom_signature": "Ovf/a76TfRAdbq8/uOilF/YvvPZlH3AyddjRg1K/eEEDTJv1fLhMIA8tdEEXhdJbqbxdpjJKxIzHytPCfAbHDw==",
+        "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/secrets-1password-2026.12.01.tar.gz.spdx.json",
+        "sbom_signature": "wiF4muOgbAK3DVN93DpvVmNyMasGKESYrwUwhtePyT6Zgq1oe1/5rVQyf5YKuNVirT8Eac8brDWSr7ekXlWSDQ==",
         "platforms": {
           "linux/arm64": {
-            "build": "202612240604",
-            "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/secrets-1password-1.0.0-linux-arm64.tar.gz",
-            "signature": "epG9X9MECE3fvF4s5Xb7U0dlH8DWoQmS0JRn9a29Zx2N7lTskeGBCGIUgOQYKaGowXtXaSbxt2x80CpVpjh6CA==",
-            "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/secrets-1password-1.0.0-linux-arm64.tar.gz.spdx.json",
-            "sbom_signature": "VcAvzgZfumC0IrNgb/02mSYLdjQ2XPHRxRStUuS09pmgqzGDlhUZG6TUcToJ/8Qo49Vu/G4MDG/6QbANl2w+DQ==",
-            "checksum": "a567ddb806b48345c249ad2de5d0017dce6da5b0bdfacf5fd5a612bcf3489584",
-            "sbom_sha256": "3df5eca57e3ae8d782f1e804e3789f5ee80427fcee90cb61a013e870a10f126d"
+            "build": "202612261054",
+            "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/secrets-1password-2026.12.01-linux-arm64.tar.gz",
+            "signature": "qYPJNC7fNGTpZplekMP8cmO08eZ6QthdMy9ESa8lDd2Q70ONdmiBkoCstFJxhPdghrJGpbHNOFe7648eFyqbBw==",
+            "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/secrets-1password-2026.12.01-linux-arm64.tar.gz.spdx.json",
+            "sbom_signature": "9CugCs2Nak4ALWYNU0hLPaWVU9duhmwgoe6n/JllB2NTrzoFWxURDWIPV+ta0rbdKBe0zhK1ZCVj2+jdDd5gCQ==",
+            "checksum": "9b72871f63e96aa5117e5114221c0c9fdfe2dec71428962d77a3686b66bfd54a",
+            "sbom_sha256": "68a9bffd766ba0baa692c2c5369b845cb2826d8fe2f4ba5b756fe8e6ae1125d6"
           }
         },
-        "checksum": "6e189648235575857bd40eeac836d6a8ad736f86cbfcf080e16c9f4e56f81b6e",
-        "sbom_sha256": "7d6e823f1d58075a202706b7c6ebb588e1621b95a989dc2b3d1b8c3a51acfc73"
+        "checksum": "9df0f5e580194e96110c6604d405c4dfb7c9f7ebbbd11a439d7dd19137a9dac9",
+        "sbom_sha256": "cea6ff9c3ed66586ba4b1ce33f7834d440e044ca0cffabb8c17fd0201f89ddc8"
       }
     ]
   },
@@ -2174,27 +2174,27 @@
     "icon": "plugin.svg",
     "versions": [
       {
-        "version": "1.0.0",
-        "build": "202612240609",
-        "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/secrets-bitwarden-1.0.0.tar.gz",
+        "version": "2026.12.01",
+        "build": "202612261055",
+        "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/secrets-bitwarden-2026.12.01.tar.gz",
         "min_mcharbor": "2026.12.03",
-        "signature": "abq2Hik+QbUyEVt0zy6F0Nl3LPMx2Od5e4GFIClC4EUAtHnJxlUorN7F16WN661bWi7SgBGMXQrFQxGGut2WDg==",
+        "signature": "ItOLi3pxxW3ggLCm0TP3f5OOW59gL9O5/3DU6hZl+sfiB0f+zGcoriEmhgjx7+VYsI2M9cqxcJvMq8KFd3BsDA==",
         "platform": "linux/amd64",
-        "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/secrets-bitwarden-1.0.0.tar.gz.spdx.json",
-        "sbom_signature": "3rb46F/xIIHF+vX3rIc4YlAhusKiFGuLMxYaPM1UXARrDLC63N8dEN/cTDiwSD51/vEHatDGOKWQlHyphZq/BQ==",
+        "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/secrets-bitwarden-2026.12.01.tar.gz.spdx.json",
+        "sbom_signature": "goieUVNLWaRwtZ8Q+OT2XtvZjB/2kOkVE3fuOi2J4nQn1QR8tMZST+YAEL/yZATCptKnGy9iVAPR2igVmsKQBw==",
         "platforms": {
           "linux/arm64": {
-            "build": "202612240606",
-            "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/secrets-bitwarden-1.0.0-linux-arm64.tar.gz",
-            "signature": "l/HQlAbbvK3CkrAG5SbmE84tKo85w5EPvwTwKjefgrZTZQdyquym+ZW8rmy67he0QYRQn3HD3icufLyE4/AvDA==",
-            "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/secrets-bitwarden-1.0.0-linux-arm64.tar.gz.spdx.json",
-            "sbom_signature": "i10XRDSN20ItFlVKAQ2bTTg8NfnkIFux1Y86cnd+fJjjB4TduW5kVD4VuqZgGXIkeYZI5/Oo81XwvgfYS55MCQ==",
-            "checksum": "34c16df0e6c20cb4bf69635208abfb3767e3a6c207fc365d7ff0291d6e667964",
-            "sbom_sha256": "988f1ed641cd9b2f55bdbd0bfe651464b3620980146a4be41825bee977e2c66d"
+            "build": "202612261054",
+            "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/secrets-bitwarden-2026.12.01-linux-arm64.tar.gz",
+            "signature": "GtZvqrJXHT4Ff/6I8KOPfgvqbCTEVOjNTBW1q7zXCT8MBSFiWMJDpnIHVtsvLhYE8RZJQ7ZFeWBXIaqsvCkjDQ==",
+            "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/secrets-bitwarden-2026.12.01-linux-arm64.tar.gz.spdx.json",
+            "sbom_signature": "VYJ6/XsaFQk5jKLuMLOleOJPTRlY//NncXlHyA8638JlrkSw4KDxRUl4JRaStrOPFNr2XEr/VjqA+ec1W27sAA==",
+            "checksum": "1641690695aa7b94e30227f4512ec53846727e47b92ebaefd0fd8386b27d8e5b",
+            "sbom_sha256": "b0cebb417ac7602d37569a0a022325fb03300c04b9836465b1892ca05b27fcc3"
           }
         },
-        "checksum": "34da49f0027831045064af937bcd5bc926d62a58da6ba60cea39ff37fb5f2f6d",
-        "sbom_sha256": "3585afbacffac4a7c9d28bd24d42f1007e38b3b247f2b75963a3672de9f160e1"
+        "checksum": "aaeef6efe774ea5b85361135589fd56f808c3b401ebb12d5d50acddae1047a01",
+        "sbom_sha256": "9b5b6d2eafe031d6c60add0a802dbc14b80c871688e173c4f9d46e34a18d0211"
       }
     ]
   },
@@ -2209,27 +2209,27 @@
     "icon": "plugin.svg",
     "versions": [
       {
-        "version": "1.0.0",
-        "build": "202612240609",
-        "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/secrets-infisical-1.0.0.tar.gz",
+        "version": "2026.12.01",
+        "build": "202612261056",
+        "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/secrets-infisical-2026.12.01.tar.gz",
         "min_mcharbor": "2026.12.03",
-        "signature": "o3qbttZOm5OiarKkmnWrrCloQUHgizRKvbtD7kucYBWM7nzxWb5cLZC7xhY9Gv3A8z0xoitZYAmvV9KuWg5CAw==",
+        "signature": "z3t9FyaN4qPoqddcjPB+3zplMlKtwGUvNEZRc4fQPYIc1kUatMZIqPxCzBftios0H0nn4wx1eyVNBdXKUleDBA==",
         "platform": "linux/amd64",
-        "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/secrets-infisical-1.0.0.tar.gz.spdx.json",
-        "sbom_signature": "SIUxlheGz1URzQy3lpYbo5szdCjycRLv7yM+umRqT8eDvxPm0LiJwGKLuVhltzJJMVs+n5zoUXefqKUzkACFBg==",
+        "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/secrets-infisical-2026.12.01.tar.gz.spdx.json",
+        "sbom_signature": "S8oaM1gNKvUO9BSY3v7sRbdIvmq9jnQiAqXSLgLwjE/WvCIoXlUEz/axjJf7aCnIZS3hZk2H1MB0E9s5peHvBg==",
         "platforms": {
           "linux/arm64": {
-            "build": "202612240606",
-            "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/secrets-infisical-1.0.0-linux-arm64.tar.gz",
-            "signature": "mP7RDsAtI28PFmNtK9vFGaO07KxcJMhFPUOKGtcdmSXdMMFekGyjGWMF+LTImyVkZsND4ig4rlN0+gg0BjA3BA==",
-            "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/secrets-infisical-1.0.0-linux-arm64.tar.gz.spdx.json",
-            "sbom_signature": "2tCTxCU8uz6mzo8SZjm0c5DJVml6b+wB4avUO0BxLMM/XRjiLnRbZrviMsB476PqlbfAQc1Ev7SlbuWgQE1zAg==",
-            "checksum": "a978b64ac89092c1af3e7cff09bf6f15152d50f3fe75124fe20c85c56f11f140",
-            "sbom_sha256": "4fcd147cee6bb43e9637bc018d305f094a5efc8401fc74793a4328e03d24620a"
+            "build": "202612261054",
+            "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/secrets-infisical-2026.12.01-linux-arm64.tar.gz",
+            "signature": "p/WITU6gPYw5w1EmoV6h4sTPHSxUApy/7lsrZZcmxOKvcmxRfIdeFXAv9MUqypeZyVZvJKpmpuYH98uUBSz2Aw==",
+            "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/secrets-infisical-2026.12.01-linux-arm64.tar.gz.spdx.json",
+            "sbom_signature": "AdkxvobOsf6kxocrrHjyx45tUCsFO9IegyCknBqf0mJIRzRMZdZ5HTly064wh6b9Dn3xOxDcIZ1re7P56DyIBw==",
+            "checksum": "a483beed75bc2664342d9752d8845f0926848de69414032f153f84ea55625003",
+            "sbom_sha256": "c97718265b7686c3969ab787597ee30482f7310e8d08add0d9d2406ead96c89d"
           }
         },
-        "checksum": "5c04c961bdc469d0f31088202957ad9e3a52fb943597ce22389337f62aeaa90d",
-        "sbom_sha256": "895635d3ef3ff731047cb1fdb2c614319fada35387af3abdbbf432de90f97b9f"
+        "checksum": "810e79d26db805480fac46dab23897513f69b6e1b5e9a5a609ed191754109220",
+        "sbom_sha256": "7adc4ba51374be1dbec4fcdbef919588d33af31a188ea22646f8557d6cf8364e"
       }
     ]
   },
@@ -2244,27 +2244,27 @@
     "icon": "plugin.svg",
     "versions": [
       {
-        "version": "1.0.0",
-        "build": "202612240609",
-        "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/secrets-keeper-1.0.0.tar.gz",
+        "version": "2026.12.01",
+        "build": "202612261056",
+        "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/secrets-keeper-2026.12.01.tar.gz",
         "min_mcharbor": "2026.12.03",
-        "signature": "n/ROSj+g2nuc5l8gG7qRvF+MIF8NCbsULXmWzbUxnmIqhiJhqnFVwC02Yo/rWTd3wHIFge61tp3q233Tv827Dw==",
+        "signature": "bs+CvO59+9G9Jb4/Zzd7/SjbCYCByIu2bxElgZqzpH1YGEpxvDEWUVH4RmASxeJ4aI4oEWufCKaKvYYFdZ0YAg==",
         "platform": "linux/amd64",
-        "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/secrets-keeper-1.0.0.tar.gz.spdx.json",
-        "sbom_signature": "vLIss37AUT7H9Se62qjJDU+C0gSfeu88q7R4f5jq44O5ciGsyQl9l8PpvTbAeBWl1GKgAF/2QI63BPNgX5PODQ==",
+        "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/secrets-keeper-2026.12.01.tar.gz.spdx.json",
+        "sbom_signature": "ycefBjzaBDKpGSGPwqi0TFYKJ0nCH7ADAoxZ1S+O9bpkD10Du1nsLJSwdGe9BU0Xho8716wsf2Jt4yYux60gAQ==",
         "platforms": {
           "linux/arm64": {
-            "build": "202612240604",
-            "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/secrets-keeper-1.0.0-linux-arm64.tar.gz",
-            "signature": "Vp5sQkZETPvxEbCKdq7EfDqWjaZ0HJI5s8K7WJ4jtCyG/j5FRklU1ZjTgmM1Prp6BST3OH0lTE3Eies14nZLCg==",
-            "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/secrets-keeper-1.0.0-linux-arm64.tar.gz.spdx.json",
-            "sbom_signature": "w27ENn2psUXGaZZqrII1bDmCuPUkhYa3qUc93I4dwTDhWdnAyRpg5Ywyd6im6ELtlMngew24bg98fmCN1PxWBQ==",
-            "checksum": "7aac40d7fb119d76c32016581cb11093980a87e10a5b2290377a3284c0fbe54d",
-            "sbom_sha256": "35421bcc4439e35a0431c8b782bfca69284b3d71c25f9075506964562bbff199"
+            "build": "202612261055",
+            "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/secrets-keeper-2026.12.01-linux-arm64.tar.gz",
+            "signature": "BHGg6714c9MPhLW4XJi0taObaIMbBEJi+D3qtP5iZJkXPr4oK5a8T72vlupgJ6LVGTCL6aNWAjgQTA2+aLdJBw==",
+            "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/secrets-keeper-2026.12.01-linux-arm64.tar.gz.spdx.json",
+            "sbom_signature": "lFn9dpo1IrXJ4oqdlU63WZVRUVLabWYk+i8MmY1jpuNqx34mvCqy0nRxJzm9+s4S4dz2ChXyupQqq7eT8V1BAA==",
+            "checksum": "22c67ba9a8198221d4cc621ddde8d12f5327bfbfee6771c67eb42c9a4a7386b2",
+            "sbom_sha256": "1de3cd4c092371c914d1f24546f7d0d6cdbb749823897c8618501b65356cde36"
           }
         },
-        "checksum": "9a6b690a145196398e07e7e2dca2ae6136eae73532c18795747cd8ce9e3b4a0e",
-        "sbom_sha256": "e1986bdca851657217ae9a5eb64f3ec1c92d630fa06ac78cbd9ea8a556b250d4"
+        "checksum": "ae9b7b479b012cc6dc92f2bd04c472878b09fb78fc1bcda928c19723c5c17392",
+        "sbom_sha256": "4a8eb5da6d3fedda4cc32b18861b5015c84109beb9d8bf28eed0508ac56f4490"
       }
     ]
   },
@@ -2279,27 +2279,27 @@
     "icon": "plugin.svg",
     "versions": [
       {
-        "version": "1.0.0",
-        "build": "202612240609",
-        "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/secrets-vault-1.0.0.tar.gz",
+        "version": "2026.12.01",
+        "build": "202612261057",
+        "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/secrets-vault-2026.12.01.tar.gz",
         "min_mcharbor": "2026.12.03",
-        "signature": "PAl0IhHsK16dFaQM78PMVgFGQUzcxisGR4/NcXVJ2Bfg9bvzZtV0v5e2Q1pBdpB+9xpGmzEUkStoU0+LPlEACw==",
+        "signature": "UbbWW+oaN4o+jZV+p0g979KXw37ikRyU+8J6qUIjHbKTDhRc7KzX/iJB4ITYI1KBrFrb+5hYsTdz4mIPMr0GAg==",
         "platform": "linux/amd64",
-        "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/secrets-vault-1.0.0.tar.gz.spdx.json",
-        "sbom_signature": "c0sKAyeciuNz63Wvh674pYSjdU9tZrLirpuLk+wvtTDgRReR+T5dWnCFilkGZXQlJq7Q0at9SPD7teQEoAWlCw==",
+        "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/secrets-vault-2026.12.01.tar.gz.spdx.json",
+        "sbom_signature": "mghzhzpiUCu74ErZ0dL7wgTEgD7XKIx6gpXjGKyLp39z6A/O5YovljRCj9iOXDSIm3yOIsjiQsc5oFvSjQzVBw==",
         "platforms": {
           "linux/arm64": {
-            "build": "202612240604",
-            "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/secrets-vault-1.0.0-linux-arm64.tar.gz",
-            "signature": "4Pm4DXR/G8ZE9RUQX/62tn9R6RtrDtK8HStJXsb6wIndisZ/ZG4ijaRSVgeBvPiLRLLf3ty3JvvSHxUbYfKxDA==",
-            "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/secrets-vault-1.0.0-linux-arm64.tar.gz.spdx.json",
-            "sbom_signature": "IogwLV83y5SzY9RnMqasiFDNtnUQIuy+KQlsnRu7a7iT7/9lKCVlTXmY3t+2ik0p6uRspNXnpt1H40NBBZz2DA==",
-            "checksum": "85d2098209747a94fed1688b92302147e3dc700ff2623f0959a7ff35c1a67922",
-            "sbom_sha256": "a359a5322c1002b33db11b2cb5cc4c35a89175f10070e807af42781d8f8e18ca"
+            "build": "202612261055",
+            "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/secrets-vault-2026.12.01-linux-arm64.tar.gz",
+            "signature": "EZUw1EGxz3oQCLSp5khdPEMlsy8UpJQd6uPNsEcjht/bVvLFyuPyC5qoxcKOhG+ASijlixXaO9ZYaMY2zrKqCA==",
+            "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/secrets-vault-2026.12.01-linux-arm64.tar.gz.spdx.json",
+            "sbom_signature": "0eCNRSEPKnQL7ePVldfKeot4+ru40AQ/qmZjpxhoWzKAz0JRGYvCoMKLY5p1EHBHYyjzBOtD81cy70R3maCeBw==",
+            "checksum": "7df0d86b764d568df11aa0ed606ab4b816f8f86a43d9a29c5ce914496c029966",
+            "sbom_sha256": "d57b445f41dfbf60c89b842dd6cf212f6c342854914b7bb7e129c797d5ac5723"
           }
         },
-        "checksum": "1a55f32f458eda884bbc18d6b9f0d0f993843c037975b42814e152567ea16484",
-        "sbom_sha256": "b9e6b86a8f2614155518f0307b6f954e13cf8ded58055b0702154297752e70fb"
+        "checksum": "6da79d9a595171dd7adbadc7cbab3b1c1d2e5b6c48c3b9862a4010abc9da2059",
+        "sbom_sha256": "6735a114eb3ac44756e470414cdd701fc1453239d85a4166fd80c3b9d32d8b95"
       }
     ]
   },
