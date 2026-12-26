@@ -10,20 +10,20 @@
   "versions": [
     {
       "version": "2026.12.03",
-      "build": "202612240601",
+      "build": "202612260344",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-kubernetes-2026.12.03.tar.gz",
       "min_mcharbor": "2026.12.03",
-      "signature": "EPNl+n3NGu0YZoorosie+/f526p6Ec+4/zne23cnlfTJC2GP50JTa1/jcNO2xju9V+yAEW5tL3CaGhm8XVzPCQ==",
+      "signature": "u88l7E8COOC/XthrtnxiCaZat3cNW43cI+Z/1LYPWA3oVK+kfwimytksMWkBFDrxkWUfFwLAhODB3n1Y+2mfCw==",
       "platform": "linux/amd64",
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-kubernetes-2026.12.03.tar.gz.spdx.json",
-      "sbom_signature": "46hVSmM6v56VYKB+u0iNUUZ2q67yhUJY2Kun8pEzlbessKbFOg5pAvtGXOaV3VHc+/+mZdZQ2QxYu4eFrJDhCA==",
+      "sbom_signature": "NhU1y0SmLQmUksE2VQwRLWftDkK/P3YGbDzTB5v5Vj+xpePkOgib0rGw9DMT+bwcgWThPmEfW4YgBkeXPGr1Cg==",
       "platforms": {
         "linux/arm64": {
-          "build": "202612240600",
+          "build": "202612260347",
           "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-kubernetes-2026.12.03-linux-arm64.tar.gz",
-          "signature": "scEjbSyFpr4Fj5hkWamcesmNoBtzFplOvK0/R1cROc/7sCoZDVzfVPSRZmjFHuEoYANxJwnp85b+VFf/paPCAg==",
+          "signature": "1zZkRi10p6zSn6wCQFo0ZAZcqLhHo12MW8NKJ1G/Oa4EfwB2m71x1aqtBB1C59BJFjogIrDTbSC/FjL/TawFAg==",
           "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-kubernetes-2026.12.03-linux-arm64.tar.gz.spdx.json",
-          "sbom_signature": "qh02u2C2MFRpCCBfdZ1W0T1J6QY44wUYC5RKP0cO0yoapgPJ/bpZe2vp1e4BP7BoSEmAPObkzfxoa15ru373Dg=="
+          "sbom_signature": "/g+wUJ9sDsncjjiRsfXrYLYGiRZSZUClPeZA0Mj98f7f0t6JAqEwf7BtaL8z6ds/Qy8C9IS23ff7dOA6yMTsDQ=="
         }
       }
     }
