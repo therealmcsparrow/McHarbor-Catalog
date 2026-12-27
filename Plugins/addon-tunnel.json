@@ -2,7 +2,7 @@
   "name": "Tunnels",
   "author": "McSparrow",
   "license": "McHarbor",
-  "description": ">-",
+  "description": "Publish services through a Cloudflare Tunnel or Tailscale without opening a port. Runs a managed connector (cloudflared or tailscale) per environment or as a sidecar on one stack's network, keeps its token in the secret vault, and publishes hostnames through the Cloudflare API or a Tailscale serve configuration. Also a hostname provider PR previews can use.",
   "slug": "addon-tunnel",
   "icon": "plugin.svg",
   "versions": [

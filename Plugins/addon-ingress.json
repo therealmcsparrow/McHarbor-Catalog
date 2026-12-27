@@ -2,7 +2,7 @@
   "name": "Ingress and TLS",
   "author": "McSparrow",
   "license": "McHarbor",
-  "description": ">-",
+  "description": "Publish containers under their own hostname with automatic HTTPS. Installs a managed Caddy reverse proxy on an environment, then maps hostnames to containers with HTTP to HTTPS redirects, basic-auth, IP allow-lists and certificate expiry from Let's Encrypt (HTTP-01).",
   "slug": "addon-ingress",
   "icon": "plugin.svg",
   "versions": [

@@ -2,7 +2,7 @@
   "name": "Loki log store",
   "author": "McSparrow",
   "license": "McHarbor",
-  "description": ">-",
+  "description": "Keep container and pod logs after their containers are gone, and search them from the Logs page. Deploys Grafana Loki behind a token-checking gateway on one environment, or connects to an existing Loki, and ships each environment's logs with Grafana Alloy. Each environment is its own Loki tenant, with its own retention.",
   "slug": "logging-loki",
   "icon": "plugin.svg",
   "versions": [
