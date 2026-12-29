@@ -9,21 +9,21 @@
   "icon": "plugin.svg",
   "versions": [
     {
-      "version": "2026.12.06",
-      "build": "202612240604",
-      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-podman-2026.12.06.tar.gz",
+      "version": "2026.12.07",
+      "build": "202612290907",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-podman-2026.12.07.tar.gz",
       "min_mcharbor": "2026.12.03",
-      "signature": "B7oS3G5414R9XjJAbKTA6xP+385FeyotJGNwUBV56wb57u99e50R/g3J3jvKHcVpBG0P1aSJ8oLxHAktjLh5Ag==",
+      "signature": "hYeYIsFGk9H9c7AtlS706ti6alHm26f+/ye9nRyWq02L1DTSfDwKzOo0+fK5rQGMtNduB93OV6iWRpSthV7eAA==",
       "platform": "linux/amd64",
-      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-podman-2026.12.06.tar.gz.spdx.json",
-      "sbom_signature": "+KzXw6f6dpLJdUlfMez6pY0enb5g025wjReX+I991D3aderHt7/+n7Erdv23Q1CnTvyNZ8Wvj79z5Anl4Jn4CA==",
+      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-podman-2026.12.07.tar.gz.spdx.json",
+      "sbom_signature": "SAnCgMl5ElmyNxNTASxmjisd6ppIFkyQExMqvjzkR7hEK+9teK2NVnQSHDkEX7nTRfcOcu/2yw51d+8vjWA7Cg==",
       "platforms": {
         "linux/arm64": {
-          "build": "202612240600",
-          "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-podman-2026.12.06-linux-arm64.tar.gz",
-          "signature": "WDRWPHiLdlkV3FVSQT8BUQE//MDSwTQPAhxOBzYu9PwgBocR2FC/x7bEUny4HUEyZsA24heuCcDPAntiYyFQDg==",
-          "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-podman-2026.12.06-linux-arm64.tar.gz.spdx.json",
-          "sbom_signature": "llPJimUeNsZJ2tZbEz0yO5O0d9YMEmPAmagYyUXte18tvpIQb9LeVv5MCi12YKrjM88AasN05YuqDM/SgqaLCw=="
+          "build": "202612290945",
+          "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-podman-2026.12.07-linux-arm64.tar.gz",
+          "signature": "cUOgR3P6bmZQOdTGAcL68Bw+YBtLmnvMrPAEk8dPENYrXVumgjcUM/kFaZyMogfCgVfmtnmbqm1tulENxHTVBQ==",
+          "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-podman-2026.12.07-linux-arm64.tar.gz.spdx.json",
+          "sbom_signature": "yMsECLbVXZNsmwjDZlJmgc+id1ktYfguWnqWZLZ+nB80Td8aAMwioCvfiuk/2FJq9/x6YOercK587LMZCjNOCQ=="
         }
       }
     }

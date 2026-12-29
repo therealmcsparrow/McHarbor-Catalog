@@ -9,21 +9,21 @@
   "icon": "plugin.svg",
   "versions": [
     {
-      "version": "2026.12.05",
-      "build": "202612260153",
-      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-reporting-2026.12.05.tar.gz",
+      "version": "2026.12.06",
+      "build": "202612290937",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-reporting-2026.12.06.tar.gz",
       "min_mcharbor": "2026.12.03",
-      "signature": "KKQftoFtYjdNYzwcyhMrz2AGg9qVA1wTlGbIFzA8dIs6dGYf4UhnckFDdu6l6I5cc/AgFcM3urzE/6Rx9VruCQ==",
+      "signature": "PwlE6iLUcb4dgBNRZ8D83AT/yk1M/Bd6WKaBFlHdpxa4cqXF7QMUC6y4anP5EB+Mm9jd5qVHJHxfSYeoDCoiBw==",
       "platform": "linux/amd64",
-      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-reporting-2026.12.05.tar.gz.spdx.json",
-      "sbom_signature": "+WfcX9HIrFnPkkpce7B2lVCi+2LkVGA16b3b7J4acfk59dgJKnVDFnIlxxTTi6NQvIJRaG30NofPjtNQNh+eAQ==",
+      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-reporting-2026.12.06.tar.gz.spdx.json",
+      "sbom_signature": "Gt+FfdOt4S0qN9/d/BhGqli3qVPiIedXbT+jHJ+rEeIUr0S96SgrYdNyEjCj5l+lL6jb6XBcAV8wj7NjBCKRBg==",
       "platforms": {
         "linux/arm64": {
-          "build": "202612260158",
-          "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-reporting-2026.12.05-linux-arm64.tar.gz",
-          "signature": "F5v1aahd2gV+7gl987hiFA0mulg0fI1wQUOZCV+EyUbi46/So7NCMS4BlzNfmnJJ6Te1ZFBFmvdMQlKrPBOqDA==",
-          "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-reporting-2026.12.05-linux-arm64.tar.gz.spdx.json",
-          "sbom_signature": "XMweYS9ke3ImWtc+HITSlUqdODLSUFE3wILp3M40A7LKNZ5a9jllLmCqxQ8hJLKt+bqp2xHCBLqlT+8JvbfYDA=="
+          "build": "202612291021",
+          "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-reporting-2026.12.06-linux-arm64.tar.gz",
+          "signature": "gVHeq8SAdrbhI01AVSh9pne5IKEt5x/QEAshEW1BjR088WBvDHyPnaobX2nrX2KDeieKsEN+iOJxWamOVHbrCg==",
+          "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-reporting-2026.12.06-linux-arm64.tar.gz.spdx.json",
+          "sbom_signature": "auTs/kJt7GSpJ8nUVR2i986AA+h0ycIbGXrtE/FoVyuzfdmfm0ZrNNbzIvGmZYqtLoEI2Y817bg45xfGBZyXDA=="
         }
       }
     }

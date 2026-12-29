@@ -9,21 +9,21 @@
   "icon": "plugin.svg",
   "versions": [
     {
-      "version": "2026.12.01",
-      "build": "202612240608",
-      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/logging-syslog-2026.12.01.tar.gz",
+      "version": "2026.12.02",
+      "build": "202612290916",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/logging-syslog-2026.12.02.tar.gz",
       "min_mcharbor": "2026.12.03",
-      "signature": "aTTbiQnu3fAZzN1knCe5oOoH+6UDHkFMOJLhPRl1l+9xusIPyfbFrdd+oTmyaoZz6+KWID5+Dwgq/BzKoq7eAg==",
+      "signature": "MCenjE9+40SPLNMxakwORaojDYVPK9tRYRPaFKqYS+5p4FfeRjQw7NM+dHywQ+48QbeofA/2kyihMi280HGVAw==",
       "platform": "linux/amd64",
-      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/logging-syslog-2026.12.01.tar.gz.spdx.json",
-      "sbom_signature": "+SvH+a8GKMFIRBmapEAMYYliyu+/D4Q+QkNSCizMJwa6p4r4+sRhUUa9MiHjHhSXxoLCxR1mDDu5LObGAz1vAQ==",
+      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/logging-syslog-2026.12.02.tar.gz.spdx.json",
+      "sbom_signature": "PyIxfQELvY+/zaszVpsO07SmIJLtZtTGpGaDvEQrXwq5K/KXffCrcwSRQ+qZfftttH3H3kO6iIILrdO8y3bcDw==",
       "platforms": {
         "linux/arm64": {
-          "build": "202612240604",
-          "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/logging-syslog-2026.12.01-linux-arm64.tar.gz",
-          "signature": "DfjOYUK6ENwI68f1L8G/SbKYT3XcH52RgB4e8/JkcqKF6hwWfzuPbLm4qbOlqxvlejv9J9H9CaRHcv2UxA6XCw==",
-          "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/logging-syslog-2026.12.01-linux-arm64.tar.gz.spdx.json",
-          "sbom_signature": "SHl9oC9Rk+49v3Spl3DH/fagUOBW7RhyzbyQjOIHDKlrYmbS3oDno9CqyVIwCFtpwAYo9ubkbXDnoDQvEmEPDw=="
+          "build": "202612290955",
+          "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/logging-syslog-2026.12.02-linux-arm64.tar.gz",
+          "signature": "46p/HK5mdgNFOhKM01t9iVTz3imOZTLvhpL/f6shFTXz7zK6iNKCnGW24Ngq/3ZKpPCq2YsRUoOZHo1JAvNcDA==",
+          "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/logging-syslog-2026.12.02-linux-arm64.tar.gz.spdx.json",
+          "sbom_signature": "+Y1ZMrfhtfXhFFL8QooMznmU+SDQlFe6/LZ9FdVlwPLihuqzbvSf/YVAsrkcjrGOhy6f+wT5eUxjr5v4lxN6Cw=="
         }
       }
     }

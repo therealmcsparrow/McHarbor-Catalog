@@ -9,21 +9,21 @@
   "icon": "plugin.svg",
   "versions": [
     {
-      "version": "2026.12.03",
-      "build": "202612260344",
-      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-kubernetes-2026.12.03.tar.gz",
+      "version": "2026.12.04",
+      "build": "202612290911",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-kubernetes-2026.12.04.tar.gz",
       "min_mcharbor": "2026.12.03",
-      "signature": "u88l7E8COOC/XthrtnxiCaZat3cNW43cI+Z/1LYPWA3oVK+kfwimytksMWkBFDrxkWUfFwLAhODB3n1Y+2mfCw==",
+      "signature": "sH944bbJy7N+/o8szBdV31pw5VBvqe4QRB37hFbwAp4my2ajvRjzIqiWHzq/81YHR+KvVt+ebBwXmWsJzOpQDg==",
       "platform": "linux/amd64",
-      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-kubernetes-2026.12.03.tar.gz.spdx.json",
-      "sbom_signature": "NhU1y0SmLQmUksE2VQwRLWftDkK/P3YGbDzTB5v5Vj+xpePkOgib0rGw9DMT+bwcgWThPmEfW4YgBkeXPGr1Cg==",
+      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-kubernetes-2026.12.04.tar.gz.spdx.json",
+      "sbom_signature": "zxvVaZp+KkTtB0N4nsBPBoVKYPwZ2I9ZySoy6NBIPCaRPKgp5wPvSd34tzeRxksOZ/A94CzRW+Boh673XfuCAg==",
       "platforms": {
         "linux/arm64": {
-          "build": "202612260347",
-          "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-kubernetes-2026.12.03-linux-arm64.tar.gz",
-          "signature": "1zZkRi10p6zSn6wCQFo0ZAZcqLhHo12MW8NKJ1G/Oa4EfwB2m71x1aqtBB1C59BJFjogIrDTbSC/FjL/TawFAg==",
-          "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-kubernetes-2026.12.03-linux-arm64.tar.gz.spdx.json",
-          "sbom_signature": "/g+wUJ9sDsncjjiRsfXrYLYGiRZSZUClPeZA0Mj98f7f0t6JAqEwf7BtaL8z6ds/Qy8C9IS23ff7dOA6yMTsDQ=="
+          "build": "202612291037",
+          "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-kubernetes-2026.12.04-linux-arm64.tar.gz",
+          "signature": "0M/3HDiRxt78RDlDYsxUT3ofxjFNK8ofJ9QM93HZwQsudQ6K+Sl2TZMHeq6xAFMNX/MdkNydUbL8aLqadBZhCw==",
+          "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-kubernetes-2026.12.04-linux-arm64.tar.gz.spdx.json",
+          "sbom_signature": "VPgdA5dlOjew9a71I/VbpOciyGow13OsyjC07kIxI21aqTfoHb1BgOoTaw9C5OdUnFX2O7CRC3rSB0pp29+iCw=="
         }
       }
     }

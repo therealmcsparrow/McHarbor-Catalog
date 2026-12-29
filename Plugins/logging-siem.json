@@ -9,21 +9,21 @@
   "icon": "plugin.svg",
   "versions": [
     {
-      "version": "2026.12.01",
-      "build": "202612240608",
-      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/logging-siem-2026.12.01.tar.gz",
+      "version": "2026.12.02",
+      "build": "202612290916",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/logging-siem-2026.12.02.tar.gz",
       "min_mcharbor": "2026.12.03",
-      "signature": "4czLYGgCu7RUc1eL2pS8P9nHWnVMXPHAAU4OGCV0tG4TgkXcSt3bKtOtTyciNqPOdK4gt2y9VtIPY9B1TwZPDA==",
+      "signature": "oNhxXeJCUTBmorCwp8lfMqghT+StSzvoJ+raWUsFN8gQtaEbKvHJybSZWNj7hrkr9p/TIDadF6mQ02klFgO3DA==",
       "platform": "linux/amd64",
-      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/logging-siem-2026.12.01.tar.gz.spdx.json",
-      "sbom_signature": "19CsooK8AAu08XWhNi5x1PafwdKtnHG7OfoUpywZbBU9UpRMzUDXpEexnMXPPk2z/VH7UHKrQKiZnUdehxuCAQ==",
+      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/logging-siem-2026.12.02.tar.gz.spdx.json",
+      "sbom_signature": "SfDn5BI2IzH8AM5ALw9he2Ii7Pe0gUBx4mk6W5jfitKX3sc7Nf+/at3Y1yt54zFrzf3SybS4t37djVCvl94RDg==",
       "platforms": {
         "linux/arm64": {
-          "build": "202612240604",
-          "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/logging-siem-2026.12.01-linux-arm64.tar.gz",
-          "signature": "2vkKy20FDaTCGTuVMbYMkYRH2tYUY755Et53QiklmedgrsSoDhGUc29dL4Wk5NnjY8EXHinyeEcWIClQcSicBQ==",
-          "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/logging-siem-2026.12.01-linux-arm64.tar.gz.spdx.json",
-          "sbom_signature": "ly5f44X53nn0u6xX3MvwScyHL/k7QHvy0EPSjRmg36mz2LvXqQ0nYnJ3mGq6zUAMhNCiZCxo8xFbg63a1dVODw=="
+          "build": "202612290959",
+          "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/logging-siem-2026.12.02-linux-arm64.tar.gz",
+          "signature": "CA8+BhiZwdpZ1/VZz/Lrbux1t4hJ1JF+ZuMd6veMeqvZPWVUeJnxbZvgP7J2dD9cXDlL4HVnYyVkh6cwGShYBg==",
+          "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/logging-siem-2026.12.02-linux-arm64.tar.gz.spdx.json",
+          "sbom_signature": "b7dFkFT6gKd+SwR+Qz48Wm1G1UhbRJJgb9UV/NKEWdAg0c5PrIxr49TtB27Hdin6EyhdFVjS1YqbV/GWuGbBAw=="
         }
       }
     }

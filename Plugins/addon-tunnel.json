@@ -7,21 +7,21 @@
   "icon": "plugin.svg",
   "versions": [
     {
-      "version": "2026.12.01",
-      "build": "202612240604",
-      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-tunnel-2026.12.01.tar.gz",
+      "version": "2026.12.02",
+      "build": "202612290905",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-tunnel-2026.12.02.tar.gz",
       "min_mcharbor": "2026.12.03",
-      "signature": "ZBeLXBvKLIHdKc7EvtGw8oGLuBEJDXD95cwdN3darMM0YXvcBG7DRFC0JSxUWrMz95f++edFwa0UwSLAkaZZBQ==",
+      "signature": "4V4m/W0PybPC1UJ97Fm7VFLHAs4zpf6ilMEodQyxt4lmU4El8JUOX1Yfefu7bvJZkG9n0m2ohDHVM4JqFGg/Cw==",
       "platform": "linux/amd64",
-      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-tunnel-2026.12.01.tar.gz.spdx.json",
-      "sbom_signature": "6z2kP9EwB/3BcZp64GB7lqoXUxRvnZr+vtH0WVjsgLbVSfCRXVjEqlnSNVzfwUY+wfmcHVUPaaANHZ6xdl9TCQ==",
+      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-tunnel-2026.12.02.tar.gz.spdx.json",
+      "sbom_signature": "P+cwSDn8YawyKLQHqvQwI/qUNqWllSYaTYvz8Q/FnLtPEq45uJla9wRccKY+XjAHLFnDN4XFkd/CkHhfKyZTBw==",
       "platforms": {
         "linux/arm64": {
-          "build": "202612240602",
-          "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-tunnel-2026.12.01-linux-arm64.tar.gz",
-          "signature": "vhS9j8kIQDS6j1ZdIdTQn4wYaqo2uWz6cga+EpNy9Zz6Csw+2ifBQ0pVUWuwXICXNmVE7xdF+sc+f/SVzyCDDg==",
-          "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-tunnel-2026.12.01-linux-arm64.tar.gz.spdx.json",
-          "sbom_signature": "9/pMdSYhYekUlfIjHn5KxCQKrLweUyc+7/keXvi4Uac//dG/NsE2cbUXcqXBlTodSMo6y3VBEoLZU5pQWes5BA=="
+          "build": "202612290928",
+          "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-tunnel-2026.12.02-linux-arm64.tar.gz",
+          "signature": "j7zXiLYuPM/xj0K0TuacOb2yiNkAJnBLFsMNr4mhoKNZHHq/QkQ6OLs0Sgv82IUVhk//JtFTQEzPTIJRpo1qBg==",
+          "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-tunnel-2026.12.02-linux-arm64.tar.gz.spdx.json",
+          "sbom_signature": "8ClGqZWBYLmk3utBq5zDhiZ2qhmRxlyK2pFvOoWFxurU5nvms9E2hudGAc69u7+GtmS9Zoo9Zdr/PxskiTbsBg=="
         }
       }
     }

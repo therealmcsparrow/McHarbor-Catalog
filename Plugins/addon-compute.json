@@ -9,21 +9,21 @@
   "icon": "plugin.svg",
   "versions": [
     {
-      "version": "2026.12.05",
-      "build": "202612240602",
-      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-compute-2026.12.05.tar.gz",
+      "version": "2026.12.06",
+      "build": "202612290933",
+      "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-compute-2026.12.06.tar.gz",
       "min_mcharbor": "2026.12.03",
-      "signature": "lzFdwz/xzVYeny6Adu49QB+cODFWK8s+bd+ZXUvBOirriVJDHIRau2fP7ELtRoxzIXzytnVGkRQA44elfharBw==",
+      "signature": "TkXUqYM4cGDdIF/0cEHlbOdnmylNQXEtX5cZYYuzta8q57qv3XU4stcXUvxJDcTCoFhd895Pa9i6FVk8wESkAQ==",
       "platform": "linux/amd64",
-      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-compute-2026.12.05.tar.gz.spdx.json",
-      "sbom_signature": "XSxQgLI6lypfE5vCOJdxlC/xC0Woj2hwfaOnOHcfYFNz/tD6APxxjj6IyUojs/IVvFbJ3hu6NXijOWfb/cbFBA==",
+      "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-compute-2026.12.06.tar.gz.spdx.json",
+      "sbom_signature": "BynDS8bIKKfW4YWLI97nFVvIecXo5SlAOV+/DhzAwpou041vN18NiG5i8FXhiq6S9WQhGMRBpYkOshG7RV/VCA==",
       "platforms": {
         "linux/arm64": {
-          "build": "202612240600",
-          "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-compute-2026.12.05-linux-arm64.tar.gz",
-          "signature": "vybMZ9GbTypcUCjK+TcZ/rBljAzJeFObI/+zqpmj2CBYzEwZiDu3jNyGIw7hAIGcjXp9JnZXGIVTJDEmlbNKAQ==",
-          "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-compute-2026.12.05-linux-arm64.tar.gz.spdx.json",
-          "sbom_signature": "5UXpEi1m68SnfLXP8nzC5IC0C/oIGgevBT09+CvFIKU/lea3yMvrn7Dt7J1gz9SFnNnNSd2qOAT6S7VVE9GxBg=="
+          "build": "202612291008",
+          "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-compute-2026.12.06-linux-arm64.tar.gz",
+          "signature": "V6WyeTSuD1cPEL+hC5vf/9vl42z0Ko3w3Rm7jG0WLSqSyrwlwkN+Lxbe6hYUe0LvL/HMwcUxiWfl3bAskuHpAw==",
+          "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-compute-2026.12.06-linux-arm64.tar.gz.spdx.json",
+          "sbom_signature": "0bJ+aGAfXdjeuJWuLlI8yFLjLYGCaOYzEdlWm5J/N9cbA0y2zjFJJHKX/0K+oeRQj8ri4KkSvdxJG7lPWIooBQ=="
         }
       }
     }
