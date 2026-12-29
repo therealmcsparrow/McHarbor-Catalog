@@ -11,26 +11,26 @@
     "versions": [
       {
         "version": "2026.12.06",
-        "build": "202612290933",
+        "build": "202612291835",
         "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-compute-2026.12.06.tar.gz",
         "min_mcharbor": "2026.12.03",
-        "signature": "TkXUqYM4cGDdIF/0cEHlbOdnmylNQXEtX5cZYYuzta8q57qv3XU4stcXUvxJDcTCoFhd895Pa9i6FVk8wESkAQ==",
+        "signature": "B10BCNkr1q/CwAb0cBt96GrGj2nw6dqrTdw2LPdt3pdVQ2TEV2AaxQYsoiRxiQ2vBQORf1pGEjnI6RhxzBA7Cw==",
         "platform": "linux/amd64",
         "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-compute-2026.12.06.tar.gz.spdx.json",
-        "sbom_signature": "BynDS8bIKKfW4YWLI97nFVvIecXo5SlAOV+/DhzAwpou041vN18NiG5i8FXhiq6S9WQhGMRBpYkOshG7RV/VCA==",
+        "sbom_signature": "WqWziFST7yqjfvgbUR/hI9yvngfi2mWyXYn6UHrhgb/2vHMkGH182N6KjSc6IHYRw5ROC3IUvv0e/OcHhvQWBA==",
         "platforms": {
           "linux/arm64": {
-            "build": "202612291008",
+            "build": "202612291838",
             "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-compute-2026.12.06-linux-arm64.tar.gz",
-            "signature": "V6WyeTSuD1cPEL+hC5vf/9vl42z0Ko3w3Rm7jG0WLSqSyrwlwkN+Lxbe6hYUe0LvL/HMwcUxiWfl3bAskuHpAw==",
+            "signature": "9kUFnPwp8rUCzuxJwH1FdHPbRut8zuIHh/QyqiM71gC4MzQ2hYZ12BjTWm/bssIgJx53HIroFr3ya+QiWR3MCA==",
             "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-compute-2026.12.06-linux-arm64.tar.gz.spdx.json",
-            "sbom_signature": "0bJ+aGAfXdjeuJWuLlI8yFLjLYGCaOYzEdlWm5J/N9cbA0y2zjFJJHKX/0K+oeRQj8ri4KkSvdxJG7lPWIooBQ==",
-            "checksum": "3f592db0826a25b2a0e7af7bf91bebcad01be23bc8a200ec44f9284d2fe68ecd",
-            "sbom_sha256": "ba887b290ba66a88d52cfe2bced4cdde5c10535c88b0fac0e61a0804f073f491"
+            "sbom_signature": "03BY9RBElrzl9+9108cM0Dzr/GiVHN8VLj2nCMh7JaUYUx88G9MJsJh3/JUczvfBYAqOp6I44uM/CWcW5eRZAQ==",
+            "checksum": "cff247dccbeb2233146eb37e835740f5383f1d87d1abdecc1e78275a7ec3cdbb",
+            "sbom_sha256": "a51d18d04212521ce345297bf5627412fd9f1099cbfd4a34749173a449912f7e"
           }
         },
-        "checksum": "2ac81f4d71fac8e5e80a641659e927776bf5af7f8be0a57954224a67114d4a7f",
-        "sbom_sha256": "8ed1d9d174f8d6484e908e7ea46577d8c100b0f1ae4df094ea8dac5acb9da76c"
+        "checksum": "a3416f6ec5ef3f68e2aeb07d92941e9fda2db3a54eb1e9b10925bae95d509276",
+        "sbom_sha256": "ae2af26f4a5cc861e1fdc8ce4e112a30f32d32d5d039bac4d796570074331c27"
       }
     ]
   },
@@ -114,26 +114,26 @@
     "versions": [
       {
         "version": "2026.12.02",
-        "build": "202612290903",
+        "build": "202612291836",
         "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-kvm-2026.12.02.tar.gz",
         "min_mcharbor": "2026.12.03",
-        "signature": "7HT2FOVwHQkipzwf0YrK0ozZGQdCie1DeHJz6ZPl9gYurDPi1dwoThAPI82bVDa4PhpNf3fUzwoFwbTvgNr5AA==",
+        "signature": "Yo66MCJFchMxxYYXrkJGxfPCRw3GZBbE6ncethzxsdQQ4/Kusd7RuYDqfLNRNnN9NIAfqXUpsWDj/iRKoqjmCg==",
         "platform": "linux/amd64",
         "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-kvm-2026.12.02.tar.gz.spdx.json",
-        "sbom_signature": "VBy4g3dn1gMnxuKJQGQU6kTWe2Sr9aeu+oPkU6hehxjog47KROQDrzJp51ydI38FpPdVSBz8J3esQKdsNTUCAQ==",
+        "sbom_signature": "gWI2VkzyOk1UmBQ6uUxUvm/xjJcn4/6TK0VGSj1GyIFlJjBHYrRRlG2qKgMoW0MMeFTqACUC3tQAdFJvBhecCA==",
         "platforms": {
           "linux/arm64": {
-            "build": "202612290921",
+            "build": "202612291850",
             "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-kvm-2026.12.02-linux-arm64.tar.gz",
-            "signature": "u7A9A759P0cBn6a4mVglEUinh8SQA1/cqlkoarAeQYNDwdJw3zGUTw5EvgjB6cupfFzRpAOsTc+0FRr2mx/BCg==",
+            "signature": "lJkRNoKGdW8Ejzm1ELXkUNwnv47+loNWT5YqoY7LmC/QUElbMoZuUkE4QV0vO0V6BkMx5TrqjSW9iez9xXghBw==",
             "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-kvm-2026.12.02-linux-arm64.tar.gz.spdx.json",
-            "sbom_signature": "ouHKLDoy6+mkPNyFuJAI2jwDdlzYYFWMfyNdN3aM3YR99RnS4LukzrM53g1Zhm4z4ilH9PFCHVL15iF8dSNjBg==",
-            "checksum": "0360cf04f4c35e58775d9714f3dc2d212beae9ab4a9200e6a316db8a6bb4bae3",
-            "sbom_sha256": "7e66a35d3433da78ce1f2518a17b84d97614bf8bec14f847f2d7b7d97978cbc2"
+            "sbom_signature": "zfPOzDXlk8V3qeeQPQGZkOCPMSeS++XngGnsQdu2z6AveKCwhqI3Eo8+X6By73380Cdq/D5w0eP+vXUyuAGqCQ==",
+            "checksum": "562516e687c266b0a4c3fc99d1d32ef57335fa5564ea75a954ce234f85a91fb8",
+            "sbom_sha256": "99f3fb9f282210053c1028f454a4388913e5b1d78064db0959a62bc3fa969470"
           }
         },
-        "checksum": "b1d21b25516b64157daad72bd921a2f2ea4be444ad21b60da7fc734cb19cf7a8",
-        "sbom_sha256": "3aef5e61fabe129319a6907939e476f18ec6a5731d2bdb682e69156cf6c505e4"
+        "checksum": "c928c093fb219942a56035a16996e39748c54b04e0cf29d75217b32b23b4c74a",
+        "sbom_sha256": "2ad1a6ea63d404e33f7e8e9910adbbb96ebba1f2661cfc718c7fabdc2c856fe9"
       }
     ]
   },

@@ -10,20 +10,20 @@
   "versions": [
     {
       "version": "2026.12.06",
-      "build": "202612290933",
+      "build": "202612291835",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-compute-2026.12.06.tar.gz",
       "min_mcharbor": "2026.12.03",
-      "signature": "TkXUqYM4cGDdIF/0cEHlbOdnmylNQXEtX5cZYYuzta8q57qv3XU4stcXUvxJDcTCoFhd895Pa9i6FVk8wESkAQ==",
+      "signature": "B10BCNkr1q/CwAb0cBt96GrGj2nw6dqrTdw2LPdt3pdVQ2TEV2AaxQYsoiRxiQ2vBQORf1pGEjnI6RhxzBA7Cw==",
       "platform": "linux/amd64",
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-compute-2026.12.06.tar.gz.spdx.json",
-      "sbom_signature": "BynDS8bIKKfW4YWLI97nFVvIecXo5SlAOV+/DhzAwpou041vN18NiG5i8FXhiq6S9WQhGMRBpYkOshG7RV/VCA==",
+      "sbom_signature": "WqWziFST7yqjfvgbUR/hI9yvngfi2mWyXYn6UHrhgb/2vHMkGH182N6KjSc6IHYRw5ROC3IUvv0e/OcHhvQWBA==",
       "platforms": {
         "linux/arm64": {
-          "build": "202612291008",
+          "build": "202612291838",
           "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-compute-2026.12.06-linux-arm64.tar.gz",
-          "signature": "V6WyeTSuD1cPEL+hC5vf/9vl42z0Ko3w3Rm7jG0WLSqSyrwlwkN+Lxbe6hYUe0LvL/HMwcUxiWfl3bAskuHpAw==",
+          "signature": "9kUFnPwp8rUCzuxJwH1FdHPbRut8zuIHh/QyqiM71gC4MzQ2hYZ12BjTWm/bssIgJx53HIroFr3ya+QiWR3MCA==",
           "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-compute-2026.12.06-linux-arm64.tar.gz.spdx.json",
-          "sbom_signature": "0bJ+aGAfXdjeuJWuLlI8yFLjLYGCaOYzEdlWm5J/N9cbA0y2zjFJJHKX/0K+oeRQj8ri4KkSvdxJG7lPWIooBQ=="
+          "sbom_signature": "03BY9RBElrzl9+9108cM0Dzr/GiVHN8VLj2nCMh7JaUYUx88G9MJsJh3/JUczvfBYAqOp6I44uM/CWcW5eRZAQ=="
         }
       }
     }
