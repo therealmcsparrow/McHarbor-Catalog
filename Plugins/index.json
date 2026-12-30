@@ -44,26 +44,26 @@
     "versions": [
       {
         "version": "2026.12.06",
-        "build": "202612301330",
+        "build": "202612301356",
         "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-ingress-2026.12.06.tar.gz",
         "min_mcharbor": "2026.12.03",
-        "signature": "WUCTDk7my+vxul+vRYoCu934uLxNygQFKuqH9ct4jhsCPPI0RaMM+bypfls7q2PNDwNgyEfocJH5I+K9UjAyCw==",
+        "signature": "erMsiloAjGW/0wzZ0xIyImIqyk8K1za+MYpzG1Ru2uIIHiJ/KdBHeJsNfSwtpO3LEiJsJDjlW5IAB3wOuBxeAQ==",
         "platform": "linux/amd64",
         "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-ingress-2026.12.06.tar.gz.spdx.json",
-        "sbom_signature": "haksvj28WkF+11dFAuBQq55Pp67yPihXq9n9Mej8nvItzXW/51ejhi3kTROg8HcktyUUi3ah9fUIUyp9b6bwCw==",
+        "sbom_signature": "Qow1a99AaN93n4rF8EupuVN/yDAjnDzHMGGcHi5ZkOGMc1jeM9F0u5UYeZrJyMyOG7mK2peOExYeYZBAVJXeDg==",
         "platforms": {
           "linux/arm64": {
-            "build": "202612301330",
+            "build": "202612301356",
             "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-ingress-2026.12.06-linux-arm64.tar.gz",
-            "signature": "jgnWfxpkqhJCQrlKOlSDziAXeW7fa9WJZjz61zkivrqhUEZrTaZf3a7MSeQ6v2DFRMnKBlurSxvv+8w6UMtRAA==",
+            "signature": "hbuxgdfM2FFBD2tNCLsrVwo8ZXa8zVYnCAF6XSdAQWFKVMTvK9/S1XH9q/QdDApFhbgRtdCTiJyPRK0sshjCAQ==",
             "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-ingress-2026.12.06-linux-arm64.tar.gz.spdx.json",
-            "sbom_signature": "vlhHaR01by+tdgFmBsyCKHYXjP8o4DuK4iAma4MuvzrxuzZ1fdVbrcxlDvQflaVbBpmA8BzzS07P1mAOTf0VDw==",
-            "checksum": "683197e77dede790a99973b726bd3e57173c8adce14668dbbfbadcb6610e2972",
-            "sbom_sha256": "0cbe23f792f686e01ff443905dd662ce3fd16588d889371cfd08d69a9ababff4"
+            "sbom_signature": "ePMKgyz5IvTlhIbWfap6nXAiTW2NFSCnCNDI5AZ8y0wnt4qGLJH4RR5e/IDDfWNaCDEWDIo2snrNOMQ1jSaRBQ==",
+            "checksum": "b7ce85bd7f84e8c0ac63d2b2e0c69200a167b941e019ae8540020a968e1c6049",
+            "sbom_sha256": "24864ec69cf3bd9ada76f336ea494c20e65df83765040c2ddc76850753c413d4"
           }
         },
-        "checksum": "e8b2ec30c16b5cfca3a1a73f197437efe6df9d373dba1562e23c6d3585c83e80",
-        "sbom_sha256": "46ccf9ac043d83c9ee51371a16d33f0edc42fd5d024a76394fee944c2aae7d1d"
+        "checksum": "bae1f7b744b205eabfb9954c39276b2213994945cc03ee63841d68bfe9bed36a",
+        "sbom_sha256": "ee0deacd0df74d289a3bef7c55be461c09dba4124c3fa0404f9b0189a4731095"
       }
     ]
   },

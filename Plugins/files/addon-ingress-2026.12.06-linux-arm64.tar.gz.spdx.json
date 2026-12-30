@@ -3,14 +3,14 @@
  "dataLicense": "CC0-1.0",
  "SPDXID": "SPDXRef-DOCUMENT",
  "name": "addon-ingress-2026.12.06-linux-arm64.tar.gz",
- "documentNamespace": "https://anchore.com/syft/dir/scan-01497f1d-75b2-4ef1-a13e-3e61e2e6d45c",
+ "documentNamespace": "https://anchore.com/syft/dir/scan-23c6b0b3-0ea1-4a16-96f7-1e6be0b13778",
  "creationInfo": {
   "licenseListVersion": "3.29",
   "creators": [
    "Organization: Anchore, Inc",
    "Tool: syft-1.57.2"
   ],
-  "created": "2026-12-30T13:31:06Z"
+  "created": "2026-12-30T13:56:41Z"
  },
  "packages": [
   {
@@ -23,7 +23,7 @@
    "checksums": [
     {
      "algorithm": "SHA256",
-     "checksumValue": "683197e77dede790a99973b726bd3e57173c8adce14668dbbfbadcb6610e2972"
+     "checksumValue": "b7ce85bd7f84e8c0ac63d2b2e0c69200a167b941e019ae8540020a968e1c6049"
     }
    ],
    "licenseConcluded": "NOASSERTION",
