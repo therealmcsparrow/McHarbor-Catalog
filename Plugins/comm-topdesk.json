@@ -10,20 +10,20 @@
   "versions": [
     {
       "version": "2026.12.02",
-      "build": "202612240607",
+      "build": "202612301330",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-topdesk-2026.12.02.tar.gz",
       "min_mcharbor": "2026.12.03",
-      "signature": "x3RrNE6YetG5KQ+cB65XvpkiK4hGXpixgmePKTkWsZ7chEPqqWaa7EW8u3auXbmjRdQWhhCOqJNu1m60O2nICw==",
+      "signature": "9S3ELn0jTJNNvgBq1F8eLDt9ivcjcek/2nWk24gUSz2QOt+hsvU+Sl1eETOA+VA4xw7DdPfyXB4eW6MLZ5JeDg==",
       "platform": "linux/amd64",
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-topdesk-2026.12.02.tar.gz.spdx.json",
-      "sbom_signature": "bxe6np84xLSF5es/KxVEFO+RM904qB/Djtx5Z5yE8FwtIkAYSNSCTawYSpqS69AT0eC42DE1JoFVFJCGlInFAg==",
+      "sbom_signature": "uwD85lDA6Zq18ar1frcmfJvLh7NPSxRhtFGJqph3vXO983WAkMzIvDCLYXj0NT1LZ00Q1GaopEZ4DkrjSKL1BA==",
       "platforms": {
         "linux/arm64": {
-          "build": "202612240603",
+          "build": "202612301330",
           "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-topdesk-2026.12.02-linux-arm64.tar.gz",
-          "signature": "/kR175h2SHhuqTf+HY5Y+DYvCtqvrud1niPfAB33Qr2fJBYIssT+hOhleuRkO0s10URgG0YITHT4mifz4qFPCg==",
+          "signature": "bKZTZK5bt9iIbdmTpY3zazr+GLeJxrREBsYb+z1humgRyKlDi4dj28nCAiNy2lxzsJC/TMfDjEzPwKbrw8GYCQ==",
           "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/comm-topdesk-2026.12.02-linux-arm64.tar.gz.spdx.json",
-          "sbom_signature": "fLS+JrZdmmO+nGzxwDCgUBGLr5Flgjw/e2qum8nSr3Hs0VOH9rCEVe8yHG+2ZB+SUN+afbiVpmGVrWEneFTDBQ=="
+          "sbom_signature": "afwD9TeLENtwQDgRCyxbEr2SOrqLzHcyklI5o/qQGoTsEKLg6T8oUSrlJ8kHVZ0k0HQhRu/96XupW8o/qeSWBw=="
         }
       }
     }

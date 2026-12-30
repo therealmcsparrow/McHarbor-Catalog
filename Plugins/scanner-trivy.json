@@ -10,20 +10,20 @@
   "versions": [
     {
       "version": "2026.12.02",
-      "build": "202612240608",
+      "build": "202612301330",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/scanner-trivy-2026.12.02.tar.gz",
       "min_mcharbor": "2026.12.03",
-      "signature": "wP7GAfZh8CeNtEYbsqzVGkrJRdOBljZp6r8hUxFqC3c28FiX7FLQOwcuqVTh3gIM2TcYZCytCDKC5tfkmaLyCA==",
+      "signature": "lrMMv5bVeVV4enfC1JQm64gKHXji9nR/skMgXYEp5hnNQ+HeQNZIRWVHLpDFs9KddpbTHBBFly6P7WulBKAEAA==",
       "platform": "linux/amd64",
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/scanner-trivy-2026.12.02.tar.gz.spdx.json",
-      "sbom_signature": "KKTZAh/adcrtPPrGZzfzfwnrHTHmxgmf1NcjMi/I2FiM31OuxnvJahzDGHRHZ1OeBiIs0OEChqcd/boo6s24BA==",
+      "sbom_signature": "jvz31lBFtNFzN41aXnMrlsp7YbhdjKFqQ0Sh+sBxOLszO7iITzAhfnYmv5U3oAIFHObm1WTQxWpTXeFFuMq1Cg==",
       "platforms": {
         "linux/arm64": {
-          "build": "202612240604",
+          "build": "202612301330",
           "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/scanner-trivy-2026.12.02-linux-arm64.tar.gz",
-          "signature": "Ef8e4R9FXMWG73MxUC2I4u2macDkSLTxsRglAUmqH6Lp+b93VPZPh7joltGMEeY7CTZBXpQPjZNH7ElJFzs8CQ==",
+          "signature": "DSapF0bj27RZpZ/sFA+Y2rv/6eU8bMxtanqXMIrUNnb41mfQvjCwZRSTFyiDicdALHS4bAOL3G3l5pNTVvQbCw==",
           "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/scanner-trivy-2026.12.02-linux-arm64.tar.gz.spdx.json",
-          "sbom_signature": "9Z3yoLxdHho6BUsIVfpPd6pwkRjOaVC1nZMl1ajVWIAksDO8AwFAwsVf4WFYakp1zsrz/LKX3nZ8Lf+2RKZdDA=="
+          "sbom_signature": "x1MmK3K9MGFsSEhgDPYiTBirBDHR9smti4ZiUn84pTMCgSiTpUra22u7CjCqmCI9568fDJfJ6TNepQ9T38j8Cw=="
         }
       }
     }
