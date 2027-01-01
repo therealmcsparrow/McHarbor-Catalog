@@ -3,14 +3,14 @@
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
   "name": "storage-samba-2026.12.01-linux-arm64.tar.gz",
-  "documentNamespace": "https://anchore.com/syft/dir/scan-3d6c55c0-28f2-43be-8c2a-b4f2a564faf9",
+  "documentNamespace": "https://anchore.com/syft/dir/scan-19984de7-9876-4596-b3e8-75b6683923cd",
   "creationInfo": {
     "licenseListVersion": "3.29",
     "creators": [
       "Organization: Anchore, Inc",
       "Tool: syft-1.57.2"
     ],
-    "created": "2026-12-24T06:08:22Z"
+    "created": "2027-01-01T12:24:19Z"
   },
   "packages": [
     {
@@ -23,7 +23,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "0ee4b8b5c8affafec5db9af8537c634a59354ed06e3ed3906dc4b56c22e65d53"
+          "checksumValue": "3e366523164dfcc71ee5ff083edd7746dd1c13a23a4b268682214b1bab50e05c"
         }
       ],
       "licenseConcluded": "NOASSERTION",
@@ -606,7 +606,7 @@
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": true,
       "packageVerificationCode": {
-        "packageVerificationCodeValue": "ff086f715b0b532ff76bf273b0acdd72c385bb4d"
+        "packageVerificationCodeValue": "1f9736c6b6f011b1394d8dc2929479b18dd51815"
       },
       "licenseConcluded": "NOASSERTION",
       "licenseDeclared": "NOASSERTION",
@@ -625,11 +625,11 @@
       "checksums": [
         {
           "algorithm": "SHA1",
-          "checksumValue": "606d75e19f69d62cce36d8259ca04829b18ff86e"
+          "checksumValue": "6c0565698a9d11774233b2329486596f61b41382"
         },
         {
           "algorithm": "SHA256",
-          "checksumValue": "76447c511ddce661471bbb6fcbaf0dee8544fdd9c69f008e498f47e86245e7f2"
+          "checksumValue": "c7498acde147d28a93c03452c530cc56b7305858d9fb3d7e4ab43d4517cd65b7"
         }
       ],
       "licenseConcluded": "NOASSERTION",
@@ -647,11 +647,11 @@
       "checksums": [
         {
           "algorithm": "SHA1",
-          "checksumValue": "7c459bb972bf33c2d0b2bc1e29306086c5ab126d"
+          "checksumValue": "cf48096948a2126d7d2aa8d61b663b57f0f5cbcd"
         },
         {
           "algorithm": "SHA256",
-          "checksumValue": "e4dca38dc2af339b053a5ed4992e1cf17f6c9acbd36204ee8ef62074f3045d04"
+          "checksumValue": "26cf371141e9e0ba6d8f18201b7d002535809af16d67b488bf64347f1c339e05"
         }
       ],
       "licenseConcluded": "NOASSERTION",
