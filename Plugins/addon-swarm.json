@@ -10,20 +10,20 @@
   "versions": [
     {
       "version": "2026.12.05",
-      "build": "202701011119",
+      "build": "202701020255",
       "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-swarm-2026.12.05.tar.gz",
       "min_mcharbor": "2026.12.03",
-      "signature": "J0bhleHTOZdtzvzHSMUKcJEmS/YjJv0P8P6eKfZnguYfaEbSK1ajfJZmeWSUZN/GLL7tPz2YaudepBh+f8awBA==",
+      "signature": "G6cv8P28m6qe51NFdOlh2k2Pc+wiBCptFfFmHZZzS103y8u5PGzxELZENCVBu/6INNj4+pahywDB7uRy5z1kAA==",
       "platform": "linux/amd64",
       "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-swarm-2026.12.05.tar.gz.spdx.json",
-      "sbom_signature": "Y9DSAY9UQz7ruL/pXn6ElKsKeFCeI+zT4urtjE2YlXtSWAnuWN9IU+SeJi+cgnKTHwfn4A1CCuIQQFz7tsweCQ==",
+      "sbom_signature": "UpGf9c9ixaULfr7eKhsQtUtupnmH3Q206y33jPBmV3sTQ7vunAwkTxrWEwLULqVaa0BptVSkMXg2myLyinb7Bg==",
       "platforms": {
         "linux/arm64": {
-          "build": "202701011201",
+          "build": "202701020257",
           "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-swarm-2026.12.05-linux-arm64.tar.gz",
-          "signature": "b8De8Ro/5N3F6w8z/vrP72JkZnzCKrmTmLqAQgYpURCger5zAdrsm3m6Z0fIfYIfu9rs8NbgZ7iJE7/kAs1zDA==",
+          "signature": "GOtNchSxGjw6jRGks2MvMjn1Mc6HBt0oNZx3mgHCoSYaqatmA/8El3WVMX+zPBP6YnK11wmTcZ9uRkFtzouyAw==",
           "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-swarm-2026.12.05-linux-arm64.tar.gz.spdx.json",
-          "sbom_signature": "gvYzFUH7stHc9v6pK7I83O7zxtSW1co5hmEG5nr9C5qSFsRB3t00y3Gb9RoWqM2Cw8FwPRF9r+T9VP4eiXHOBw=="
+          "sbom_signature": "g5C1WEzusaaRkIdVMvYyL9OUmn8ALqFHWkkZS7x/7Xn0/ER5XCdPIsL84I3EG8aAGLAlsgHTwO5+TkXILTohCQ=="
         }
       }
     }

@@ -3,14 +3,14 @@
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
   "name": "addon-swarm-2026.12.05.tar.gz",
-  "documentNamespace": "https://anchore.com/syft/dir/scan-ae3b8331-98db-4c3d-8fdb-639ff43a0021",
+  "documentNamespace": "https://anchore.com/syft/dir/scan-3bc8840b-d568-475f-80aa-aeef7ef71093",
   "creationInfo": {
     "licenseListVersion": "3.29",
     "creators": [
       "Organization: Anchore, Inc",
       "Tool: syft-1.57.2"
     ],
-    "created": "2027-01-01T11:23:03Z"
+    "created": "2027-01-02T02:56:33Z"
   },
   "packages": [
     {
@@ -23,7 +23,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "fe2436ebac0627b78237dd70d1cb64e143da4d4f76ac5f8e183be09ac9431890"
+          "checksumValue": "1a100c25b33a9f3ed6c9f01905766c61e99cfc524141d9887376c6cb58ccddca"
         }
       ],
       "licenseConcluded": "NOASSERTION",
@@ -4491,15 +4491,15 @@
     },
     {
       "name": "github.com/prometheus/common",
-      "SPDXID": "SPDXRef-Package-go-module-github.com-prometheus-common-01fdc0186ae9dffd",
-      "versionInfo": "v0.74.0",
+      "SPDXID": "SPDXRef-Package-go-module-github.com-prometheus-common-cbfc25167aaee076",
+      "versionInfo": "v0.75.0",
       "supplier": "NOASSERTION",
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": false,
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "ea2616f0cb18be61275c50fdccb1a0174aa645e69186cdce30e36ed5cfe7acb2"
+          "checksumValue": "fc559db0ccf531523bd48f0cfe32dcbb82879e082027b197c33936b0a913a881"
         }
       ],
       "sourceInfo": "acquired package info from go module information: /backend/addon-swarm.so",
@@ -4510,12 +4510,12 @@
         {
           "referenceCategory": "SECURITY",
           "referenceType": "cpe23Type",
-          "referenceLocator": "cpe:2.3:a:prometheus:common:v0.74.0:*:*:*:*:*:*:*"
+          "referenceLocator": "cpe:2.3:a:prometheus:common:v0.75.0:*:*:*:*:*:*:*"
         },
         {
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceType": "purl",
-          "referenceLocator": "pkg:golang/github.com/prometheus/common@v0.74.0"
+          "referenceLocator": "pkg:golang/github.com/prometheus/common@v0.75.0"
         }
       ]
     },
@@ -7114,7 +7114,7 @@
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": true,
       "packageVerificationCode": {
-        "packageVerificationCodeValue": "9a25ca4cf0ccb3df71b4710fc65831c24f09b17d"
+        "packageVerificationCodeValue": "bec9b703729ec8c66b138614d6faebaa544df89a"
       },
       "licenseConcluded": "NOASSERTION",
       "licenseDeclared": "NOASSERTION",
@@ -7133,11 +7133,11 @@
       "checksums": [
         {
           "algorithm": "SHA1",
-          "checksumValue": "551592be8904687d6816f47df93452d8f524db92"
+          "checksumValue": "ce0efb2a48c7eedcbd035c597a62c3194826a003"
         },
         {
           "algorithm": "SHA256",
-          "checksumValue": "94f1084070b46a59295281117569f24da32ca2b6b163496cc6fb905b8fd17c7c"
+          "checksumValue": "d310c61eda3841ea2a8f1172573ca692be15686b172066786d6c2e104099ab72"
         }
       ],
       "licenseConcluded": "NOASSERTION",
@@ -7174,11 +7174,6 @@
       "spdxElementId": "SPDXRef-DOCUMENT",
       "relationshipType": "DESCRIBES",
       "relatedSpdxElement": "SPDXRef-Package-addon-swarm"
-    },
-    {
-      "spdxElementId": "SPDXRef-Package-go-module-github.com-prometheus-common-01fdc0186ae9dffd",
-      "relatedSpdxElement": "SPDXRef-Package-go-module-github.com-therealmcsparrow-mcharbor-96447890ac9e13e1",
-      "relationshipType": "DEPENDENCY_OF"
     },
     {
       "spdxElementId": "SPDXRef-Package-npm-use-sync-external-store-02dcd85f21e25415",
@@ -7601,6 +7596,11 @@
       "relationshipType": "DEPENDENCY_OF"
     },
     {
+      "spdxElementId": "SPDXRef-Package-go-module-github.com-prometheus-common-cbfc25167aaee076",
+      "relatedSpdxElement": "SPDXRef-Package-go-module-github.com-therealmcsparrow-mcharbor-96447890ac9e13e1",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
       "spdxElementId": "SPDXRef-Package-npm-detect-libc-cd3c75639d40cfa6",
       "relatedSpdxElement": "SPDXRef-Package-npm-lightningcss-b5498ee96181a54d",
       "relationshipType": "DEPENDENCY_OF"
@@ -7679,12 +7679,6 @@
       "spdxElementId": "SPDXRef-Package-go-module-github.com-prometheus-procfs-f8a2615a0be4b24e",
       "relatedSpdxElement": "SPDXRef-Package-go-module-github.com-therealmcsparrow-mcharbor-96447890ac9e13e1",
       "relationshipType": "DEPENDENCY_OF"
-    },
-    {
-      "spdxElementId": "SPDXRef-Package-go-module-github.com-prometheus-common-01fdc0186ae9dffd",
-      "relatedSpdxElement": "SPDXRef-File-backend-addon-swarm.so-9222c1cb2f9e91f7",
-      "relationshipType": "OTHER",
-      "comment": "evident-by: indicates the package's existence is evident by the given file"
     },
     {
       "spdxElementId": "SPDXRef-Package-npm-use-sync-external-store-02dcd85f21e25415",
@@ -8419,6 +8413,12 @@
       "comment": "evident-by: indicates the package's existence is evident by the given file"
     },
     {
+      "spdxElementId": "SPDXRef-Package-go-module-github.com-prometheus-common-cbfc25167aaee076",
+      "relatedSpdxElement": "SPDXRef-File-backend-addon-swarm.so-9222c1cb2f9e91f7",
+      "relationshipType": "OTHER",
+      "comment": "evident-by: indicates the package's existence is evident by the given file"
+    },
+    {
       "spdxElementId": "SPDXRef-Package-npm-detect-libc-cd3c75639d40cfa6",
       "relatedSpdxElement": "SPDXRef-File-package-lock.json-fd71c2238fc07657",
       "relationshipType": "OTHER",
@@ -8994,7 +8994,7 @@
     },
     {
       "spdxElementId": "SPDXRef-DocumentRoot-Directory--scan",
-      "relatedSpdxElement": "SPDXRef-Package-go-module-github.com-prometheus-common-01fdc0186ae9dffd",
+      "relatedSpdxElement": "SPDXRef-Package-go-module-github.com-prometheus-common-cbfc25167aaee076",
       "relationshipType": "CONTAINS"
     },
     {
@@ -9740,7 +9740,7 @@
     {
       "spdxElementId": "SPDXRef-Package-addon-swarm",
       "relationshipType": "CONTAINS",
-      "relatedSpdxElement": "SPDXRef-Package-go-module-github.com-prometheus-common-01fdc0186ae9dffd"
+      "relatedSpdxElement": "SPDXRef-Package-go-module-github.com-prometheus-common-cbfc25167aaee076"
     },
     {
       "spdxElementId": "SPDXRef-Package-addon-swarm",

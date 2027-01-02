@@ -254,26 +254,26 @@
     "versions": [
       {
         "version": "2026.12.05",
-        "build": "202701011119",
+        "build": "202701020255",
         "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-swarm-2026.12.05.tar.gz",
         "min_mcharbor": "2026.12.03",
-        "signature": "J0bhleHTOZdtzvzHSMUKcJEmS/YjJv0P8P6eKfZnguYfaEbSK1ajfJZmeWSUZN/GLL7tPz2YaudepBh+f8awBA==",
+        "signature": "G6cv8P28m6qe51NFdOlh2k2Pc+wiBCptFfFmHZZzS103y8u5PGzxELZENCVBu/6INNj4+pahywDB7uRy5z1kAA==",
         "platform": "linux/amd64",
         "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-swarm-2026.12.05.tar.gz.spdx.json",
-        "sbom_signature": "Y9DSAY9UQz7ruL/pXn6ElKsKeFCeI+zT4urtjE2YlXtSWAnuWN9IU+SeJi+cgnKTHwfn4A1CCuIQQFz7tsweCQ==",
+        "sbom_signature": "UpGf9c9ixaULfr7eKhsQtUtupnmH3Q206y33jPBmV3sTQ7vunAwkTxrWEwLULqVaa0BptVSkMXg2myLyinb7Bg==",
         "platforms": {
           "linux/arm64": {
-            "build": "202701011201",
+            "build": "202701020257",
             "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-swarm-2026.12.05-linux-arm64.tar.gz",
-            "signature": "b8De8Ro/5N3F6w8z/vrP72JkZnzCKrmTmLqAQgYpURCger5zAdrsm3m6Z0fIfYIfu9rs8NbgZ7iJE7/kAs1zDA==",
+            "signature": "GOtNchSxGjw6jRGks2MvMjn1Mc6HBt0oNZx3mgHCoSYaqatmA/8El3WVMX+zPBP6YnK11wmTcZ9uRkFtzouyAw==",
             "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/addon-swarm-2026.12.05-linux-arm64.tar.gz.spdx.json",
-            "sbom_signature": "gvYzFUH7stHc9v6pK7I83O7zxtSW1co5hmEG5nr9C5qSFsRB3t00y3Gb9RoWqM2Cw8FwPRF9r+T9VP4eiXHOBw==",
-            "checksum": "d0817d0828d54b844c097fa398a8fd2f48988923a8f7b8eac1940eb5e97d02b5",
-            "sbom_sha256": "dbe1e937e9509aa14b762951e8a87b314d04bf7f0a6c37cdfddb28795d67894f"
+            "sbom_signature": "g5C1WEzusaaRkIdVMvYyL9OUmn8ALqFHWkkZS7x/7Xn0/ER5XCdPIsL84I3EG8aAGLAlsgHTwO5+TkXILTohCQ==",
+            "checksum": "73163c034d437bba6c10ba4b093393a58f2ea63860c7370c8c9d91366aafde90",
+            "sbom_sha256": "91a8c9a85965f8581fc7347b8181a3cae6a15026162dbb82da37436feb3e2750"
           }
         },
-        "checksum": "fe2436ebac0627b78237dd70d1cb64e143da4d4f76ac5f8e183be09ac9431890",
-        "sbom_sha256": "7640fcb8218136085f7f7faf3854b8c6f28c0f1ca09bf11424346f81dee026e8"
+        "checksum": "1a100c25b33a9f3ed6c9f01905766c61e99cfc524141d9887376c6cb58ccddca",
+        "sbom_sha256": "8c2f971529986a47f6730ef3743e3f173164ddf2a60f561af2455be351ac66af"
       }
     ]
   },
@@ -2385,26 +2385,26 @@
     "versions": [
       {
         "version": "2026.12.02",
-        "build": "202612240609",
+        "build": "202701020256",
         "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-azure-blob-2026.12.02.tar.gz",
         "min_mcharbor": "2026.12.03",
-        "signature": "nyn89ZD/pMrPUy8D5RA3ri40hTJYjApdJy5452fHQf0cKuMep5NlvqdTSdLwJFObO+0TnvWx4e5LA/our1HpAQ==",
+        "signature": "2CGkhjofarEed0aPbGSr5nztQ7R4Mt8UikiWnOtxvUIiSYF2ItTw6c4iQRT/7URpx11iXQdL56/pUBFLkn/6Cg==",
         "platform": "linux/amd64",
         "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-azure-blob-2026.12.02.tar.gz.spdx.json",
-        "sbom_signature": "hDIVko1CkaoF05wb+vIMgMh9Y3zPddVBfF6FFq76kXzNk4ZLILtNiwYuiUsR61o2O5HTKQcl2Je6WTS08E9UDA==",
+        "sbom_signature": "UU9pbIB+r72nP8j3R3XJOzqOFlG0z0/SdWmb3c5gBwR1RisbZvydwk7IkbmpFX2SjFVP6mdbVeVYrIdzjMoQCA==",
         "platforms": {
           "linux/arm64": {
-            "build": "202612240604",
+            "build": "202701020305",
             "download_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-azure-blob-2026.12.02-linux-arm64.tar.gz",
-            "signature": "oWmJu25dDeMr8Q+RM0Z+OwjS1mZgfdAhTZx3ito6OFkl9prm+VCLRAYqn8zqwJC9IjykcZN3Z7noUUSm26dPDQ==",
+            "signature": "T5RSRVGC+rMzXgY1xc1KJQGj0CtPMnp8y/yzxRxMly7jwENIDDfwNYP/mUj95Fc3KKA0DvrIihjEYoz1KF5LBQ==",
             "sbom_url": "https://raw.githubusercontent.com/therealmcsparrow/McHarbor-Catalog/main/Plugins/files/storage-azure-blob-2026.12.02-linux-arm64.tar.gz.spdx.json",
-            "sbom_signature": "nmB/+V9GMUBApiFhn0YQcTBKNc4MdOsa0ftEkBYCyZIOzVIHxKgZxQUNvXcpEDMJa2+5t8mRyJJfLyWJdv++DA==",
-            "checksum": "3e287f77bd4d657c639755d1339656041fa7875664dede4b4f3ecd430d2e74bb",
-            "sbom_sha256": "e78632011ccb3f5e69eda8eaea263bcda5d48f91a965ce61d9bff91267bed334"
+            "sbom_signature": "mO6vM8AiS6GEW/BdoZaBYELQ5n/8Ycvq94+MDp2WoFq2b3oR7S0jIUwYvWdOs48pO6CE0do1KYsMPRAy2YyCCQ==",
+            "checksum": "6268e6e482d4d4212f9ff15ecb5ff24cb48974def5e7c7105eac00c66936ca58",
+            "sbom_sha256": "6cf301f9aa2804a6530ae0ec24bb8644a3b23c8a04dfd394505240ce64e7883f"
           }
         },
-        "checksum": "31c1e0cc79e0d475b598cecd075450d510fa0cec18b62cbc03f0903e27e012ef",
-        "sbom_sha256": "be43357d64bded0114b6de5dd85e7c8fd4352f9738758cd073330a312a6d6fc4"
+        "checksum": "51a2aee085f9cb1b7f57b53eb6a865af5ce8217fe163f1bc08524ae1a406819d",
+        "sbom_sha256": "f7ae4a75385f33555e7cfbd56c2100c7916bd1c0ab6f9537bcdd2762bbd634a9"
       }
     ]
   },

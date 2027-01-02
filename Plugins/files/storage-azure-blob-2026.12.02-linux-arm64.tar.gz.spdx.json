@@ -3,14 +3,14 @@
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
   "name": "storage-azure-blob-2026.12.02-linux-arm64.tar.gz",
-  "documentNamespace": "https://anchore.com/syft/dir/scan-2e02a794-d795-4dd7-a31c-430f9e38eda1",
+  "documentNamespace": "https://anchore.com/syft/dir/scan-10cbb1e2-7ee5-4e5e-bafd-e525cdb57462",
   "creationInfo": {
     "licenseListVersion": "3.29",
     "creators": [
       "Organization: Anchore, Inc",
       "Tool: syft-1.57.2"
     ],
-    "created": "2026-12-24T06:05:33Z"
+    "created": "2027-01-02T03:14:16Z"
   },
   "packages": [
     {
@@ -23,7 +23,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "3e287f77bd4d657c639755d1339656041fa7875664dede4b4f3ecd430d2e74bb"
+          "checksumValue": "6268e6e482d4d4212f9ff15ecb5ff24cb48974def5e7c7105eac00c66936ca58"
         }
       ],
       "licenseConcluded": "NOASSERTION",
@@ -207,15 +207,15 @@
     },
     {
       "name": "github.com/golang-jwt/jwt/v5",
-      "SPDXID": "SPDXRef-Package-go-module-github.com-golang-jwt-jwt-v5-f31e87e6713df69d",
-      "versionInfo": "v5.3.1",
+      "SPDXID": "SPDXRef-Package-go-module-github.com-golang-jwt-jwt-v5-1c000e92d55b7922",
+      "versionInfo": "v5.4.0",
       "supplier": "NOASSERTION",
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": false,
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "9187fcd434d615eeedfb556f2fb792fa32855566949caf5c075a9bc27eb76026"
+          "checksumValue": "8c9378cc31233ae2eb7f9f03edf10660cad60e219ccccb7e21abc798273c96f3"
         }
       ],
       "sourceInfo": "acquired package info from go module information: /backend/storage-azure-blob.so",
@@ -226,22 +226,22 @@
         {
           "referenceCategory": "SECURITY",
           "referenceType": "cpe23Type",
-          "referenceLocator": "cpe:2.3:a:golang-jwt:jwt\\/v5:v5.3.1:*:*:*:*:*:*:*"
+          "referenceLocator": "cpe:2.3:a:golang-jwt:jwt\\/v5:v5.4.0:*:*:*:*:*:*:*"
         },
         {
           "referenceCategory": "SECURITY",
           "referenceType": "cpe23Type",
-          "referenceLocator": "cpe:2.3:a:golang_jwt:jwt\\/v5:v5.3.1:*:*:*:*:*:*:*"
+          "referenceLocator": "cpe:2.3:a:golang_jwt:jwt\\/v5:v5.4.0:*:*:*:*:*:*:*"
         },
         {
           "referenceCategory": "SECURITY",
           "referenceType": "cpe23Type",
-          "referenceLocator": "cpe:2.3:a:golang:jwt\\/v5:v5.3.1:*:*:*:*:*:*:*"
+          "referenceLocator": "cpe:2.3:a:golang:jwt\\/v5:v5.4.0:*:*:*:*:*:*:*"
         },
         {
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceType": "purl",
-          "referenceLocator": "pkg:golang/github.com/golang-jwt/jwt/v5@v5.3.1"
+          "referenceLocator": "pkg:golang/github.com/golang-jwt/jwt/v5@v5.4.0"
         }
       ]
     },
@@ -746,7 +746,7 @@
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": true,
       "packageVerificationCode": {
-        "packageVerificationCodeValue": "0475c32b72daf7a1c18e518eb170f19717dd9d91"
+        "packageVerificationCodeValue": "8e7e23c87bbc6c7b42ae94d237b1b3ead7b36050"
       },
       "licenseConcluded": "NOASSERTION",
       "licenseDeclared": "NOASSERTION",
@@ -765,11 +765,11 @@
       "checksums": [
         {
           "algorithm": "SHA1",
-          "checksumValue": "3b181052c5db0d5c24ce96f7438c1e0cee66eb13"
+          "checksumValue": "91bd2977cf98b68f5d0782326bf846c81af2ba7b"
         },
         {
           "algorithm": "SHA256",
-          "checksumValue": "d3057bfe9d0201077a0fb4ca6e8dc60ad272d67cd89f079e12d24575dd79ab83"
+          "checksumValue": "609f82dc8b4122532cec743d74bb7dc52badced84c2cfac586054a593fb28662"
         }
       ],
       "licenseConcluded": "NOASSERTION",
@@ -787,11 +787,11 @@
       "checksums": [
         {
           "algorithm": "SHA1",
-          "checksumValue": "afcfdbe297b3eb7f0cf521f6559e0642bed989d0"
+          "checksumValue": "3a4fb1cbfaf2c77e09cd8f1fb28af2e3213c1626"
         },
         {
           "algorithm": "SHA256",
-          "checksumValue": "b3a14bef8ddc0b0863d189583d940f4d864fbfa80d5c24e915b856c954d4dd5e"
+          "checksumValue": "895a4d8301c8a1452aef1f4354e3d441f1017696a3be17021fb180e665e41e71"
         }
       ],
       "licenseConcluded": "NOASSERTION",
@@ -809,6 +809,11 @@
     },
     {
       "spdxElementId": "SPDXRef-Package-go-module-github.com-Azure-azure-sdk-for-go-sdk-azcore-0fe3e8299d09379c",
+      "relatedSpdxElement": "SPDXRef-Package-go-module-github.com-therealmcsparrow-mcharbor-7b177813708e84b2",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-go-module-github.com-golang-jwt-jwt-v5-1c000e92d55b7922",
       "relatedSpdxElement": "SPDXRef-Package-go-module-github.com-therealmcsparrow-mcharbor-7b177813708e84b2",
       "relationshipType": "DEPENDENCY_OF"
     },
@@ -888,12 +893,13 @@
       "relationshipType": "DEPENDENCY_OF"
     },
     {
-      "spdxElementId": "SPDXRef-Package-go-module-github.com-golang-jwt-jwt-v5-f31e87e6713df69d",
-      "relatedSpdxElement": "SPDXRef-Package-go-module-github.com-therealmcsparrow-mcharbor-7b177813708e84b2",
-      "relationshipType": "DEPENDENCY_OF"
+      "spdxElementId": "SPDXRef-Package-go-module-github.com-Azure-azure-sdk-for-go-sdk-azcore-0fe3e8299d09379c",
+      "relatedSpdxElement": "SPDXRef-File-backend-storage-azure-blob.so-19d410ec14bb8d5b",
+      "relationshipType": "OTHER",
+      "comment": "evident-by: indicates the package's existence is evident by the given file"
     },
     {
-      "spdxElementId": "SPDXRef-Package-go-module-github.com-Azure-azure-sdk-for-go-sdk-azcore-0fe3e8299d09379c",
+      "spdxElementId": "SPDXRef-Package-go-module-github.com-golang-jwt-jwt-v5-1c000e92d55b7922",
       "relatedSpdxElement": "SPDXRef-File-backend-storage-azure-blob.so-19d410ec14bb8d5b",
       "relationshipType": "OTHER",
       "comment": "evident-by: indicates the package's existence is evident by the given file"
@@ -1001,12 +1007,6 @@
       "comment": "evident-by: indicates the package's existence is evident by the given file"
     },
     {
-      "spdxElementId": "SPDXRef-Package-go-module-github.com-golang-jwt-jwt-v5-f31e87e6713df69d",
-      "relatedSpdxElement": "SPDXRef-File-backend-storage-azure-blob.so-19d410ec14bb8d5b",
-      "relationshipType": "OTHER",
-      "comment": "evident-by: indicates the package's existence is evident by the given file"
-    },
-    {
       "spdxElementId": "SPDXRef-DocumentRoot-Directory--scan",
       "relatedSpdxElement": "SPDXRef-Package-go-module-github.com-Azure-azure-sdk-for-go-sdk-azcore-0fe3e8299d09379c",
       "relationshipType": "CONTAINS"
@@ -1033,7 +1033,7 @@
     },
     {
       "spdxElementId": "SPDXRef-DocumentRoot-Directory--scan",
-      "relatedSpdxElement": "SPDXRef-Package-go-module-github.com-golang-jwt-jwt-v5-f31e87e6713df69d",
+      "relatedSpdxElement": "SPDXRef-Package-go-module-github.com-golang-jwt-jwt-v5-1c000e92d55b7922",
       "relationshipType": "CONTAINS"
     },
     {
@@ -1139,7 +1139,7 @@
     {
       "spdxElementId": "SPDXRef-Package-storage-azure-blob",
       "relationshipType": "CONTAINS",
-      "relatedSpdxElement": "SPDXRef-Package-go-module-github.com-golang-jwt-jwt-v5-f31e87e6713df69d"
+      "relatedSpdxElement": "SPDXRef-Package-go-module-github.com-golang-jwt-jwt-v5-1c000e92d55b7922"
     },
     {
       "spdxElementId": "SPDXRef-Package-storage-azure-blob",
